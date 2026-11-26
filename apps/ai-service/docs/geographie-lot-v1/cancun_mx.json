@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "destination_id": "cancun_mx",
+  "inputs": {
+    "method_version": "1.0",
+    "pbf_sha256": "fc499e05a43c9ec326f4b85c00a9570dafd46b0c45751f69ff7805619993915c",
+    "land_sha256": "5ec5ea9c86f211e5ede31a66e7700ddac710861a771bc5b8426261a075ee62f9",
+    "boundary_sha256": null,
+    "definition_sha256": "26c93f4eb91d0b5bc282344a7a055e2022ef9935701c2870929b4a7f16159564",
+    "catalog_record_sha256": "d533947bcad0f7e8bf745b75dd8821bfa048b642d9726081ad3014ef39b25c59"
+  },
+  "sources": {
+    "osm_pbf": "https://download.geofabrik.de/north-america/mexico/mexico-latest.osm.pbf",
+    "land": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "boundary": "https://transparencia.cancun.gob.mx/uploads/24/24/29%20Sesion%20Ordinaria.pdf"
+  },
+  "historical_2km": {
+    "radius_m": 2000,
+    "source": "pbf",
+    "source_url": "https://download.geofabrik.de/north-america/mexico/mexico-latest.osm.pbf",
+    "collected_at": "2026-11-25T08:55:01.341745+00:00",
+    "counts": {
+      "restaurants": 18,
+      "bars_et_sorties": 2,
+      "musees": 0,
+      "monuments": 0,
+      "attractions": 0,
+      "parcs_et_jardins": 59,
+      "hebergements": 22,
+      "lieux_culturels": 0
+    }
+  },
+  "reference_recount_2km": {
+    "area_km2": 12.5308,
+    "poi_counts": {
+      "restaurants": 18,
+      "bars_et_sorties": 2,
+      "musees": 0,
+      "monuments": 0,
+      "attractions": 0,
+      "parcs_et_jardins": 59,
+      "hebergements": 22,
+      "lieux_culturels": 0,
+      "cafes": 3,
+      "marches": 2,
+      "alimentation_locale": 14
+    },
+    "poi_per_km2_footprint": {
+      "restaurants": 1.436,
+      "bars_et_sorties": 0.16,
+      "musees": 0.0,
+      "monuments": 0.0,
+      "attractions": 0.0,
+      "parcs_et_jardins": 4.708,
+      "hebergements": 1.756,
+      "lieux_culturels": 0.0,
+      "cafes": 0.239,
+      "marches": 0.16,
+      "alimentation_locale": 1.117
+    },
+    "tagged_area_km2": {
+      "green_public": 0.0,
+      "green_private": 0.0,
+      "green_unknown": 0.4478,
+      "residential": 0.0,
+      "water_mapped": 0.0,
+      "beach": 0.0
+    },
+    "land_area_km2": 12.5308,
+    "land_poi_counts": {
+      "restaurants": 18,
+      "bars_et_sorties": 2,
+      "musees": 0,
+      "monuments": 0,
+      "attractions": 0,
+      "parcs_et_jardins": 59,
+      "hebergements": 22,
+      "lieux_culturels": 0,
+      "cafes": 3,
+      "marches": 2,
+      "alimentation_locale": 14
+    },
+    "poi_per_km2_land": {
+      "restaurants": 1.436,
+      "bars_et_sorties": 0.16,
+      "musees": 0.0,
+      "monuments": 0.0,
+      "attractions": 0.0,
+      "parcs_et_jardins": 4.708,
+      "hebergements": 1.756,
+      "lieux_culturels": 0.0,
+      "cafes": 0.239,
+      "marches": 0.16,
+      "alimentation_locale": 1.117
+    }
+  },
+  "perimeter": {
+    "version": "pilot-1",
+    "kind": "coastal",
+    "scope": "Échantillon du centre urbain, de la zone hôtelière et du littoral",
+    "geometry": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              -86.795,
+              21.075
+            ],
+            [
+              -86.768,
+              21.075
+            ],
+            [
+              -86.768,
+              21.047
+            ],
+            [
+              -86.795,
+              21.047
+            ],
+            [
+              -86.795,
+              21.075
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -86.787,
+              21.125
+            ],
+            [
+              -86.78,
+              21.125
+            ],
+            [
+              -86.78,
+              21.15
+            ],
+            [
+              -86.735,
+              21.15
+            ],
+            [
+              -86.735,
+              21.119
+            ],
+            [
+              -86.751,
+              21.119
+            ],
+            [
+              -86.751,
+              21.09
+            ],
+            [
+              -86.787,
+              21.09
+            ],
+            [
+              -86.787,
+              21.125
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -86.843,
+              21.171
+            ],
+            [
+              -86.812,
+              21.171
+            ],
+            [
+              -86.812,
+              21.146
+            ],
+            [
+              -86.843,
+              21.146
+            ],
+            [
+              -86.843,
+              21.171
+            ]
+          ]
+        ]
+      ]
+    },
+    "indicators": {
+      "area_km2": 46.148,
+      "poi_counts": {
+        "restaurants": 159,
+        "bars_et_sorties": 35,
+        "musees": 2,
+        "monuments": 8,
+        "attractions": 17,
+        "parcs_et_jardins": 140,
+        "hebergements": 193,
+        "lieux_culturels": 3,
+        "cafes": 27,
+        "marches": 7,
+        "alimentation_locale": 53
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 3.445,
+        "bars_et_sorties": 0.758,
+        "musees": 0.043,
+        "monuments": 0.173,
+        "attractions": 0.368,
+        "parcs_et_jardins": 3.034,
+        "hebergements": 4.182,
+        "lieux_culturels": 0.065,
+        "cafes": 0.585,
+        "marches": 0.152,
+        "alimentation_locale": 1.148
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0,
+        "green_private": 0.6857,
+        "green_unknown": 0.8482,
+        "residential": 1.3969,
+        "water_mapped": 15.5546,
+        "beach": 0.5251
+      },
+      "land_area_km2": 30.695,
+      "land_poi_counts": {
+        "restaurants": 159,
+        "bars_et_sorties": 35,
+        "musees": 2,
+        "monuments": 8,
+        "attractions": 17,
+        "parcs_et_jardins": 140,
+        "hebergements": 193,
+        "lieux_culturels": 3,
+        "cafes": 27,
+        "marches": 7,
+        "alimentation_locale": 53
+      },
+      "poi_per_km2_land": {
+        "restaurants": 5.18,
+        "bars_et_sorties": 1.14,
+        "musees": 0.065,
+        "monuments": 0.261,
+        "attractions": 0.554,
+        "parcs_et_jardins": 4.561,
+        "hebergements": 6.288,
+        "lieux_culturels": 0.098,
+        "cafes": 0.88,
+        "marches": 0.228,
+        "alimentation_locale": 1.727
+      },
+      "zone_area_sum_minus_union_km2": 2.0011,
+      "multiple_zone_memberships": {
+        "restaurants": 1,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 7,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      },
+      "land_zone_area_sum_minus_union_km2": 1.8576,
+      "land_multiple_zone_memberships": {
+        "restaurants": 1,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 7,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      }
+    }
+  },
+  "zones": {
+    "centro": {
+      "label": "Centre urbain et Mercado 28",
+      "roles": [
+        "vie_locale",
+        "anime"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.812,
+              21.146
+            ],
+            [
+              -86.812,
+              21.171
+            ],
+            [
+              -86.843,
+              21.171
+            ],
+            [
+              -86.843,
+              21.146
+            ],
+            [
+              -86.812,
+              21.146
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 8.912,
+        "poi_counts": {
+          "restaurants": 104,
+          "bars_et_sorties": 14,
+          "musees": 0,
+          "monuments": 4,
+          "attractions": 2,
+          "parcs_et_jardins": 110,
+          "hebergements": 97,
+          "lieux_culturels": 3,
+          "cafes": 21,
+          "marches": 2,
+          "alimentation_locale": 35
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 11.67,
+          "bars_et_sorties": 1.571,
+          "musees": 0.0,
+          "monuments": 0.449,
+          "attractions": 0.224,
+          "parcs_et_jardins": 12.343,
+          "hebergements": 10.884,
+          "lieux_culturels": 0.337,
+          "cafes": 2.356,
+          "marches": 0.224,
+          "alimentation_locale": 3.927
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.6857,
+          "green_unknown": 0.6552,
+          "residential": 0.9633,
+          "water_mapped": 0.1443,
+          "beach": 0.0
+        },
+        "land_area_km2": 8.912,
+        "land_poi_counts": {
+          "restaurants": 104,
+          "bars_et_sorties": 14,
+          "musees": 0,
+          "monuments": 4,
+          "attractions": 2,
+          "parcs_et_jardins": 110,
+          "hebergements": 97,
+          "lieux_culturels": 3,
+          "cafes": 21,
+          "marches": 2,
+          "alimentation_locale": 35
+        },
+        "poi_per_km2_land": {
+          "restaurants": 11.67,
+          "bars_et_sorties": 1.571,
+          "musees": 0.0,
+          "monuments": 0.449,
+          "attractions": 0.224,
+          "parcs_et_jardins": 12.343,
+          "hebergements": 10.884,
+          "lieux_culturels": 0.337,
+          "cafes": 2.356,
+          "marches": 0.224,
+          "alimentation_locale": 3.927
+        }
+      }
+    },
+    "punta_cancun": {
+      "label": "Punta Cancún et secteur hôtelier nord",
+      "roles": [
+        "anime",
+        "nature"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.735,
+              21.119
+            ],
+            [
+              -86.735,
+              21.15
+            ],
+            [
+              -86.78,
+              21.15
+            ],
+            [
+              -86.78,
+              21.119
+            ],
+            [
+              -86.735,
+              21.119
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 16.0441,
+        "poi_counts": {
+          "restaurants": 36,
+          "bars_et_sorties": 18,
+          "musees": 0,
+          "monuments": 4,
+          "attractions": 4,
+          "parcs_et_jardins": 22,
+          "hebergements": 51,
+          "lieux_culturels": 0,
+          "cafes": 2,
+          "marches": 5,
+          "alimentation_locale": 10
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 2.244,
+          "bars_et_sorties": 1.122,
+          "musees": 0.0,
+          "monuments": 0.249,
+          "attractions": 0.249,
+          "parcs_et_jardins": 1.371,
+          "hebergements": 3.179,
+          "lieux_culturels": 0.0,
+          "cafes": 0.125,
+          "marches": 0.312,
+          "alimentation_locale": 0.623
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0708,
+          "residential": 0.0111,
+          "water_mapped": 4.9524,
+          "beach": 0.2056
+        },
+        "land_area_km2": 7.5743,
+        "land_poi_counts": {
+          "restaurants": 36,
+          "bars_et_sorties": 18,
+          "musees": 0,
+          "monuments": 4,
+          "attractions": 4,
+          "parcs_et_jardins": 22,
+          "hebergements": 51,
+          "lieux_culturels": 0,
+          "cafes": 2,
+          "marches": 5,
+          "alimentation_locale": 10
+        },
+        "poi_per_km2_land": {
+          "restaurants": 4.753,
+          "bars_et_sorties": 2.376,
+          "musees": 0.0,
+          "monuments": 0.528,
+          "attractions": 0.528,
+          "parcs_et_jardins": 2.905,
+          "hebergements": 6.733,
+          "lieux_culturels": 0.0,
+          "cafes": 0.264,
+          "marches": 0.66,
+          "alimentation_locale": 1.32
+        }
+      }
+    },
+    "kukulcan": {
+      "label": "Boulevard Kukulcán, secteur central",
+      "roles": [
+        "anime",
+        "nature"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.751,
+              21.09
+            ],
+            [
+              -86.751,
+              21.125
+            ],
+            [
+              -86.787,
+              21.125
+            ],
+            [
+              -86.787,
+              21.09
+            ],
+            [
+              -86.751,
+              21.09
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 14.494,
+        "poi_counts": {
+          "restaurants": 19,
+          "bars_et_sorties": 3,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 7,
+          "hebergements": 24,
+          "lieux_culturels": 0,
+          "cafes": 4,
+          "marches": 0,
+          "alimentation_locale": 5
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 1.311,
+          "bars_et_sorties": 0.207,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.138,
+          "parcs_et_jardins": 0.483,
+          "hebergements": 1.656,
+          "lieux_culturels": 0.0,
+          "cafes": 0.276,
+          "marches": 0.0,
+          "alimentation_locale": 0.345
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.013,
+          "residential": 0.4336,
+          "water_mapped": 8.6754,
+          "beach": 0.2274
+        },
+        "land_area_km2": 10.7033,
+        "land_poi_counts": {
+          "restaurants": 19,
+          "bars_et_sorties": 3,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 7,
+          "hebergements": 24,
+          "lieux_culturels": 0,
+          "cafes": 4,
+          "marches": 0,
+          "alimentation_locale": 5
+        },
+        "poi_per_km2_land": {
+          "restaurants": 1.775,
+          "bars_et_sorties": 0.28,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.187,
+          "parcs_et_jardins": 0.654,
+          "hebergements": 2.242,
+          "lieux_culturels": 0.0,
+          "cafes": 0.374,
+          "marches": 0.0,
+          "alimentation_locale": 0.467
+        }
+      }
+    },
+    "delfines": {
+      "label": "Playa Delfines et El Rey",
+      "roles": [
+        "nature",
+        "historique"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -86.768,
+              21.047
+            ],
+            [
+              -86.768,
+              21.075
+            ],
+            [
+              -86.795,
+              21.075
+            ],
+            [
+              -86.795,
+              21.047
+            ],
+            [
+              -86.768,
+              21.047
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 8.6991,
+        "poi_counts": {
+          "restaurants": 1,
+          "bars_et_sorties": 0,
+          "musees": 2,
+          "monuments": 0,
+          "attractions": 9,
+          "parcs_et_jardins": 1,
+          "hebergements": 28,
+          "lieux_culturels": 0,
+          "cafes": 0,
+          "marches": 0,
+          "alimentation_locale": 3
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 0.115,
+          "bars_et_sorties": 0.0,
+          "musees": 0.23,
+          "monuments": 0.0,
+          "attractions": 1.035,
+          "parcs_et_jardins": 0.115,
+          "hebergements": 3.219,
+          "lieux_culturels": 0.0,
+          "cafes": 0.0,
+          "marches": 0.0,
+          "alimentation_locale": 0.345
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.1092,
+          "residential": 0.0,
+          "water_mapped": 3.2981,
+          "beach": 0.138
+        },
+        "land_area_km2": 5.3629,
+        "land_poi_counts": {
+          "restaurants": 1,
+          "bars_et_sorties": 0,
+          "musees": 2,
+          "monuments": 0,
+          "attractions": 9,
+          "parcs_et_jardins": 1,
+          "hebergements": 28,
+          "lieux_culturels": 0,
+          "cafes": 0,
+          "marches": 0,
+          "alimentation_locale": 3
+        },
+        "poi_per_km2_land": {
+          "restaurants": 0.186,
+          "bars_et_sorties": 0.0,
+          "musees": 0.373,
+          "monuments": 0.0,
+          "attractions": 1.678,
+          "parcs_et_jardins": 0.186,
+          "hebergements": 5.221,
+          "lieux_culturels": 0.0,
+          "cafes": 0.0,
+          "marches": 0.0,
+          "alimentation_locale": 0.559
+        }
+      }
+    }
+  },
+  "quality": {
+    "historical_counts_match": true,
+    "boundary_status": "approximate_sample",
+    "osm_extent_check": "header_bbox_only",
+    "osm_completeness": "not_validated",
+    "land_mask_method": "coastline_mask_without_inland_water_correction",
+    "review_required": true
+  }
+}

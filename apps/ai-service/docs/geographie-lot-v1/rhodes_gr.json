@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "destination_id": "rhodes_gr",
+  "inputs": {
+    "method_version": "1.0",
+    "pbf_sha256": "e70949d715e36bdd6972b84f78f78673b8dfc4d2667f7e6ce6fd33318aafb6af",
+    "land_sha256": "5ec5ea9c86f211e5ede31a66e7700ddac710861a771bc5b8426261a075ee62f9",
+    "boundary_sha256": null,
+    "definition_sha256": "153dcfbc0db444c30f5ffe387f0c6eb3a7bbdf7e59612ad9132f47094b10f07b",
+    "catalog_record_sha256": "280753cef1331c77aafb7e5a4ac1401db2d342a3e761cc31127194949021cd89"
+  },
+  "sources": {
+    "osm_pbf": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+    "land": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "boundary": "https://www.visitgreece.gr/en/islands/Dodecanese/Rhodes"
+  },
+  "historical_2km": {
+    "radius_m": 2000,
+    "source": "pbf",
+    "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+    "collected_at": "2026-11-25T08:47:07.665453+00:00",
+    "counts": {
+      "restaurants": 229,
+      "bars_et_sorties": 88,
+      "musees": 8,
+      "monuments": 15,
+      "attractions": 14,
+      "parcs_et_jardins": 69,
+      "hebergements": 134,
+      "lieux_culturels": 8
+    },
+    "perimeter_note": "Le centre de Rhodes représente la ville."
+  },
+  "reference_recount_2km": {
+    "area_km2": 12.5682,
+    "poi_counts": {
+      "restaurants": 229,
+      "bars_et_sorties": 88,
+      "musees": 8,
+      "monuments": 15,
+      "attractions": 14,
+      "parcs_et_jardins": 69,
+      "hebergements": 134,
+      "lieux_culturels": 8,
+      "cafes": 91,
+      "marches": 1,
+      "alimentation_locale": 76
+    },
+    "poi_per_km2_footprint": {
+      "restaurants": 18.221,
+      "bars_et_sorties": 7.002,
+      "musees": 0.637,
+      "monuments": 1.193,
+      "attractions": 1.114,
+      "parcs_et_jardins": 5.49,
+      "hebergements": 10.662,
+      "lieux_culturels": 0.637,
+      "cafes": 7.24,
+      "marches": 0.08,
+      "alimentation_locale": 6.047
+    },
+    "tagged_area_km2": {
+      "green_public": 0.0,
+      "green_private": 0.0,
+      "green_unknown": 0.7647,
+      "residential": 2.9246,
+      "water_mapped": 0.0001,
+      "beach": 0.0989
+    },
+    "land_area_km2": 9.3165,
+    "land_poi_counts": {
+      "restaurants": 228,
+      "bars_et_sorties": 88,
+      "musees": 8,
+      "monuments": 15,
+      "attractions": 14,
+      "parcs_et_jardins": 69,
+      "hebergements": 134,
+      "lieux_culturels": 8,
+      "cafes": 91,
+      "marches": 1,
+      "alimentation_locale": 76
+    },
+    "poi_per_km2_land": {
+      "restaurants": 24.473,
+      "bars_et_sorties": 9.446,
+      "musees": 0.859,
+      "monuments": 1.61,
+      "attractions": 1.503,
+      "parcs_et_jardins": 7.406,
+      "hebergements": 14.383,
+      "lieux_culturels": 0.859,
+      "cafes": 9.768,
+      "marches": 0.107,
+      "alimentation_locale": 8.158
+    }
+  },
+  "perimeter": {
+    "version": "pilot-1",
+    "kind": "island",
+    "scope": "Échantillon insulaire des pôles urbains, littoraux et naturels de Rhodes",
+    "geometry": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              28.07,
+              36.105
+            ],
+            [
+              28.105,
+              36.105
+            ],
+            [
+              28.105,
+              36.08
+            ],
+            [
+              28.07,
+              36.08
+            ],
+            [
+              28.07,
+              36.105
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              28.045,
+              36.351
+            ],
+            [
+              28.073,
+              36.351
+            ],
+            [
+              28.073,
+              36.326
+            ],
+            [
+              28.045,
+              36.326
+            ],
+            [
+              28.045,
+              36.351
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              28.14,
+              36.429
+            ],
+            [
+              28.172,
+              36.429
+            ],
+            [
+              28.172,
+              36.406
+            ],
+            [
+              28.14,
+              36.406
+            ],
+            [
+              28.14,
+              36.429
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              28.212,
+              36.454
+            ],
+            [
+              28.236,
+              36.454
+            ],
+            [
+              28.236,
+              36.434
+            ],
+            [
+              28.212,
+              36.434
+            ],
+            [
+              28.212,
+              36.454
+            ]
+          ]
+        ]
+      ]
+    },
+    "indicators": {
+      "area_km2": 27.8175,
+      "poi_counts": {
+        "restaurants": 298,
+        "bars_et_sorties": 111,
+        "musees": 10,
+        "monuments": 21,
+        "attractions": 18,
+        "parcs_et_jardins": 52,
+        "hebergements": 266,
+        "lieux_culturels": 8,
+        "cafes": 95,
+        "marches": 0,
+        "alimentation_locale": 81
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 10.713,
+        "bars_et_sorties": 3.99,
+        "musees": 0.359,
+        "monuments": 0.755,
+        "attractions": 0.647,
+        "parcs_et_jardins": 1.869,
+        "hebergements": 9.562,
+        "lieux_culturels": 0.288,
+        "cafes": 3.415,
+        "marches": 0.0,
+        "alimentation_locale": 2.912
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0,
+        "green_private": 0.0,
+        "green_unknown": 6.1859,
+        "residential": 5.3792,
+        "water_mapped": 0.0004,
+        "beach": 0.123
+      },
+      "land_area_km2": 20.8318,
+      "land_poi_counts": {
+        "restaurants": 297,
+        "bars_et_sorties": 111,
+        "musees": 10,
+        "monuments": 21,
+        "attractions": 18,
+        "parcs_et_jardins": 52,
+        "hebergements": 266,
+        "lieux_culturels": 8,
+        "cafes": 95,
+        "marches": 0,
+        "alimentation_locale": 81
+      },
+      "poi_per_km2_land": {
+        "restaurants": 14.257,
+        "bars_et_sorties": 5.328,
+        "musees": 0.48,
+        "monuments": 1.008,
+        "attractions": 0.864,
+        "parcs_et_jardins": 2.496,
+        "hebergements": 12.769,
+        "lieux_culturels": 0.384,
+        "cafes": 4.56,
+        "marches": 0.0,
+        "alimentation_locale": 3.888
+      },
+      "zone_area_sum_minus_union_km2": 0.0,
+      "multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 0,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      },
+      "land_zone_area_sum_minus_union_km2": 0.0,
+      "land_multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 0,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      }
+    }
+  },
+  "zones": {
+    "ville_medievale": {
+      "label": "Vieille ville et port de Rhodes",
+      "roles": [
+        "historique",
+        "vie_locale",
+        "anime"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.236,
+              36.434
+            ],
+            [
+              28.236,
+              36.454
+            ],
+            [
+              28.212,
+              36.454
+            ],
+            [
+              28.212,
+              36.434
+            ],
+            [
+              28.236,
+              36.434
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 4.7754,
+        "poi_counts": {
+          "restaurants": 205,
+          "bars_et_sorties": 83,
+          "musees": 8,
+          "monuments": 15,
+          "attractions": 14,
+          "parcs_et_jardins": 49,
+          "hebergements": 126,
+          "lieux_culturels": 7,
+          "cafes": 82,
+          "marches": 0,
+          "alimentation_locale": 69
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 42.928,
+          "bars_et_sorties": 17.381,
+          "musees": 1.675,
+          "monuments": 3.141,
+          "attractions": 2.932,
+          "parcs_et_jardins": 10.261,
+          "hebergements": 26.385,
+          "lieux_culturels": 1.466,
+          "cafes": 17.171,
+          "marches": 0.0,
+          "alimentation_locale": 14.449
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.4066,
+          "residential": 1.4376,
+          "water_mapped": 0.0001,
+          "beach": 0.045
+        },
+        "land_area_km2": 3.5913,
+        "land_poi_counts": {
+          "restaurants": 204,
+          "bars_et_sorties": 83,
+          "musees": 8,
+          "monuments": 15,
+          "attractions": 14,
+          "parcs_et_jardins": 49,
+          "hebergements": 126,
+          "lieux_culturels": 7,
+          "cafes": 82,
+          "marches": 0,
+          "alimentation_locale": 69
+        },
+        "poi_per_km2_land": {
+          "restaurants": 56.804,
+          "bars_et_sorties": 23.112,
+          "musees": 2.228,
+          "monuments": 4.177,
+          "attractions": 3.898,
+          "parcs_et_jardins": 13.644,
+          "hebergements": 35.085,
+          "lieux_culturels": 1.949,
+          "cafes": 22.833,
+          "marches": 0.0,
+          "alimentation_locale": 19.213
+        }
+      }
+    },
+    "ialyssos": {
+      "label": "Ialyssos, villages et littoral",
+      "roles": [
+        "vie_locale",
+        "nature"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.172,
+              36.406
+            ],
+            [
+              28.172,
+              36.429
+            ],
+            [
+              28.14,
+              36.429
+            ],
+            [
+              28.14,
+              36.406
+            ],
+            [
+              28.172,
+              36.406
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 7.3248,
+        "poi_counts": {
+          "restaurants": 31,
+          "bars_et_sorties": 12,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 1,
+          "parcs_et_jardins": 1,
+          "hebergements": 115,
+          "lieux_culturels": 1,
+          "cafes": 6,
+          "marches": 0,
+          "alimentation_locale": 3
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 4.232,
+          "bars_et_sorties": 1.638,
+          "musees": 0.137,
+          "monuments": 0.0,
+          "attractions": 0.137,
+          "parcs_et_jardins": 0.137,
+          "hebergements": 15.7,
+          "lieux_culturels": 0.137,
+          "cafes": 0.819,
+          "marches": 0.0,
+          "alimentation_locale": 0.41
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0872,
+          "residential": 3.5189,
+          "water_mapped": 0.0,
+          "beach": 0.0549
+        },
+        "land_area_km2": 5.2539,
+        "land_poi_counts": {
+          "restaurants": 31,
+          "bars_et_sorties": 12,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 1,
+          "parcs_et_jardins": 1,
+          "hebergements": 115,
+          "lieux_culturels": 1,
+          "cafes": 6,
+          "marches": 0,
+          "alimentation_locale": 3
+        },
+        "poi_per_km2_land": {
+          "restaurants": 5.9,
+          "bars_et_sorties": 2.284,
+          "musees": 0.19,
+          "monuments": 0.0,
+          "attractions": 0.19,
+          "parcs_et_jardins": 0.19,
+          "hebergements": 21.889,
+          "lieux_culturels": 0.19,
+          "cafes": 1.142,
+          "marches": 0.0,
+          "alimentation_locale": 0.571
+        }
+      }
+    },
+    "lindos": {
+      "label": "Lindos et ses baies",
+      "roles": [
+        "historique",
+        "nature"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.105,
+              36.08
+            ],
+            [
+              28.105,
+              36.105
+            ],
+            [
+              28.07,
+              36.105
+            ],
+            [
+              28.07,
+              36.08
+            ],
+            [
+              28.105,
+              36.08
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 8.7438,
+        "poi_counts": {
+          "restaurants": 62,
+          "bars_et_sorties": 16,
+          "musees": 0,
+          "monuments": 6,
+          "attractions": 1,
+          "parcs_et_jardins": 0,
+          "hebergements": 25,
+          "lieux_culturels": 0,
+          "cafes": 4,
+          "marches": 0,
+          "alimentation_locale": 9
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 7.091,
+          "bars_et_sorties": 1.83,
+          "musees": 0.0,
+          "monuments": 0.686,
+          "attractions": 0.114,
+          "parcs_et_jardins": 0.0,
+          "hebergements": 2.859,
+          "lieux_culturels": 0.0,
+          "cafes": 0.457,
+          "marches": 0.0,
+          "alimentation_locale": 1.029
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0316,
+          "residential": 0.4227,
+          "water_mapped": 0.0,
+          "beach": 0.0231
+        },
+        "land_area_km2": 5.0132,
+        "land_poi_counts": {
+          "restaurants": 62,
+          "bars_et_sorties": 16,
+          "musees": 0,
+          "monuments": 6,
+          "attractions": 1,
+          "parcs_et_jardins": 0,
+          "hebergements": 25,
+          "lieux_culturels": 0,
+          "cafes": 4,
+          "marches": 0,
+          "alimentation_locale": 9
+        },
+        "poi_per_km2_land": {
+          "restaurants": 12.367,
+          "bars_et_sorties": 3.192,
+          "musees": 0.0,
+          "monuments": 1.197,
+          "attractions": 0.199,
+          "parcs_et_jardins": 0.0,
+          "hebergements": 4.987,
+          "lieux_culturels": 0.0,
+          "cafes": 0.798,
+          "marches": 0.0,
+          "alimentation_locale": 1.795
+        }
+      }
+    },
+    "petaloudes": {
+      "label": "Vallée des Papillons",
+      "roles": [
+        "nature"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.073,
+              36.326
+            ],
+            [
+              28.073,
+              36.351
+            ],
+            [
+              28.045,
+              36.351
+            ],
+            [
+              28.045,
+              36.326
+            ],
+            [
+              28.073,
+              36.326
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 6.9735,
+        "poi_counts": {
+          "restaurants": 0,
+          "bars_et_sorties": 0,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 2,
+          "hebergements": 0,
+          "lieux_culturels": 0,
+          "cafes": 3,
+          "marches": 0,
+          "alimentation_locale": 0
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 0.0,
+          "bars_et_sorties": 0.0,
+          "musees": 0.143,
+          "monuments": 0.0,
+          "attractions": 0.287,
+          "parcs_et_jardins": 0.287,
+          "hebergements": 0.0,
+          "lieux_culturels": 0.0,
+          "cafes": 0.43,
+          "marches": 0.0,
+          "alimentation_locale": 0.0
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 5.6605,
+          "residential": 0.0,
+          "water_mapped": 0.0003,
+          "beach": 0.0
+        },
+        "land_area_km2": 6.9735,
+        "land_poi_counts": {
+          "restaurants": 0,
+          "bars_et_sorties": 0,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 2,
+          "hebergements": 0,
+          "lieux_culturels": 0,
+          "cafes": 3,
+          "marches": 0,
+          "alimentation_locale": 0
+        },
+        "poi_per_km2_land": {
+          "restaurants": 0.0,
+          "bars_et_sorties": 0.0,
+          "musees": 0.143,
+          "monuments": 0.0,
+          "attractions": 0.287,
+          "parcs_et_jardins": 0.287,
+          "hebergements": 0.0,
+          "lieux_culturels": 0.0,
+          "cafes": 0.43,
+          "marches": 0.0,
+          "alimentation_locale": 0.0
+        }
+      }
+    }
+  },
+  "quality": {
+    "historical_counts_match": true,
+    "boundary_status": "approximate_sample",
+    "osm_extent_check": "header_bbox_only",
+    "osm_completeness": "not_validated",
+    "land_mask_method": "coastline_mask_without_inland_water_correction",
+    "review_required": true
+  }
+}

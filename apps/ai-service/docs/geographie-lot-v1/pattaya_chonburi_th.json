@@ -1,0 +1,691 @@
+{
+  "schema_version": 1,
+  "destination_id": "pattaya_chonburi_th",
+  "inputs": {
+    "method_version": "1.0",
+    "pbf_sha256": "62b496bf2383ddd266cfcd3456cd03064db1887399f2a4c869bbf953bfd12d24",
+    "land_sha256": "5ec5ea9c86f211e5ede31a66e7700ddac710861a771bc5b8426261a075ee62f9",
+    "boundary_sha256": null,
+    "definition_sha256": "20da4c1bf72105c2e186db9c2a8ba448b1a274c43affe2d2b1c27a0b4d1a4f96",
+    "catalog_record_sha256": "f53d9cfbc24ee62e1333407baab1f52d338c99ec8469f612f4317f3ada8b7e0a"
+  },
+  "sources": {
+    "osm_pbf": "https://download.geofabrik.de/asia/thailand/thailand-latest.osm.pbf",
+    "land": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+    "boundary": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464"
+  },
+  "historical_2km": {
+    "radius_m": 2000,
+    "source": "pbf",
+    "source_url": "https://download.geofabrik.de/asia/thailand/thailand-latest.osm.pbf",
+    "collected_at": "2026-11-25T08:48:48.937536+00:00",
+    "counts": {
+      "restaurants": 515,
+      "bars_et_sorties": 941,
+      "musees": 5,
+      "monuments": 0,
+      "attractions": 5,
+      "parcs_et_jardins": 12,
+      "hebergements": 969,
+      "lieux_culturels": 3
+    },
+    "perimeter_note": "Le centre de Pattaya représente la destination composite."
+  },
+  "reference_recount_2km": {
+    "area_km2": 12.5173,
+    "poi_counts": {
+      "restaurants": 515,
+      "bars_et_sorties": 941,
+      "musees": 5,
+      "monuments": 0,
+      "attractions": 5,
+      "parcs_et_jardins": 12,
+      "hebergements": 969,
+      "lieux_culturels": 3,
+      "cafes": 137,
+      "marches": 16,
+      "alimentation_locale": 176
+    },
+    "poi_per_km2_footprint": {
+      "restaurants": 41.143,
+      "bars_et_sorties": 75.176,
+      "musees": 0.399,
+      "monuments": 0.0,
+      "attractions": 0.399,
+      "parcs_et_jardins": 0.959,
+      "hebergements": 77.413,
+      "lieux_culturels": 0.24,
+      "cafes": 10.945,
+      "marches": 1.278,
+      "alimentation_locale": 14.061
+    },
+    "tagged_area_km2": {
+      "green_public": 0.0,
+      "green_private": 0.0015,
+      "green_unknown": 0.1811,
+      "residential": 0.5704,
+      "water_mapped": 0.0263,
+      "beach": 0.1301
+    },
+    "land_area_km2": 8.4454,
+    "land_poi_counts": {
+      "restaurants": 515,
+      "bars_et_sorties": 941,
+      "musees": 5,
+      "monuments": 0,
+      "attractions": 5,
+      "parcs_et_jardins": 12,
+      "hebergements": 969,
+      "lieux_culturels": 3,
+      "cafes": 136,
+      "marches": 16,
+      "alimentation_locale": 176
+    },
+    "poi_per_km2_land": {
+      "restaurants": 60.98,
+      "bars_et_sorties": 111.422,
+      "musees": 0.592,
+      "monuments": 0.0,
+      "attractions": 0.592,
+      "parcs_et_jardins": 1.421,
+      "hebergements": 114.737,
+      "lieux_culturels": 0.355,
+      "cafes": 16.104,
+      "marches": 1.895,
+      "alimentation_locale": 20.84
+    }
+  },
+  "perimeter": {
+    "version": "pilot-1",
+    "kind": "multipole",
+    "scope": "Échantillon du corridor Pattaya–Jomtien et du pôle de Bang Saen",
+    "geometry": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              100.86,
+              12.9
+            ],
+            [
+              100.902,
+              12.9
+            ],
+            [
+              100.902,
+              12.865
+            ],
+            [
+              100.86,
+              12.865
+            ],
+            [
+              100.86,
+              12.9
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              100.864,
+              12.956
+            ],
+            [
+              100.875,
+              12.956
+            ],
+            [
+              100.875,
+              12.979
+            ],
+            [
+              100.913,
+              12.979
+            ],
+            [
+              100.913,
+              12.949
+            ],
+            [
+              100.895,
+              12.949
+            ],
+            [
+              100.895,
+              12.917
+            ],
+            [
+              100.864,
+              12.917
+            ],
+            [
+              100.864,
+              12.956
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              100.899,
+              13.308
+            ],
+            [
+              100.945,
+              13.308
+            ],
+            [
+              100.945,
+              13.275
+            ],
+            [
+              100.899,
+              13.275
+            ],
+            [
+              100.899,
+              13.308
+            ]
+          ]
+        ]
+      ]
+    },
+    "indicators": {
+      "area_km2": 62.3653,
+      "poi_counts": {
+        "restaurants": 742,
+        "bars_et_sorties": 1121,
+        "musees": 8,
+        "monuments": 2,
+        "attractions": 9,
+        "parcs_et_jardins": 42,
+        "hebergements": 1285,
+        "lieux_culturels": 7,
+        "cafes": 255,
+        "marches": 33,
+        "alimentation_locale": 325
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 11.898,
+        "bars_et_sorties": 17.975,
+        "musees": 0.128,
+        "monuments": 0.032,
+        "attractions": 0.144,
+        "parcs_et_jardins": 0.673,
+        "hebergements": 20.604,
+        "lieux_culturels": 0.112,
+        "cafes": 4.089,
+        "marches": 0.529,
+        "alimentation_locale": 5.211
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0,
+        "green_private": 0.0589,
+        "green_unknown": 1.5397,
+        "residential": 3.8888,
+        "water_mapped": 0.279,
+        "beach": 0.6807
+      },
+      "land_area_km2": 39.7755,
+      "land_poi_counts": {
+        "restaurants": 742,
+        "bars_et_sorties": 1121,
+        "musees": 8,
+        "monuments": 2,
+        "attractions": 9,
+        "parcs_et_jardins": 42,
+        "hebergements": 1284,
+        "lieux_culturels": 7,
+        "cafes": 254,
+        "marches": 33,
+        "alimentation_locale": 325
+      },
+      "poi_per_km2_land": {
+        "restaurants": 18.655,
+        "bars_et_sorties": 28.183,
+        "musees": 0.201,
+        "monuments": 0.05,
+        "attractions": 0.226,
+        "parcs_et_jardins": 1.056,
+        "hebergements": 32.281,
+        "lieux_culturels": 0.176,
+        "cafes": 6.386,
+        "marches": 0.83,
+        "alimentation_locale": 8.171
+      },
+      "zone_area_sum_minus_union_km2": 1.6805,
+      "multiple_zone_memberships": {
+        "restaurants": 39,
+        "bars_et_sorties": 29,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 1,
+        "parcs_et_jardins": 5,
+        "hebergements": 46,
+        "lieux_culturels": 4,
+        "cafes": 19,
+        "marches": 0,
+        "alimentation_locale": 8
+      },
+      "land_zone_area_sum_minus_union_km2": 1.0313,
+      "land_multiple_zone_memberships": {
+        "restaurants": 39,
+        "bars_et_sorties": 29,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 1,
+        "parcs_et_jardins": 5,
+        "hebergements": 46,
+        "lieux_culturels": 4,
+        "cafes": 19,
+        "marches": 0,
+        "alimentation_locale": 8
+      }
+    }
+  },
+  "zones": {
+    "pattaya_centre": {
+      "label": "Front de mer et centre de Pattaya",
+      "roles": [
+        "anime",
+        "vie_locale"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100.895,
+              12.917
+            ],
+            [
+              100.895,
+              12.956
+            ],
+            [
+              100.864,
+              12.956
+            ],
+            [
+              100.864,
+              12.917
+            ],
+            [
+              100.895,
+              12.917
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 14.5137,
+        "poi_counts": {
+          "restaurants": 516,
+          "bars_et_sorties": 960,
+          "musees": 3,
+          "monuments": 2,
+          "attractions": 6,
+          "parcs_et_jardins": 16,
+          "hebergements": 951,
+          "lieux_culturels": 6,
+          "cafes": 148,
+          "marches": 15,
+          "alimentation_locale": 161
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 35.553,
+          "bars_et_sorties": 66.144,
+          "musees": 0.207,
+          "monuments": 0.138,
+          "attractions": 0.413,
+          "parcs_et_jardins": 1.102,
+          "hebergements": 65.524,
+          "lieux_culturels": 0.413,
+          "cafes": 10.197,
+          "marches": 1.034,
+          "alimentation_locale": 11.093
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0041,
+          "green_unknown": 0.4751,
+          "residential": 0.3983,
+          "water_mapped": 0.0213,
+          "beach": 0.1349
+        },
+        "land_area_km2": 8.2566,
+        "land_poi_counts": {
+          "restaurants": 516,
+          "bars_et_sorties": 960,
+          "musees": 3,
+          "monuments": 2,
+          "attractions": 6,
+          "parcs_et_jardins": 16,
+          "hebergements": 951,
+          "lieux_culturels": 6,
+          "cafes": 147,
+          "marches": 15,
+          "alimentation_locale": 161
+        },
+        "poi_per_km2_land": {
+          "restaurants": 62.496,
+          "bars_et_sorties": 116.271,
+          "musees": 0.363,
+          "monuments": 0.242,
+          "attractions": 0.727,
+          "parcs_et_jardins": 1.938,
+          "hebergements": 115.181,
+          "lieux_culturels": 0.727,
+          "cafes": 17.804,
+          "marches": 1.817,
+          "alimentation_locale": 19.5
+        }
+      }
+    },
+    "naklua": {
+      "label": "Na Kluea, quartiers locaux et patrimoine",
+      "roles": [
+        "vie_locale",
+        "historique"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100.913,
+              12.949
+            ],
+            [
+              100.913,
+              12.979
+            ],
+            [
+              100.875,
+              12.979
+            ],
+            [
+              100.875,
+              12.949
+            ],
+            [
+              100.913,
+              12.949
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 13.6839,
+        "poi_counts": {
+          "restaurants": 112,
+          "bars_et_sorties": 41,
+          "musees": 4,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 18,
+          "hebergements": 149,
+          "lieux_culturels": 4,
+          "cafes": 59,
+          "marches": 8,
+          "alimentation_locale": 70
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 8.185,
+          "bars_et_sorties": 2.996,
+          "musees": 0.292,
+          "monuments": 0.0,
+          "attractions": 0.146,
+          "parcs_et_jardins": 1.315,
+          "hebergements": 10.889,
+          "lieux_culturels": 0.292,
+          "cafes": 4.312,
+          "marches": 0.585,
+          "alimentation_locale": 5.116
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0548,
+          "green_unknown": 0.3212,
+          "residential": 0.7029,
+          "water_mapped": 0.0191,
+          "beach": 0.0716
+        },
+        "land_area_km2": 8.6957,
+        "land_poi_counts": {
+          "restaurants": 112,
+          "bars_et_sorties": 41,
+          "musees": 4,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 18,
+          "hebergements": 148,
+          "lieux_culturels": 4,
+          "cafes": 59,
+          "marches": 8,
+          "alimentation_locale": 70
+        },
+        "poi_per_km2_land": {
+          "restaurants": 12.88,
+          "bars_et_sorties": 4.715,
+          "musees": 0.46,
+          "monuments": 0.0,
+          "attractions": 0.23,
+          "parcs_et_jardins": 2.07,
+          "hebergements": 17.02,
+          "lieux_culturels": 0.46,
+          "cafes": 6.785,
+          "marches": 0.92,
+          "alimentation_locale": 8.05
+        }
+      }
+    },
+    "jomtien": {
+      "label": "Jomtien et son littoral",
+      "roles": [
+        "nature",
+        "vie_locale",
+        "anime"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100.902,
+              12.865
+            ],
+            [
+              100.902,
+              12.9
+            ],
+            [
+              100.86,
+              12.9
+            ],
+            [
+              100.86,
+              12.865
+            ],
+            [
+              100.902,
+              12.865
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 17.6506,
+        "poi_counts": {
+          "restaurants": 121,
+          "bars_et_sorties": 144,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 1,
+          "hebergements": 204,
+          "lieux_culturels": 1,
+          "cafes": 42,
+          "marches": 5,
+          "alimentation_locale": 69
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 6.855,
+          "bars_et_sorties": 8.158,
+          "musees": 0.057,
+          "monuments": 0.0,
+          "attractions": 0.113,
+          "parcs_et_jardins": 0.057,
+          "hebergements": 11.558,
+          "lieux_culturels": 0.057,
+          "cafes": 2.38,
+          "marches": 0.283,
+          "alimentation_locale": 3.909
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.7247,
+          "residential": 1.1245,
+          "water_mapped": 0.1991,
+          "beach": 0.449
+        },
+        "land_area_km2": 9.5132,
+        "land_poi_counts": {
+          "restaurants": 121,
+          "bars_et_sorties": 144,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 2,
+          "parcs_et_jardins": 1,
+          "hebergements": 204,
+          "lieux_culturels": 1,
+          "cafes": 42,
+          "marches": 5,
+          "alimentation_locale": 69
+        },
+        "poi_per_km2_land": {
+          "restaurants": 12.719,
+          "bars_et_sorties": 15.137,
+          "musees": 0.105,
+          "monuments": 0.0,
+          "attractions": 0.21,
+          "parcs_et_jardins": 0.105,
+          "hebergements": 21.444,
+          "lieux_culturels": 0.105,
+          "cafes": 4.415,
+          "marches": 0.526,
+          "alimentation_locale": 7.253
+        }
+      }
+    },
+    "bang_saen": {
+      "label": "Bang Saen et son littoral",
+      "roles": [
+        "nature",
+        "vie_locale"
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100.945,
+              13.275
+            ],
+            [
+              100.945,
+              13.308
+            ],
+            [
+              100.899,
+              13.308
+            ],
+            [
+              100.899,
+              13.275
+            ],
+            [
+              100.945,
+              13.275
+            ]
+          ]
+        ]
+      },
+      "indicators": {
+        "area_km2": 18.1975,
+        "poi_counts": {
+          "restaurants": 32,
+          "bars_et_sorties": 5,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 0,
+          "parcs_et_jardins": 12,
+          "hebergements": 27,
+          "lieux_culturels": 0,
+          "cafes": 25,
+          "marches": 5,
+          "alimentation_locale": 33
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 1.758,
+          "bars_et_sorties": 0.275,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.0,
+          "parcs_et_jardins": 0.659,
+          "hebergements": 1.484,
+          "lieux_culturels": 0.0,
+          "cafes": 1.374,
+          "marches": 0.275,
+          "alimentation_locale": 1.813
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.1049,
+          "residential": 1.6973,
+          "water_mapped": 0.0396,
+          "beach": 0.0386
+        },
+        "land_area_km2": 14.3413,
+        "land_poi_counts": {
+          "restaurants": 32,
+          "bars_et_sorties": 5,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 0,
+          "parcs_et_jardins": 12,
+          "hebergements": 27,
+          "lieux_culturels": 0,
+          "cafes": 25,
+          "marches": 5,
+          "alimentation_locale": 33
+        },
+        "poi_per_km2_land": {
+          "restaurants": 2.231,
+          "bars_et_sorties": 0.349,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.0,
+          "parcs_et_jardins": 0.837,
+          "hebergements": 1.883,
+          "lieux_culturels": 0.0,
+          "cafes": 1.743,
+          "marches": 0.349,
+          "alimentation_locale": 2.301
+        }
+      }
+    }
+  },
+  "quality": {
+    "historical_counts_match": true,
+    "boundary_status": "approximate_sample",
+    "osm_extent_check": "header_bbox_only",
+    "osm_completeness": "not_validated",
+    "land_mask_method": "coastline_mask_without_inland_water_correction",
+    "review_required": true
+  }
+}
