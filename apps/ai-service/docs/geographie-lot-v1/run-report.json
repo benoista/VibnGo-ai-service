@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "land_file_sha256": {
+    ".shp": "e361ebe0f69d57cfae9e77d5db32d4d06a48fe4e969fed93ac74bc7a64112f23",
+    ".shx": "22d223f034a3265b18c8c22ea7ea8c5ea2936ca48552ec90da0af5387de09ec0",
+    ".dbf": "11475d1e7621c1456c7bee408387651d80efaf3f9b98a7f2e790150c9e859632",
+    ".prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+  },
+  "jobs": {
+    "rhodes_gr": {
+      "state": "computed",
+      "quality": {
+        "historical_counts_match": true,
+        "boundary_status": "approximate_sample",
+        "osm_extent_check": "header_bbox_only",
+        "osm_completeness": "not_validated",
+        "land_mask_method": "coastline_mask_without_inland_water_correction",
+        "review_required": true
+      }
+    },
+    "cancun_mx": {
+      "state": "computed",
+      "quality": {
+        "historical_counts_match": true,
+        "boundary_status": "approximate_sample",
+        "osm_extent_check": "header_bbox_only",
+        "osm_completeness": "not_validated",
+        "land_mask_method": "coastline_mask_without_inland_water_correction",
+        "review_required": true
+      }
+    },
+    "pattaya_chonburi_th": {
+      "state": "computed",
+      "quality": {
+        "historical_counts_match": true,
+        "boundary_status": "approximate_sample",
+        "osm_extent_check": "header_bbox_only",
+        "osm_completeness": "not_validated",
+        "land_mask_method": "coastline_mask_without_inland_water_correction",
+        "review_required": true
+      }
+    }
+  },
+  "inventory": {
+    "paris_fr": {
+      "geography": "previous_prototype",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "barcelona_es": {
+      "geography": "previous_prototype",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "lisbon_pt": {
+      "geography": "previous_prototype",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "madrid_es": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "tokyo_jp": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "rome_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "milan_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "new_york_city_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "amsterdam_nl": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "sydney_au": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "singapore_sg": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "taipei_tw": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "seoul_kr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "london_gb": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "dubai_ae": {
+      "geography": "previous_prototype",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "berlin_de": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "osaka_jp": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "bangkok_th": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "los_angeles_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "istanbul_tr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "melbourne_au": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "hong_kong_hk": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "munich_de": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "las_vegas_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "florence_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "prague_cz": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "dublin_ie": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "kyoto_jp": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "vienna_at": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "venice_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "kuala_lumpur_my": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "athens_gr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "orlando_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "toronto_ca": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "miami_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "san_francisco_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "shanghai_cn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "frankfurt_de": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "copenhagen_dk": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "zurich_ch": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "washington_d_c_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "pattaya_chonburi_th": {
+      "geography": "configured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "vancouver_ca": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "stockholm_se": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "mexico_city_mx": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "oslo_no": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "sao_paulo_br": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "phuket_th": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "helsinki_fi": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "brussels_be": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "budapest_hu": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "guangzhou_cn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "nice_fr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "palma_de_mallorca_es": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "honolulu_us": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "beijing_cn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "warsaw_pl": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "seville_es": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "valencia_es": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "shenzhen_cn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "doha_qa": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "abu_dhabi_ae": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "antalya_tr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "fukuoka_jp": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "sapporo_jp": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "busan_kr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "macau_mo": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "edinburgh_gb": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "montreal_ca": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "cancun_mx": {
+      "geography": "configured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "bologna_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "rhodes_gr": {
+      "geography": "configured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "verona_it": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "delhi_in": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "porto_pt": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "ho_chi_minh_city_vn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "buenos_aires_ar": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "marne_la_vallee_fr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "rio_de_janeiro_br": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "krakow_pl": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "heraklion_gr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "johor_bahru_my": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "hanoi_vn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "tel_aviv_il": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "sharjah_ae": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "thessaloniki_gr": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "lima_pe": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "medina_sa": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "tbilisi_ge": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "riyadh_sa": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "tallinn_ee": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "marrakech_ma": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "mecca_sa": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "denpasar_id": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "punta_cana_do": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "scope_review"
+    },
+    "santiago_cl": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "vilnius_lt": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "jerusalem_il": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    },
+    "zhuhai_cn": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": "osm_category_review"
+    },
+    "cairo_eg": {
+      "geography": "unconfigured",
+      "historical_osm": "present",
+      "audit_flag": null
+    }
+  }
+}

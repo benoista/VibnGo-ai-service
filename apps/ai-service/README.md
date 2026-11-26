@@ -73,6 +73,38 @@ Request body:
 { "prompt": "Hello, how are you?" }
 ```
 
+## Import the destination catalog
+
+`src/data/destinations_reference.json` defines the 100 stable IDs, countries, rank provenance and verified GeoNames IDs. The catalog uses the **2024** Euromonitor attractiveness index, whose full ranking was reproduced by Forbes in February 2025. Euromonitor's public materials for the 2025 edition do not provide the full ranked table. GeoNames country and territory codes identify the matched place records. The population field uses each record's reported population, which can represent different geographic extents across destinations.
+
+From `apps/ai-service`, import missing GeoNames data from the official [cities500.zip export](https://download.geonames.org/export/dump/cities500.zip):
+
+```bash
+python -m src.enrichment.import_destinations --geonames-export /path/to/cities500.zip
+```
+
+Omit `--geonames-export` to use the GeoNames service with `GEONAMES_USERNAME` from the environment. Each successful destination is merged into the catalog and saved atomically. Rerun the same command to retry incomplete records. The command reports unresolved IDs and exits with a nonzero status if any remain. GeoNames imports preserve existing OpenStreetMap data.
+
+Location data © [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Enrich destinations from local OpenStreetMap extracts
+
+Install the optional PBF readers in your project environment:
+
+```bash
+uv pip install osmium shapely
+```
+
+From `apps/ai-service`, run the import with a directory containing PBF extracts named after the destination IDs. For the pilot, use `paris_fr.osm.pbf`, `barcelona_es.osm.pbf` and `lisbon_pt.osm.pbf`. Each extract must cover the full 2 km radius around its destination center.
+
+```bash
+python -m src.enrichment.import_destinations --osm-extract-dir /path/to/extracts
+```
+
+Use `--osm-limit 3` to process a small batch and `--osm-status` to audit the full catalog. Successful destinations are saved after each calculation. A rerun skips any destination with existing counts and retries incomplete destinations for which a PBF is present. A partial batch prints a status report and exits with a nonzero status while destinations remain incomplete.
+
+The import counts tagged nodes, ways and assembled multipolygon relations intersecting the 2 km search area. Use the destination's GeoNames point as the center. The status report identifies destinations whose geographic extent merits review. The collection uses city extracts from [BBBike](https://download.bbbike.org/osm/bbbike/) and regional extracts from [Geofabrik](https://download.geofabrik.de/). © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Contributing
 
 1. Create a branch from `main` for your change.

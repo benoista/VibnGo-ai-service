@@ -1,0 +1,166 @@
+{
+  "paris_fr": {
+    "pbf": "Paris.osm.pbf",
+    "boundary": "paris.geojson",
+    "boundary_source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arrondissements/exports/geojson",
+    "scope": "Commune de Paris, union des 20 arrondissements",
+    "id_field": "c_ar",
+    "name_field": "l_aroff",
+    "roles": {
+      "1": [
+        "historique",
+        "anime"
+      ],
+      "4": [
+        "historique",
+        "vie_locale",
+        "anime"
+      ],
+      "11": [
+        "vie_locale",
+        "anime"
+      ],
+      "12": [
+        "vie_locale",
+        "nature"
+      ],
+      "16": [
+        "vie_locale",
+        "nature"
+      ],
+      "19": [
+        "vie_locale",
+        "nature"
+      ]
+    }
+  },
+  "barcelona_es": {
+    "pbf": "Barcelona.osm.pbf",
+    "boundary": "barcelona-current.json",
+    "boundary_source": "https://opendata-ajuntament.barcelona.cat/data/dataset/808daafa-d9ce-48c0-925a-fa5afdb1ed41/resource/5f8974a7-7937-4b50-acbc-89204d570df9/download",
+    "scope": "Commune de Barcelone, union des 10 districts",
+    "id_field": "Codi_Districte",
+    "name_field": "nom_districte",
+    "roles": {
+      "01": [
+        "historique",
+        "vie_locale",
+        "anime",
+        "nature"
+      ],
+      "02": [
+        "historique",
+        "anime"
+      ],
+      "03": [
+        "vie_locale",
+        "nature"
+      ],
+      "05": [
+        "vie_locale",
+        "nature"
+      ],
+      "06": [
+        "vie_locale",
+        "anime"
+      ],
+      "07": [
+        "vie_locale",
+        "nature"
+      ],
+      "10": [
+        "vie_locale",
+        "anime",
+        "nature"
+      ]
+    },
+    "wkt_field": "geometria_wgs84"
+  },
+  "lisbon_pt": {
+    "pbf": "Lisbon.osm.pbf",
+    "boundary": "lisbon.geojson",
+    "boundary_source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Limite_Cartografia/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "scope": "Municipalité de Lisbonne, union des 24 freguesias de la couche municipale",
+    "id_field": "COD_SIG",
+    "name_field": "NOME",
+    "roles": {
+      "108": [
+        "historique",
+        "nature"
+      ],
+      "109": [
+        "vie_locale",
+        "nature"
+      ],
+      "110": [
+        "vie_locale"
+      ],
+      "116": [
+        "historique",
+        "anime"
+      ],
+      "118": [
+        "vie_locale",
+        "nature"
+      ],
+      "121": [
+        "historique",
+        "anime"
+      ],
+      "124": [
+        "historique",
+        "vie_locale"
+      ]
+    }
+  },
+  "dubai_ae": {
+    "pbf": "gcc-states-latest.osm.pbf",
+    "boundary": "dubai.geojson",
+    "boundary_source": "https://services3.arcgis.com/0pBX8TMDnwUXStzC/ArcGIS/rest/services/Dubai_Community/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "scope": "Union de 8 communautés pilotes, couverture multipôle partielle",
+    "id_field": "COMM_NUM",
+    "name_field": "CNAME_E",
+    "selected": [
+      "112",
+      "118",
+      "134",
+      "332",
+      "333",
+      "345",
+      "353",
+      "392"
+    ],
+    "roles": {
+      "112": [
+        "historique",
+        "vie_locale"
+      ],
+      "118": [
+        "vie_locale",
+        "anime"
+      ],
+      "134": [
+        "vie_locale",
+        "nature"
+      ],
+      "332": [
+        "vie_locale",
+        "nature"
+      ],
+      "333": [
+        "vie_locale"
+      ],
+      "345": [
+        "anime"
+      ],
+      "353": [
+        "vie_locale",
+        "nature"
+      ],
+      "392": [
+        "anime",
+        "nature"
+      ]
+    }
+  }
+}

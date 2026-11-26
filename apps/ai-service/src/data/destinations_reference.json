@@ -1,0 +1,815 @@
+{
+  "index": "Euromonitor Top 100 City Destinations Index",
+  "edition": 2024,
+  "sources": {
+    "official_edition": "https://www.euromonitor.com/top-100-city-destinations-index/report",
+    "ranked_list": "https://tollbit.forbes.com/sites/laurabegleybloom/2025/02/27/the-100-best-cities-in-the-world-to-visit-in-2025-according-to-a-new-report/",
+    "preferred_edition": "https://www.euromonitor.com/top-100-city-destinations-index-2025/report",
+    "geonames": "https://download.geonames.org/export/dump/cities500.zip"
+  },
+  "destinations": [
+    {
+      "id": "paris_fr",
+      "name": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "euromonitor_rank": 1,
+      "geonames_id": 2988507
+    },
+    {
+      "id": "madrid_es",
+      "name": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "euromonitor_rank": 2,
+      "geonames_id": 3117735
+    },
+    {
+      "id": "tokyo_jp",
+      "name": "Tokyo",
+      "country": "Japan",
+      "country_code": "JP",
+      "euromonitor_rank": 3,
+      "geonames_id": 1850147
+    },
+    {
+      "id": "rome_it",
+      "name": "Rome",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 4,
+      "geonames_id": 3169070
+    },
+    {
+      "id": "milan_it",
+      "name": "Milan",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 5,
+      "geonames_id": 3173435
+    },
+    {
+      "id": "new_york_city_us",
+      "name": "New York City",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 6,
+      "geonames_id": 5128581
+    },
+    {
+      "id": "amsterdam_nl",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "euromonitor_rank": 7,
+      "geonames_id": 2759794
+    },
+    {
+      "id": "sydney_au",
+      "name": "Sydney",
+      "country": "Australia",
+      "country_code": "AU",
+      "euromonitor_rank": 8,
+      "geonames_id": 2147714
+    },
+    {
+      "id": "singapore_sg",
+      "name": "Singapore",
+      "country": "Singapore",
+      "country_code": "SG",
+      "euromonitor_rank": 9,
+      "geonames_id": 1880252
+    },
+    {
+      "id": "barcelona_es",
+      "name": "Barcelona",
+      "country": "Spain",
+      "country_code": "ES",
+      "euromonitor_rank": 10,
+      "geonames_id": 3128760
+    },
+    {
+      "id": "taipei_tw",
+      "name": "Taipei",
+      "country": "Taiwan",
+      "country_code": "TW",
+      "euromonitor_rank": 11,
+      "geonames_id": 1668341
+    },
+    {
+      "id": "seoul_kr",
+      "name": "Seoul",
+      "country": "South Korea",
+      "country_code": "KR",
+      "euromonitor_rank": 12,
+      "geonames_id": 1835848
+    },
+    {
+      "id": "london_gb",
+      "name": "London",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "euromonitor_rank": 13,
+      "geonames_id": 2643743
+    },
+    {
+      "id": "dubai_ae",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "euromonitor_rank": 14,
+      "geonames_id": 292223
+    },
+    {
+      "id": "berlin_de",
+      "name": "Berlin",
+      "country": "Germany",
+      "country_code": "DE",
+      "euromonitor_rank": 15,
+      "geonames_id": 2950159
+    },
+    {
+      "id": "osaka_jp",
+      "name": "Osaka",
+      "country": "Japan",
+      "country_code": "JP",
+      "euromonitor_rank": 16,
+      "geonames_id": 1853909
+    },
+    {
+      "id": "bangkok_th",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "country_code": "TH",
+      "euromonitor_rank": 17,
+      "geonames_id": 1609350
+    },
+    {
+      "id": "los_angeles_us",
+      "name": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 18,
+      "geonames_id": 5368361
+    },
+    {
+      "id": "istanbul_tr",
+      "name": "Istanbul",
+      "country": "Türkiye",
+      "country_code": "TR",
+      "euromonitor_rank": 19,
+      "geonames_id": 745044
+    },
+    {
+      "id": "melbourne_au",
+      "name": "Melbourne",
+      "country": "Australia",
+      "country_code": "AU",
+      "euromonitor_rank": 20,
+      "geonames_id": 2158177
+    },
+    {
+      "id": "hong_kong_hk",
+      "name": "Hong Kong",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "euromonitor_rank": 21,
+      "geonames_id": 1819729
+    },
+    {
+      "id": "munich_de",
+      "name": "Munich",
+      "country": "Germany",
+      "country_code": "DE",
+      "euromonitor_rank": 22,
+      "geonames_id": 2867714
+    },
+    {
+      "id": "las_vegas_us",
+      "name": "Las Vegas",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 23,
+      "geonames_id": 5506956
+    },
+    {
+      "id": "florence_it",
+      "name": "Florence",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 24,
+      "geonames_id": 3176959
+    },
+    {
+      "id": "prague_cz",
+      "name": "Prague",
+      "country": "Czechia",
+      "country_code": "CZ",
+      "euromonitor_rank": 25,
+      "geonames_id": 3067696
+    },
+    {
+      "id": "dublin_ie",
+      "name": "Dublin",
+      "country": "Ireland",
+      "country_code": "IE",
+      "euromonitor_rank": 26,
+      "geonames_id": 2964574
+    },
+    {
+      "id": "kyoto_jp",
+      "name": "Kyoto",
+      "country": "Japan",
+      "country_code": "JP",
+      "euromonitor_rank": 27,
+      "geonames_id": 1857910
+    },
+    {
+      "id": "vienna_at",
+      "name": "Vienna",
+      "country": "Austria",
+      "country_code": "AT",
+      "euromonitor_rank": 28,
+      "geonames_id": 2761369
+    },
+    {
+      "id": "lisbon_pt",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "country_code": "PT",
+      "euromonitor_rank": 29,
+      "geonames_id": 2267057
+    },
+    {
+      "id": "venice_it",
+      "name": "Venice",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 30,
+      "geonames_id": 3164603
+    },
+    {
+      "id": "kuala_lumpur_my",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "country_code": "MY",
+      "euromonitor_rank": 31,
+      "geonames_id": 1735161
+    },
+    {
+      "id": "athens_gr",
+      "name": "Athens",
+      "country": "Greece",
+      "country_code": "GR",
+      "euromonitor_rank": 32,
+      "geonames_id": 264371
+    },
+    {
+      "id": "orlando_us",
+      "name": "Orlando",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 33,
+      "geonames_id": 4167147
+    },
+    {
+      "id": "toronto_ca",
+      "name": "Toronto",
+      "country": "Canada",
+      "country_code": "CA",
+      "euromonitor_rank": 34,
+      "geonames_id": 6167865
+    },
+    {
+      "id": "miami_us",
+      "name": "Miami",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 35,
+      "geonames_id": 4164138
+    },
+    {
+      "id": "san_francisco_us",
+      "name": "San Francisco",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 36,
+      "geonames_id": 5391959
+    },
+    {
+      "id": "shanghai_cn",
+      "name": "Shanghai",
+      "country": "China",
+      "country_code": "CN",
+      "euromonitor_rank": 37,
+      "geonames_id": 1796236
+    },
+    {
+      "id": "frankfurt_de",
+      "name": "Frankfurt",
+      "country": "Germany",
+      "country_code": "DE",
+      "euromonitor_rank": 38,
+      "geonames_id": 2925533
+    },
+    {
+      "id": "copenhagen_dk",
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "country_code": "DK",
+      "euromonitor_rank": 39,
+      "geonames_id": 2618425
+    },
+    {
+      "id": "zurich_ch",
+      "name": "Zurich",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "euromonitor_rank": 40,
+      "geonames_id": 2657896
+    },
+    {
+      "id": "washington_d_c_us",
+      "name": "Washington, D.C.",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 41,
+      "geonames_id": 4140963
+    },
+    {
+      "id": "pattaya_chonburi_th",
+      "name": "Pattaya-Chonburi",
+      "country": "Thailand",
+      "country_code": "TH",
+      "euromonitor_rank": 42,
+      "geonames_id": 1614295,
+      "geonames_note": "Pattaya represents the composite Pattaya-Chonburi destination."
+    },
+    {
+      "id": "vancouver_ca",
+      "name": "Vancouver",
+      "country": "Canada",
+      "country_code": "CA",
+      "euromonitor_rank": 43,
+      "geonames_id": 6173331
+    },
+    {
+      "id": "stockholm_se",
+      "name": "Stockholm",
+      "country": "Sweden",
+      "country_code": "SE",
+      "euromonitor_rank": 44,
+      "geonames_id": 2673730
+    },
+    {
+      "id": "mexico_city_mx",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "euromonitor_rank": 45,
+      "geonames_id": 3530597
+    },
+    {
+      "id": "oslo_no",
+      "name": "Oslo",
+      "country": "Norway",
+      "country_code": "NO",
+      "euromonitor_rank": 46,
+      "geonames_id": 3143244
+    },
+    {
+      "id": "sao_paulo_br",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "country_code": "BR",
+      "euromonitor_rank": 47,
+      "geonames_id": 3448439
+    },
+    {
+      "id": "phuket_th",
+      "name": "Phuket",
+      "country": "Thailand",
+      "country_code": "TH",
+      "euromonitor_rank": 48,
+      "geonames_id": 1151254,
+      "geonames_note": "City record, not the entire island."
+    },
+    {
+      "id": "helsinki_fi",
+      "name": "Helsinki",
+      "country": "Finland",
+      "country_code": "FI",
+      "euromonitor_rank": 49,
+      "geonames_id": 658225
+    },
+    {
+      "id": "brussels_be",
+      "name": "Brussels",
+      "country": "Belgium",
+      "country_code": "BE",
+      "euromonitor_rank": 50,
+      "geonames_id": 2800866
+    },
+    {
+      "id": "budapest_hu",
+      "name": "Budapest",
+      "country": "Hungary",
+      "country_code": "HU",
+      "euromonitor_rank": 51,
+      "geonames_id": 3054643
+    },
+    {
+      "id": "guangzhou_cn",
+      "name": "Guangzhou",
+      "country": "China",
+      "country_code": "CN",
+      "euromonitor_rank": 52,
+      "geonames_id": 1809858
+    },
+    {
+      "id": "nice_fr",
+      "name": "Nice",
+      "country": "France",
+      "country_code": "FR",
+      "euromonitor_rank": 53,
+      "geonames_id": 2990440
+    },
+    {
+      "id": "palma_de_mallorca_es",
+      "name": "Palma de Mallorca",
+      "country": "Spain",
+      "country_code": "ES",
+      "euromonitor_rank": 54,
+      "geonames_id": 2512989
+    },
+    {
+      "id": "honolulu_us",
+      "name": "Honolulu",
+      "country": "United States",
+      "country_code": "US",
+      "euromonitor_rank": 55,
+      "geonames_id": 5856195
+    },
+    {
+      "id": "beijing_cn",
+      "name": "Beijing",
+      "country": "China",
+      "country_code": "CN",
+      "euromonitor_rank": 56,
+      "geonames_id": 1816670
+    },
+    {
+      "id": "warsaw_pl",
+      "name": "Warsaw",
+      "country": "Poland",
+      "country_code": "PL",
+      "euromonitor_rank": 57,
+      "geonames_id": 756135
+    },
+    {
+      "id": "seville_es",
+      "name": "Seville",
+      "country": "Spain",
+      "country_code": "ES",
+      "euromonitor_rank": 58,
+      "geonames_id": 2510911
+    },
+    {
+      "id": "valencia_es",
+      "name": "Valencia",
+      "country": "Spain",
+      "country_code": "ES",
+      "euromonitor_rank": 59,
+      "geonames_id": 2509954
+    },
+    {
+      "id": "shenzhen_cn",
+      "name": "Shenzhen",
+      "country": "China",
+      "country_code": "CN",
+      "euromonitor_rank": 60,
+      "geonames_id": 1795565
+    },
+    {
+      "id": "doha_qa",
+      "name": "Doha",
+      "country": "Qatar",
+      "country_code": "QA",
+      "euromonitor_rank": 61,
+      "geonames_id": 290030
+    },
+    {
+      "id": "abu_dhabi_ae",
+      "name": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "euromonitor_rank": 62,
+      "geonames_id": 292968
+    },
+    {
+      "id": "antalya_tr",
+      "name": "Antalya",
+      "country": "Türkiye",
+      "country_code": "TR",
+      "euromonitor_rank": 63,
+      "geonames_id": 323777
+    },
+    {
+      "id": "fukuoka_jp",
+      "name": "Fukuoka",
+      "country": "Japan",
+      "country_code": "JP",
+      "euromonitor_rank": 64,
+      "geonames_id": 1863967
+    },
+    {
+      "id": "sapporo_jp",
+      "name": "Sapporo",
+      "country": "Japan",
+      "country_code": "JP",
+      "euromonitor_rank": 65,
+      "geonames_id": 2128295
+    },
+    {
+      "id": "busan_kr",
+      "name": "Busan",
+      "country": "South Korea",
+      "country_code": "KR",
+      "euromonitor_rank": 66,
+      "geonames_id": 1838524
+    },
+    {
+      "id": "macau_mo",
+      "name": "Macau",
+      "country": "Macau",
+      "country_code": "MO",
+      "euromonitor_rank": 67,
+      "geonames_id": 1821274
+    },
+    {
+      "id": "edinburgh_gb",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "euromonitor_rank": 68,
+      "geonames_id": 2650225
+    },
+    {
+      "id": "montreal_ca",
+      "name": "Montreal",
+      "country": "Canada",
+      "country_code": "CA",
+      "euromonitor_rank": 69,
+      "geonames_id": 6077243
+    },
+    {
+      "id": "cancun_mx",
+      "name": "Cancún",
+      "country": "Mexico",
+      "country_code": "MX",
+      "euromonitor_rank": 70,
+      "geonames_id": 3531673
+    },
+    {
+      "id": "bologna_it",
+      "name": "Bologna",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 71,
+      "geonames_id": 3181928
+    },
+    {
+      "id": "rhodes_gr",
+      "name": "Rhodes",
+      "country": "Greece",
+      "country_code": "GR",
+      "euromonitor_rank": 72,
+      "geonames_id": 400666,
+      "geonames_note": "City record, not the entire island."
+    },
+    {
+      "id": "verona_it",
+      "name": "Verona",
+      "country": "Italy",
+      "country_code": "IT",
+      "euromonitor_rank": 73,
+      "geonames_id": 3164527
+    },
+    {
+      "id": "delhi_in",
+      "name": "Delhi",
+      "country": "India",
+      "country_code": "IN",
+      "euromonitor_rank": 74,
+      "geonames_id": 1273294
+    },
+    {
+      "id": "porto_pt",
+      "name": "Porto",
+      "country": "Portugal",
+      "country_code": "PT",
+      "euromonitor_rank": 75,
+      "geonames_id": 2735943
+    },
+    {
+      "id": "ho_chi_minh_city_vn",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "euromonitor_rank": 76,
+      "geonames_id": 1566083
+    },
+    {
+      "id": "buenos_aires_ar",
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "country_code": "AR",
+      "euromonitor_rank": 77,
+      "geonames_id": 3435910
+    },
+    {
+      "id": "marne_la_vallee_fr",
+      "name": "Marne-la-Vallée",
+      "country": "France",
+      "country_code": "FR",
+      "euromonitor_rank": 78,
+      "geonames_id": 12278193
+    },
+    {
+      "id": "rio_de_janeiro_br",
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "country_code": "BR",
+      "euromonitor_rank": 79,
+      "geonames_id": 3451190
+    },
+    {
+      "id": "krakow_pl",
+      "name": "Kraków",
+      "country": "Poland",
+      "country_code": "PL",
+      "euromonitor_rank": 80,
+      "geonames_id": 3094802
+    },
+    {
+      "id": "heraklion_gr",
+      "name": "Heraklion",
+      "country": "Greece",
+      "country_code": "GR",
+      "euromonitor_rank": 81,
+      "geonames_id": 261745
+    },
+    {
+      "id": "johor_bahru_my",
+      "name": "Johor Bahru",
+      "country": "Malaysia",
+      "country_code": "MY",
+      "euromonitor_rank": 82,
+      "geonames_id": 1732752
+    },
+    {
+      "id": "hanoi_vn",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "euromonitor_rank": 83,
+      "geonames_id": 1581130
+    },
+    {
+      "id": "tel_aviv_il",
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "country_code": "IL",
+      "euromonitor_rank": 84,
+      "geonames_id": 293397
+    },
+    {
+      "id": "sharjah_ae",
+      "name": "Sharjah",
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "euromonitor_rank": 85,
+      "geonames_id": 292672
+    },
+    {
+      "id": "thessaloniki_gr",
+      "name": "Thessaloniki",
+      "country": "Greece",
+      "country_code": "GR",
+      "euromonitor_rank": 86,
+      "geonames_id": 734077
+    },
+    {
+      "id": "lima_pe",
+      "name": "Lima",
+      "country": "Peru",
+      "country_code": "PE",
+      "euromonitor_rank": 87,
+      "geonames_id": 3936456
+    },
+    {
+      "id": "medina_sa",
+      "name": "Medina",
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "euromonitor_rank": 88,
+      "geonames_id": 109223
+    },
+    {
+      "id": "tbilisi_ge",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "country_code": "GE",
+      "euromonitor_rank": 89,
+      "geonames_id": 611717
+    },
+    {
+      "id": "riyadh_sa",
+      "name": "Riyadh",
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "euromonitor_rank": 90,
+      "geonames_id": 108410
+    },
+    {
+      "id": "tallinn_ee",
+      "name": "Tallinn",
+      "country": "Estonia",
+      "country_code": "EE",
+      "euromonitor_rank": 91,
+      "geonames_id": 588409
+    },
+    {
+      "id": "marrakech_ma",
+      "name": "Marrakech",
+      "country": "Morocco",
+      "country_code": "MA",
+      "euromonitor_rank": 92,
+      "geonames_id": 2542997
+    },
+    {
+      "id": "mecca_sa",
+      "name": "Mecca",
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "euromonitor_rank": 93,
+      "geonames_id": 104515
+    },
+    {
+      "id": "denpasar_id",
+      "name": "Denpasar",
+      "country": "Indonesia",
+      "country_code": "ID",
+      "euromonitor_rank": 94,
+      "geonames_id": 1645528
+    },
+    {
+      "id": "punta_cana_do",
+      "name": "Punta Cana",
+      "country": "Dominican Republic",
+      "country_code": "DO",
+      "euromonitor_rank": 95,
+      "geonames_id": 3494242
+    },
+    {
+      "id": "santiago_cl",
+      "name": "Santiago",
+      "country": "Chile",
+      "country_code": "CL",
+      "euromonitor_rank": 96,
+      "geonames_id": 3871336
+    },
+    {
+      "id": "vilnius_lt",
+      "name": "Vilnius",
+      "country": "Lithuania",
+      "country_code": "LT",
+      "euromonitor_rank": 97,
+      "geonames_id": 593116
+    },
+    {
+      "id": "jerusalem_il",
+      "name": "Jerusalem",
+      "country": "Israel",
+      "country_code": "IL",
+      "euromonitor_rank": 98,
+      "geonames_id": 281184
+    },
+    {
+      "id": "zhuhai_cn",
+      "name": "Zhuhai",
+      "country": "China",
+      "country_code": "CN",
+      "euromonitor_rank": 99,
+      "geonames_id": 1790437
+    },
+    {
+      "id": "cairo_eg",
+      "name": "Cairo",
+      "country": "Egypt",
+      "country_code": "EG",
+      "euromonitor_rank": 100,
+      "geonames_id": 360630
+    }
+  ]
+}

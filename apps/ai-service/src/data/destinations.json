@@ -1,0 +1,2809 @@
+[
+  {
+    "id": "paris_fr",
+    "geonames_id": 2988507,
+    "name": "Paris",
+    "country": "France",
+    "country_code": "FR",
+    "latitude": 48.85341,
+    "longitude": 2.3488,
+    "population": 2138551,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "collected_at": "2026-11-25T07:43:44.223414+00:00",
+      "counts": {
+        "restaurants": 2540,
+        "bars_et_sorties": 707,
+        "musees": 62,
+        "monuments": 731,
+        "attractions": 145,
+        "parcs_et_jardins": 556,
+        "hebergements": 498,
+        "lieux_culturels": 170
+      }
+    },
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 1
+  },
+  {
+    "id": "barcelona_es",
+    "geonames_id": 3128760,
+    "name": "Barcelona",
+    "country": "Spain",
+    "country_code": "ES",
+    "latitude": 41.38879,
+    "longitude": 2.15899,
+    "population": 1686208,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "collected_at": "2026-11-25T07:44:00.916621+00:00",
+      "counts": {
+        "restaurants": 2213,
+        "bars_et_sorties": 773,
+        "musees": 40,
+        "monuments": 217,
+        "attractions": 52,
+        "parcs_et_jardins": 999,
+        "hebergements": 528,
+        "lieux_culturels": 113
+      }
+    },
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 10
+  },
+  {
+    "id": "lisbon_pt",
+    "geonames_id": 2267057,
+    "name": "Lisbon",
+    "country": "Portugal",
+    "country_code": "PT",
+    "latitude": 38.72509,
+    "longitude": -9.1498,
+    "population": 517802,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "collected_at": "2026-11-25T07:44:17.372966+00:00",
+      "counts": {
+        "restaurants": 1458,
+        "bars_et_sorties": 271,
+        "musees": 44,
+        "monuments": 169,
+        "attractions": 70,
+        "parcs_et_jardins": 236,
+        "hebergements": 532,
+        "lieux_culturels": 80
+      }
+    },
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 29
+  },
+  {
+    "id": "madrid_es",
+    "name": "Madrid",
+    "country": "Spain",
+    "country_code": "ES",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 2,
+    "geonames_id": 3117735,
+    "latitude": 40.4165,
+    "longitude": -3.70256,
+    "population": 3255944,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "collected_at": "2026-11-25T08:30:21.902827+00:00",
+      "counts": {
+        "restaurants": 2076,
+        "bars_et_sorties": 964,
+        "musees": 59,
+        "monuments": 500,
+        "attractions": 66,
+        "parcs_et_jardins": 734,
+        "hebergements": 611,
+        "lieux_culturels": 119
+      },
+      "source_url": "https://download.bbbike.org/osm/bbbike/Madrid/Madrid.osm.pbf"
+    }
+  },
+  {
+    "id": "tokyo_jp",
+    "name": "Tokyo",
+    "country": "Japan",
+    "country_code": "JP",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 3,
+    "geonames_id": 1850147,
+    "latitude": 35.6895,
+    "longitude": 139.69171,
+    "population": 9733276,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Tokyo/Tokyo.osm.pbf",
+      "collected_at": "2026-11-25T08:31:47.656105+00:00",
+      "counts": {
+        "restaurants": 942,
+        "bars_et_sorties": 434,
+        "musees": 14,
+        "monuments": 36,
+        "attractions": 29,
+        "parcs_et_jardins": 122,
+        "hebergements": 124,
+        "lieux_culturels": 34
+      }
+    }
+  },
+  {
+    "id": "rome_it",
+    "name": "Rome",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 4,
+    "geonames_id": 3169070,
+    "latitude": 41.89193,
+    "longitude": 12.51133,
+    "population": 2318895,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:40:26.864470+00:00",
+      "counts": {
+        "restaurants": 588,
+        "bars_et_sorties": 130,
+        "musees": 32,
+        "monuments": 48,
+        "attractions": 33,
+        "parcs_et_jardins": 308,
+        "hebergements": 481,
+        "lieux_culturels": 99
+      }
+    }
+  },
+  {
+    "id": "milan_it",
+    "name": "Milan",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 5,
+    "geonames_id": 3173435,
+    "latitude": 45.46427,
+    "longitude": 9.18951,
+    "population": 1371498,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:19.461482+00:00",
+      "counts": {
+        "restaurants": 1015,
+        "bars_et_sorties": 268,
+        "musees": 55,
+        "monuments": 169,
+        "attractions": 85,
+        "parcs_et_jardins": 233,
+        "hebergements": 185,
+        "lieux_culturels": 60
+      }
+    }
+  },
+  {
+    "id": "new_york_city_us",
+    "name": "New York City",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 6,
+    "geonames_id": 5128581,
+    "latitude": 40.71427,
+    "longitude": -74.00597,
+    "population": 8804190,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/NewYork/NewYork.osm.pbf",
+      "collected_at": "2026-11-25T08:31:58.531847+00:00",
+      "counts": {
+        "restaurants": 943,
+        "bars_et_sorties": 260,
+        "musees": 31,
+        "monuments": 81,
+        "attractions": 40,
+        "parcs_et_jardins": 3261,
+        "hebergements": 108,
+        "lieux_culturels": 59
+      }
+    }
+  },
+  {
+    "id": "amsterdam_nl",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 7,
+    "geonames_id": 2759794,
+    "latitude": 52.37403,
+    "longitude": 4.88969,
+    "population": 741636,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "collected_at": "2026-11-25T08:30:27.649870+00:00",
+      "counts": {
+        "restaurants": 1039,
+        "bars_et_sorties": 437,
+        "musees": 67,
+        "monuments": 74,
+        "attractions": 114,
+        "parcs_et_jardins": 869,
+        "hebergements": 356,
+        "lieux_culturels": 81
+      },
+      "source_url": "https://download.bbbike.org/osm/bbbike/Amsterdam/Amsterdam.osm.pbf"
+    }
+  },
+  {
+    "id": "sydney_au",
+    "name": "Sydney",
+    "country": "Australia",
+    "country_code": "AU",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 8,
+    "geonames_id": 2147714,
+    "latitude": -33.86785,
+    "longitude": 151.20732,
+    "population": 5638830,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Sydney/Sydney.osm.pbf",
+      "collected_at": "2026-11-25T08:32:00.598368+00:00",
+      "counts": {
+        "restaurants": 621,
+        "bars_et_sorties": 291,
+        "musees": 21,
+        "monuments": 405,
+        "attractions": 40,
+        "parcs_et_jardins": 480,
+        "hebergements": 174,
+        "lieux_culturels": 48
+      }
+    }
+  },
+  {
+    "id": "singapore_sg",
+    "name": "Singapore",
+    "country": "Singapore",
+    "country_code": "SG",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 9,
+    "geonames_id": 1880252,
+    "latitude": 1.28967,
+    "longitude": 103.85007,
+    "population": 5638700,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Singapore/Singapore.osm.pbf",
+      "collected_at": "2026-11-25T08:32:14.363940+00:00",
+      "counts": {
+        "restaurants": 1518,
+        "bars_et_sorties": 307,
+        "musees": 28,
+        "monuments": 34,
+        "attractions": 28,
+        "parcs_et_jardins": 88,
+        "hebergements": 277,
+        "lieux_culturels": 42
+      }
+    }
+  },
+  {
+    "id": "taipei_tw",
+    "name": "Taipei",
+    "country": "Taiwan",
+    "country_code": "TW",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 11,
+    "geonames_id": 1668341,
+    "latitude": 25.05306,
+    "longitude": 121.52639,
+    "population": 7871900,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/taiwan/taiwan-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:44:02.122854+00:00",
+      "counts": {
+        "restaurants": 2690,
+        "bars_et_sorties": 97,
+        "musees": 29,
+        "monuments": 37,
+        "attractions": 20,
+        "parcs_et_jardins": 542,
+        "hebergements": 279,
+        "lieux_culturels": 36
+      }
+    }
+  },
+  {
+    "id": "seoul_kr",
+    "name": "Seoul",
+    "country": "South Korea",
+    "country_code": "KR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 12,
+    "geonames_id": 1835848,
+    "latitude": 37.566,
+    "longitude": 126.9784,
+    "population": 10349312,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Seoul/Seoul.osm.pbf",
+      "collected_at": "2026-11-25T08:32:11.888168+00:00",
+      "counts": {
+        "restaurants": 4929,
+        "bars_et_sorties": 316,
+        "musees": 77,
+        "monuments": 66,
+        "attractions": 66,
+        "parcs_et_jardins": 584,
+        "hebergements": 334,
+        "lieux_culturels": 192
+      }
+    }
+  },
+  {
+    "id": "london_gb",
+    "name": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 13,
+    "geonames_id": 2643743,
+    "latitude": 51.50853,
+    "longitude": -0.12574,
+    "population": 8961989,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/London/London.osm.pbf",
+      "collected_at": "2026-11-25T08:32:58.222071+00:00",
+      "counts": {
+        "restaurants": 1475,
+        "bars_et_sorties": 661,
+        "musees": 44,
+        "monuments": 571,
+        "attractions": 90,
+        "parcs_et_jardins": 287,
+        "hebergements": 285,
+        "lieux_culturels": 132
+      }
+    }
+  },
+  {
+    "id": "dubai_ae",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 14,
+    "geonames_id": 292223,
+    "latitude": 25.07725,
+    "longitude": 55.30927,
+    "population": 3790000,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.371082+00:00",
+      "counts": {
+        "restaurants": 40,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 1,
+        "parcs_et_jardins": 57,
+        "hebergements": 0,
+        "lieux_culturels": 2
+      }
+    }
+  },
+  {
+    "id": "berlin_de",
+    "name": "Berlin",
+    "country": "Germany",
+    "country_code": "DE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 15,
+    "geonames_id": 2950159,
+    "latitude": 52.52437,
+    "longitude": 13.41053,
+    "population": 3426354,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Berlin/Berlin.osm.pbf",
+      "collected_at": "2026-11-25T08:33:04.862769+00:00",
+      "counts": {
+        "restaurants": 702,
+        "bars_et_sorties": 263,
+        "musees": 54,
+        "monuments": 1297,
+        "attractions": 36,
+        "parcs_et_jardins": 199,
+        "hebergements": 153,
+        "lieux_culturels": 75
+      }
+    }
+  },
+  {
+    "id": "osaka_jp",
+    "name": "Osaka",
+    "country": "Japan",
+    "country_code": "JP",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 16,
+    "geonames_id": 1853909,
+    "latitude": 34.69379,
+    "longitude": 135.50107,
+    "population": 2753862,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:44:06.474457+00:00",
+      "counts": {
+        "restaurants": 2035,
+        "bars_et_sorties": 1152,
+        "musees": 20,
+        "monuments": 260,
+        "attractions": 14,
+        "parcs_et_jardins": 156,
+        "hebergements": 188,
+        "lieux_culturels": 33
+      }
+    }
+  },
+  {
+    "id": "bangkok_th",
+    "name": "Bangkok",
+    "country": "Thailand",
+    "country_code": "TH",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 17,
+    "geonames_id": 1609350,
+    "latitude": 13.75398,
+    "longitude": 100.50144,
+    "population": 5104476,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Bangkok/Bangkok.osm.pbf",
+      "collected_at": "2026-11-25T08:33:11.875011+00:00",
+      "counts": {
+        "restaurants": 639,
+        "bars_et_sorties": 113,
+        "musees": 38,
+        "monuments": 60,
+        "attractions": 50,
+        "parcs_et_jardins": 194,
+        "hebergements": 450,
+        "lieux_culturels": 26
+      }
+    }
+  },
+  {
+    "id": "los_angeles_us",
+    "name": "Los Angeles",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 18,
+    "geonames_id": 5368361,
+    "latitude": 34.05223,
+    "longitude": -118.24368,
+    "population": 3820914,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/LosAngeles/LosAngeles.osm.pbf",
+      "collected_at": "2026-11-25T08:33:57.228313+00:00",
+      "counts": {
+        "restaurants": 301,
+        "bars_et_sorties": 67,
+        "musees": 19,
+        "monuments": 29,
+        "attractions": 9,
+        "parcs_et_jardins": 73,
+        "hebergements": 53,
+        "lieux_culturels": 27
+      }
+    }
+  },
+  {
+    "id": "istanbul_tr",
+    "name": "Istanbul",
+    "country": "Türkiye",
+    "country_code": "TR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 19,
+    "geonames_id": 745044,
+    "latitude": 41.01384,
+    "longitude": 28.94966,
+    "population": 15701602,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Istanbul/Istanbul.osm.pbf",
+      "collected_at": "2026-11-25T08:33:23.792717+00:00",
+      "counts": {
+        "restaurants": 874,
+        "bars_et_sorties": 27,
+        "musees": 20,
+        "monuments": 20,
+        "attractions": 37,
+        "parcs_et_jardins": 128,
+        "hebergements": 594,
+        "lieux_culturels": 69
+      }
+    }
+  },
+  {
+    "id": "melbourne_au",
+    "name": "Melbourne",
+    "country": "Australia",
+    "country_code": "AU",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 20,
+    "geonames_id": 2158177,
+    "latitude": -37.814,
+    "longitude": 144.96332,
+    "population": 5435590,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Melbourne/Melbourne.osm.pbf",
+      "collected_at": "2026-11-25T08:34:23.346593+00:00",
+      "counts": {
+        "restaurants": 875,
+        "bars_et_sorties": 293,
+        "musees": 24,
+        "monuments": 101,
+        "attractions": 36,
+        "parcs_et_jardins": 593,
+        "hebergements": 167,
+        "lieux_culturels": 69
+      }
+    }
+  },
+  {
+    "id": "hong_kong_hk",
+    "name": "Hong Kong",
+    "country": "Hong Kong",
+    "country_code": "HK",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 21,
+    "geonames_id": 1819729,
+    "latitude": 22.27832,
+    "longitude": 114.17469,
+    "population": 7396076,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/hong-kong/hong-kong-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:44:03.530033+00:00",
+      "counts": {
+        "restaurants": 649,
+        "bars_et_sorties": 55,
+        "musees": 13,
+        "monuments": 14,
+        "attractions": 19,
+        "parcs_et_jardins": 151,
+        "hebergements": 118,
+        "lieux_culturels": 17
+      }
+    }
+  },
+  {
+    "id": "munich_de",
+    "name": "Munich",
+    "country": "Germany",
+    "country_code": "DE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 22,
+    "geonames_id": 2867714,
+    "latitude": 48.13743,
+    "longitude": 11.57549,
+    "population": 1505005,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Muenchen/Muenchen.osm.pbf",
+      "collected_at": "2026-11-25T08:34:57.122559+00:00",
+      "counts": {
+        "restaurants": 727,
+        "bars_et_sorties": 252,
+        "musees": 44,
+        "monuments": 361,
+        "attractions": 78,
+        "parcs_et_jardins": 121,
+        "hebergements": 187,
+        "lieux_culturels": 102
+      }
+    }
+  },
+  {
+    "id": "las_vegas_us",
+    "name": "Las Vegas",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 23,
+    "geonames_id": 5506956,
+    "latitude": 36.17497,
+    "longitude": -115.13722,
+    "population": 641903,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/north-america/us/nevada/nevada-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:44:08.575097+00:00",
+      "counts": {
+        "restaurants": 54,
+        "bars_et_sorties": 30,
+        "musees": 6,
+        "monuments": 0,
+        "attractions": 4,
+        "parcs_et_jardins": 151,
+        "hebergements": 40,
+        "lieux_culturels": 8
+      }
+    }
+  },
+  {
+    "id": "florence_it",
+    "name": "Florence",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 24,
+    "geonames_id": 3176959,
+    "latitude": 43.77925,
+    "longitude": 11.24626,
+    "population": 367150,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:40:26.866630+00:00",
+      "counts": {
+        "restaurants": 764,
+        "bars_et_sorties": 219,
+        "musees": 92,
+        "monuments": 58,
+        "attractions": 27,
+        "parcs_et_jardins": 134,
+        "hebergements": 368,
+        "lieux_culturels": 190
+      }
+    }
+  },
+  {
+    "id": "prague_cz",
+    "name": "Prague",
+    "country": "Czechia",
+    "country_code": "CZ",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 25,
+    "geonames_id": 3067696,
+    "latitude": 50.08804,
+    "longitude": 14.42076,
+    "population": 1165581,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Prag/Prag.osm.pbf",
+      "collected_at": "2026-11-25T08:34:50.703842+00:00",
+      "counts": {
+        "restaurants": 1045,
+        "bars_et_sorties": 417,
+        "musees": 98,
+        "monuments": 1368,
+        "attractions": 62,
+        "parcs_et_jardins": 460,
+        "hebergements": 478,
+        "lieux_culturels": 112
+      }
+    }
+  },
+  {
+    "id": "dublin_ie",
+    "name": "Dublin",
+    "country": "Ireland",
+    "country_code": "IE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 26,
+    "geonames_id": 2964574,
+    "latitude": 53.33306,
+    "longitude": -6.24889,
+    "population": 1024027,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Dublin/Dublin.osm.pbf",
+      "collected_at": "2026-11-25T08:36:28.004135+00:00",
+      "counts": {
+        "restaurants": 446,
+        "bars_et_sorties": 299,
+        "musees": 22,
+        "monuments": 135,
+        "attractions": 28,
+        "parcs_et_jardins": 187,
+        "hebergements": 168,
+        "lieux_culturels": 45
+      }
+    }
+  },
+  {
+    "id": "kyoto_jp",
+    "name": "Kyoto",
+    "country": "Japan",
+    "country_code": "JP",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 27,
+    "geonames_id": 1857910,
+    "latitude": 35.02107,
+    "longitude": 135.75385,
+    "population": 1463723,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:44:06.476042+00:00",
+      "counts": {
+        "restaurants": 600,
+        "bars_et_sorties": 180,
+        "musees": 28,
+        "monuments": 335,
+        "attractions": 33,
+        "parcs_et_jardins": 284,
+        "hebergements": 168,
+        "lieux_culturels": 19
+      }
+    }
+  },
+  {
+    "id": "vienna_at",
+    "name": "Vienna",
+    "country": "Austria",
+    "country_code": "AT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 28,
+    "geonames_id": 2761369,
+    "latitude": 48.20849,
+    "longitude": 16.37208,
+    "population": 1691468,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Wien/Wien.osm.pbf",
+      "collected_at": "2026-11-25T08:35:30.211023+00:00",
+      "counts": {
+        "restaurants": 1043,
+        "bars_et_sorties": 349,
+        "musees": 99,
+        "monuments": 1040,
+        "attractions": 65,
+        "parcs_et_jardins": 207,
+        "hebergements": 241,
+        "lieux_culturels": 146
+      }
+    }
+  },
+  {
+    "id": "venice_it",
+    "name": "Venice",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 30,
+    "geonames_id": 3164603,
+    "latitude": 45.43713,
+    "longitude": 12.33265,
+    "population": 51298,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:28.867757+00:00",
+      "counts": {
+        "restaurants": 584,
+        "bars_et_sorties": 155,
+        "musees": 45,
+        "monuments": 128,
+        "attractions": 70,
+        "parcs_et_jardins": 155,
+        "hebergements": 473,
+        "lieux_culturels": 33
+      }
+    }
+  },
+  {
+    "id": "kuala_lumpur_my",
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "country_code": "MY",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 31,
+    "geonames_id": 1735161,
+    "latitude": 3.1412,
+    "longitude": 101.68653,
+    "population": 1453975,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:45:16.743906+00:00",
+      "counts": {
+        "restaurants": 367,
+        "bars_et_sorties": 32,
+        "musees": 28,
+        "monuments": 13,
+        "attractions": 37,
+        "parcs_et_jardins": 76,
+        "hebergements": 174,
+        "lieux_culturels": 17
+      }
+    }
+  },
+  {
+    "id": "athens_gr",
+    "name": "Athens",
+    "country": "Greece",
+    "country_code": "GR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 32,
+    "geonames_id": 264371,
+    "latitude": 37.98376,
+    "longitude": 23.72784,
+    "population": 664046,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:07.661453+00:00",
+      "counts": {
+        "restaurants": 676,
+        "bars_et_sorties": 306,
+        "musees": 71,
+        "monuments": 131,
+        "attractions": 71,
+        "parcs_et_jardins": 283,
+        "hebergements": 346,
+        "lieux_culturels": 149
+      }
+    }
+  },
+  {
+    "id": "orlando_us",
+    "name": "Orlando",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 33,
+    "geonames_id": 4167147,
+    "latitude": 28.53834,
+    "longitude": -81.37924,
+    "population": 334854,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Orlando/Orlando.osm.pbf",
+      "collected_at": "2026-11-25T08:36:26.896650+00:00",
+      "counts": {
+        "restaurants": 59,
+        "bars_et_sorties": 29,
+        "musees": 2,
+        "monuments": 3,
+        "attractions": 1,
+        "parcs_et_jardins": 99,
+        "hebergements": 18,
+        "lieux_culturels": 6
+      }
+    }
+  },
+  {
+    "id": "toronto_ca",
+    "name": "Toronto",
+    "country": "Canada",
+    "country_code": "CA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 34,
+    "geonames_id": 6167865,
+    "latitude": 43.65333,
+    "longitude": -79.38389,
+    "population": 2794356,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Toronto/Toronto.osm.pbf",
+      "collected_at": "2026-11-25T08:36:58.320558+00:00",
+      "counts": {
+        "restaurants": 896,
+        "bars_et_sorties": 184,
+        "musees": 24,
+        "monuments": 107,
+        "attractions": 22,
+        "parcs_et_jardins": 848,
+        "hebergements": 73,
+        "lieux_culturels": 84
+      }
+    }
+  },
+  {
+    "id": "miami_us",
+    "name": "Miami",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 35,
+    "geonames_id": 4164138,
+    "latitude": 25.77427,
+    "longitude": -80.19366,
+    "population": 487014,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Miami/Miami.osm.pbf",
+      "collected_at": "2026-11-25T08:35:58.999419+00:00",
+      "counts": {
+        "restaurants": 112,
+        "bars_et_sorties": 20,
+        "musees": 5,
+        "monuments": 13,
+        "attractions": 10,
+        "parcs_et_jardins": 49,
+        "hebergements": 48,
+        "lieux_culturels": 16
+      }
+    }
+  },
+  {
+    "id": "san_francisco_us",
+    "name": "San Francisco",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 36,
+    "geonames_id": 5391959,
+    "latitude": 37.77493,
+    "longitude": -122.41942,
+    "population": 827526,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "collected_at": "2026-11-25T08:36:07.231085+00:00",
+      "counts": {
+        "restaurants": 620,
+        "bars_et_sorties": 226,
+        "musees": 11,
+        "monuments": 46,
+        "attractions": 11,
+        "parcs_et_jardins": 161,
+        "hebergements": 225,
+        "lieux_culturels": 68
+      }
+    }
+  },
+  {
+    "id": "shanghai_cn",
+    "name": "Shanghai",
+    "country": "China",
+    "country_code": "CN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 37,
+    "geonames_id": 1796236,
+    "latitude": 31.22222,
+    "longitude": 121.45806,
+    "population": 24874500,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:02.980400+00:00",
+      "counts": {
+        "restaurants": 564,
+        "bars_et_sorties": 174,
+        "musees": 25,
+        "monuments": 17,
+        "attractions": 33,
+        "parcs_et_jardins": 46,
+        "hebergements": 100,
+        "lieux_culturels": 32
+      }
+    }
+  },
+  {
+    "id": "frankfurt_de",
+    "name": "Frankfurt",
+    "country": "Germany",
+    "country_code": "DE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 38,
+    "geonames_id": 2925533,
+    "latitude": 50.11552,
+    "longitude": 8.68417,
+    "population": 650000,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Frankfurt/Frankfurt.osm.pbf",
+      "collected_at": "2026-11-25T08:36:36.186198+00:00",
+      "counts": {
+        "restaurants": 701,
+        "bars_et_sorties": 248,
+        "musees": 42,
+        "monuments": 662,
+        "attractions": 42,
+        "parcs_et_jardins": 158,
+        "hebergements": 142,
+        "lieux_culturels": 43
+      }
+    }
+  },
+  {
+    "id": "copenhagen_dk",
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "country_code": "DK",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 39,
+    "geonames_id": 2618425,
+    "latitude": 55.67594,
+    "longitude": 12.56553,
+    "population": 1153615,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Copenhagen/Copenhagen.osm.pbf",
+      "collected_at": "2026-11-25T08:36:37.221662+00:00",
+      "counts": {
+        "restaurants": 521,
+        "bars_et_sorties": 417,
+        "musees": 47,
+        "monuments": 99,
+        "attractions": 48,
+        "parcs_et_jardins": 226,
+        "hebergements": 111,
+        "lieux_culturels": 54
+      }
+    }
+  },
+  {
+    "id": "zurich_ch",
+    "name": "Zurich",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 40,
+    "geonames_id": 2657896,
+    "latitude": 47.36667,
+    "longitude": 8.55,
+    "population": 415367,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Zuerich/Zuerich.osm.pbf",
+      "collected_at": "2026-11-25T08:40:15.292829+00:00",
+      "counts": {
+        "restaurants": 478,
+        "bars_et_sorties": 139,
+        "musees": 31,
+        "monuments": 37,
+        "attractions": 13,
+        "parcs_et_jardins": 162,
+        "hebergements": 88,
+        "lieux_culturels": 61
+      }
+    }
+  },
+  {
+    "id": "washington_d_c_us",
+    "name": "Washington, D.C.",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 41,
+    "geonames_id": 4140963,
+    "latitude": 38.89511,
+    "longitude": -77.03637,
+    "population": 689545,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/WashingtonDC/WashingtonDC.osm.pbf",
+      "collected_at": "2026-11-25T08:37:02.993998+00:00",
+      "counts": {
+        "restaurants": 375,
+        "bars_et_sorties": 98,
+        "musees": 49,
+        "monuments": 112,
+        "attractions": 11,
+        "parcs_et_jardins": 798,
+        "hebergements": 105,
+        "lieux_culturels": 36
+      }
+    }
+  },
+  {
+    "geonames_note": "Pattaya represents the composite Pattaya-Chonburi destination.",
+    "id": "pattaya_chonburi_th",
+    "name": "Pattaya-Chonburi",
+    "country": "Thailand",
+    "country_code": "TH",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 42,
+    "geonames_id": 1614295,
+    "latitude": 12.93333,
+    "longitude": 100.88333,
+    "population": 116417,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/thailand/thailand-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:48.937536+00:00",
+      "counts": {
+        "restaurants": 515,
+        "bars_et_sorties": 941,
+        "musees": 5,
+        "monuments": 0,
+        "attractions": 5,
+        "parcs_et_jardins": 12,
+        "hebergements": 969,
+        "lieux_culturels": 3
+      },
+      "perimeter_note": "Le centre de Pattaya représente la destination composite."
+    }
+  },
+  {
+    "id": "vancouver_ca",
+    "name": "Vancouver",
+    "country": "Canada",
+    "country_code": "CA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 43,
+    "geonames_id": 6173331,
+    "latitude": 49.24966,
+    "longitude": -123.11934,
+    "population": 662248,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Vancouver/Vancouver.osm.pbf",
+      "collected_at": "2026-11-25T08:39:53.914858+00:00",
+      "counts": {
+        "restaurants": 209,
+        "bars_et_sorties": 20,
+        "musees": 0,
+        "monuments": 11,
+        "attractions": 0,
+        "parcs_et_jardins": 135,
+        "hebergements": 7,
+        "lieux_culturels": 5
+      }
+    }
+  },
+  {
+    "id": "stockholm_se",
+    "name": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 44,
+    "geonames_id": 2673730,
+    "latitude": 59.32938,
+    "longitude": 18.06871,
+    "population": 1515017,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Stockholm/Stockholm.osm.pbf",
+      "collected_at": "2026-11-25T08:37:14.724097+00:00",
+      "counts": {
+        "restaurants": 821,
+        "bars_et_sorties": 210,
+        "musees": 45,
+        "monuments": 67,
+        "attractions": 51,
+        "parcs_et_jardins": 261,
+        "hebergements": 123,
+        "lieux_culturels": 52
+      }
+    }
+  },
+  {
+    "id": "mexico_city_mx",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "country_code": "MX",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 45,
+    "geonames_id": 3530597,
+    "latitude": 19.42847,
+    "longitude": -99.12766,
+    "population": 12294193,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/MexicoCity/MexicoCity.osm.pbf",
+      "collected_at": "2026-11-25T08:36:49.102506+00:00",
+      "counts": {
+        "restaurants": 240,
+        "bars_et_sorties": 78,
+        "musees": 50,
+        "monuments": 27,
+        "attractions": 15,
+        "parcs_et_jardins": 543,
+        "hebergements": 99,
+        "lieux_culturels": 28
+      }
+    }
+  },
+  {
+    "id": "oslo_no",
+    "name": "Oslo",
+    "country": "Norway",
+    "country_code": "NO",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 46,
+    "geonames_id": 3143244,
+    "latitude": 59.91273,
+    "longitude": 10.74609,
+    "population": 1082575,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Oslo/Oslo.osm.pbf",
+      "collected_at": "2026-11-25T08:37:29.757297+00:00",
+      "counts": {
+        "restaurants": 523,
+        "bars_et_sorties": 260,
+        "musees": 36,
+        "monuments": 198,
+        "attractions": 15,
+        "parcs_et_jardins": 268,
+        "hebergements": 68,
+        "lieux_culturels": 35
+      }
+    }
+  },
+  {
+    "id": "sao_paulo_br",
+    "name": "São Paulo",
+    "country": "Brazil",
+    "country_code": "BR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 47,
+    "geonames_id": 3448439,
+    "latitude": -23.5475,
+    "longitude": -46.63611,
+    "population": 12400232,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/south-america/brazil/sudeste/sudeste-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:52:57.814307+00:00",
+      "counts": {
+        "restaurants": 344,
+        "bars_et_sorties": 151,
+        "musees": 26,
+        "monuments": 58,
+        "attractions": 56,
+        "parcs_et_jardins": 226,
+        "hebergements": 153,
+        "lieux_culturels": 45
+      }
+    }
+  },
+  {
+    "geonames_note": "City record, not the entire island.",
+    "id": "phuket_th",
+    "name": "Phuket",
+    "country": "Thailand",
+    "country_code": "TH",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 48,
+    "geonames_id": 1151254,
+    "latitude": 7.89059,
+    "longitude": 98.3981,
+    "population": 79308,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/thailand/thailand-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:48.939144+00:00",
+      "counts": {
+        "restaurants": 160,
+        "bars_et_sorties": 36,
+        "musees": 7,
+        "monuments": 1,
+        "attractions": 10,
+        "parcs_et_jardins": 5,
+        "hebergements": 87,
+        "lieux_culturels": 1
+      },
+      "perimeter_note": "Le centre de Phuket représente la ville."
+    }
+  },
+  {
+    "id": "helsinki_fi",
+    "name": "Helsinki",
+    "country": "Finland",
+    "country_code": "FI",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 49,
+    "geonames_id": 658225,
+    "latitude": 60.16952,
+    "longitude": 24.93545,
+    "population": 658864,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Helsinki/Helsinki.osm.pbf",
+      "collected_at": "2026-11-25T08:37:37.007102+00:00",
+      "counts": {
+        "restaurants": 617,
+        "bars_et_sorties": 207,
+        "musees": 24,
+        "monuments": 133,
+        "attractions": 30,
+        "parcs_et_jardins": 195,
+        "hebergements": 78,
+        "lieux_culturels": 67
+      }
+    }
+  },
+  {
+    "id": "brussels_be",
+    "name": "Brussels",
+    "country": "Belgium",
+    "country_code": "BE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 50,
+    "geonames_id": 2800866,
+    "latitude": 50.85045,
+    "longitude": 4.34878,
+    "population": 1019022,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Bruessel/Bruessel.osm.pbf",
+      "collected_at": "2026-11-25T08:38:18.734565+00:00",
+      "counts": {
+        "restaurants": 742,
+        "bars_et_sorties": 316,
+        "musees": 51,
+        "monuments": 241,
+        "attractions": 24,
+        "parcs_et_jardins": 555,
+        "hebergements": 182,
+        "lieux_culturels": 97
+      }
+    }
+  },
+  {
+    "id": "budapest_hu",
+    "name": "Budapest",
+    "country": "Hungary",
+    "country_code": "HU",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 51,
+    "geonames_id": 3054643,
+    "latitude": 47.49835,
+    "longitude": 19.04045,
+    "population": 1741041,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Budapest/Budapest.osm.pbf",
+      "collected_at": "2026-11-25T08:37:54.940264+00:00",
+      "counts": {
+        "restaurants": 723,
+        "bars_et_sorties": 369,
+        "musees": 52,
+        "monuments": 794,
+        "attractions": 75,
+        "parcs_et_jardins": 201,
+        "hebergements": 235,
+        "lieux_culturels": 80
+      }
+    }
+  },
+  {
+    "id": "guangzhou_cn",
+    "name": "Guangzhou",
+    "country": "China",
+    "country_code": "CN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 52,
+    "geonames_id": 1809858,
+    "latitude": 23.11667,
+    "longitude": 113.25,
+    "population": 18676605,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:20.215134+00:00",
+      "counts": {
+        "restaurants": 119,
+        "bars_et_sorties": 5,
+        "musees": 23,
+        "monuments": 12,
+        "attractions": 11,
+        "parcs_et_jardins": 18,
+        "hebergements": 61,
+        "lieux_culturels": 9
+      }
+    }
+  },
+  {
+    "id": "nice_fr",
+    "name": "Nice",
+    "country": "France",
+    "country_code": "FR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 53,
+    "geonames_id": 2990440,
+    "latitude": 43.70313,
+    "longitude": 7.26608,
+    "population": 342669,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:50:19.956433+00:00",
+      "counts": {
+        "restaurants": 696,
+        "bars_et_sorties": 162,
+        "musees": 11,
+        "monuments": 105,
+        "attractions": 5,
+        "parcs_et_jardins": 585,
+        "hebergements": 163,
+        "lieux_culturels": 27
+      }
+    }
+  },
+  {
+    "id": "palma_de_mallorca_es",
+    "name": "Palma de Mallorca",
+    "country": "Spain",
+    "country_code": "ES",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 54,
+    "geonames_id": 2512989,
+    "latitude": 39.56939,
+    "longitude": 2.65024,
+    "population": 438234,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Palma/Palma.osm.pbf",
+      "collected_at": "2026-11-25T08:37:51.591456+00:00",
+      "counts": {
+        "restaurants": 358,
+        "bars_et_sorties": 116,
+        "musees": 13,
+        "monuments": 27,
+        "attractions": 20,
+        "parcs_et_jardins": 143,
+        "hebergements": 79,
+        "lieux_culturels": 26
+      }
+    }
+  },
+  {
+    "id": "honolulu_us",
+    "name": "Honolulu",
+    "country": "United States",
+    "country_code": "US",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 55,
+    "geonames_id": 5856195,
+    "latitude": 21.30694,
+    "longitude": -157.85833,
+    "population": 350964,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/north-america/us/hawaii/hawaii-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:31.149871+00:00",
+      "counts": {
+        "restaurants": 120,
+        "bars_et_sorties": 22,
+        "musees": 9,
+        "monuments": 16,
+        "attractions": 3,
+        "parcs_et_jardins": 60,
+        "hebergements": 2,
+        "lieux_culturels": 8
+      }
+    }
+  },
+  {
+    "id": "beijing_cn",
+    "name": "Beijing",
+    "country": "China",
+    "country_code": "CN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 56,
+    "geonames_id": 1816670,
+    "latitude": 39.9075,
+    "longitude": 116.39723,
+    "population": 18960744,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Beijing/Beijing.osm.pbf",
+      "collected_at": "2026-11-25T08:38:01.149287+00:00",
+      "counts": {
+        "restaurants": 179,
+        "bars_et_sorties": 13,
+        "musees": 21,
+        "monuments": 11,
+        "attractions": 35,
+        "parcs_et_jardins": 63,
+        "hebergements": 114,
+        "lieux_culturels": 21
+      }
+    }
+  },
+  {
+    "id": "warsaw_pl",
+    "name": "Warsaw",
+    "country": "Poland",
+    "country_code": "PL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 57,
+    "geonames_id": 756135,
+    "latitude": 52.22977,
+    "longitude": 21.01178,
+    "population": 1702139,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Warsaw/Warsaw.osm.pbf",
+      "collected_at": "2026-11-25T08:39:12.062475+00:00",
+      "counts": {
+        "restaurants": 525,
+        "bars_et_sorties": 264,
+        "musees": 46,
+        "monuments": 720,
+        "attractions": 91,
+        "parcs_et_jardins": 2216,
+        "hebergements": 95,
+        "lieux_culturels": 94
+      }
+    }
+  },
+  {
+    "id": "seville_es",
+    "name": "Seville",
+    "country": "Spain",
+    "country_code": "ES",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 58,
+    "geonames_id": 2510911,
+    "latitude": 37.38283,
+    "longitude": -5.97317,
+    "population": 686741,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:49:50.882550+00:00",
+      "counts": {
+        "restaurants": 312,
+        "bars_et_sorties": 227,
+        "musees": 20,
+        "monuments": 51,
+        "attractions": 29,
+        "parcs_et_jardins": 291,
+        "hebergements": 152,
+        "lieux_culturels": 19
+      }
+    }
+  },
+  {
+    "id": "valencia_es",
+    "name": "Valencia",
+    "country": "Spain",
+    "country_code": "ES",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 59,
+    "geonames_id": 2509954,
+    "latitude": 39.47391,
+    "longitude": -0.37966,
+    "population": 824340,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/spain/valencia/valencia-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:49:42.099420+00:00",
+      "counts": {
+        "restaurants": 724,
+        "bars_et_sorties": 255,
+        "musees": 25,
+        "monuments": 54,
+        "attractions": 14,
+        "parcs_et_jardins": 587,
+        "hebergements": 117,
+        "lieux_culturels": 34
+      }
+    }
+  },
+  {
+    "id": "shenzhen_cn",
+    "name": "Shenzhen",
+    "country": "China",
+    "country_code": "CN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 60,
+    "geonames_id": 1795565,
+    "latitude": 22.54554,
+    "longitude": 114.0683,
+    "population": 17494398,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:20.216793+00:00",
+      "counts": {
+        "restaurants": 47,
+        "bars_et_sorties": 3,
+        "musees": 6,
+        "monuments": 2,
+        "attractions": 1,
+        "parcs_et_jardins": 30,
+        "hebergements": 37,
+        "lieux_culturels": 5
+      }
+    }
+  },
+  {
+    "id": "doha_qa",
+    "name": "Doha",
+    "country": "Qatar",
+    "country_code": "QA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 61,
+    "geonames_id": 290030,
+    "latitude": 25.28545,
+    "longitude": 51.53096,
+    "population": 344939,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.379757+00:00",
+      "counts": {
+        "restaurants": 218,
+        "bars_et_sorties": 2,
+        "musees": 9,
+        "monuments": 4,
+        "attractions": 9,
+        "parcs_et_jardins": 123,
+        "hebergements": 115,
+        "lieux_culturels": 3
+      }
+    }
+  },
+  {
+    "id": "abu_dhabi_ae",
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 62,
+    "geonames_id": 292968,
+    "latitude": 24.45118,
+    "longitude": 54.39696,
+    "population": 1807000,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.381019+00:00",
+      "counts": {
+        "restaurants": 75,
+        "bars_et_sorties": 2,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 2,
+        "parcs_et_jardins": 47,
+        "hebergements": 11,
+        "lieux_culturels": 2
+      }
+    }
+  },
+  {
+    "id": "antalya_tr",
+    "name": "Antalya",
+    "country": "Türkiye",
+    "country_code": "TR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 63,
+    "geonames_id": 323777,
+    "latitude": 36.90812,
+    "longitude": 30.69556,
+    "population": 1335002,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:53:34.751052+00:00",
+      "counts": {
+        "restaurants": 16,
+        "bars_et_sorties": 1,
+        "musees": 2,
+        "monuments": 1,
+        "attractions": 3,
+        "parcs_et_jardins": 126,
+        "hebergements": 23,
+        "lieux_culturels": 3
+      }
+    }
+  },
+  {
+    "id": "fukuoka_jp",
+    "name": "Fukuoka",
+    "country": "Japan",
+    "country_code": "JP",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 64,
+    "geonames_id": 1863967,
+    "latitude": 33.6,
+    "longitude": 130.41667,
+    "population": 1612392,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/japan/kyushu/kyushu-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:52:33.498705+00:00",
+      "counts": {
+        "restaurants": 376,
+        "bars_et_sorties": 163,
+        "musees": 7,
+        "monuments": 56,
+        "attractions": 29,
+        "parcs_et_jardins": 61,
+        "hebergements": 140,
+        "lieux_culturels": 10
+      }
+    }
+  },
+  {
+    "id": "sapporo_jp",
+    "name": "Sapporo",
+    "country": "Japan",
+    "country_code": "JP",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 65,
+    "geonames_id": 2128295,
+    "latitude": 43.06667,
+    "longitude": 141.35,
+    "population": 1973832,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/japan/hokkaido/hokkaido-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:51:26.953810+00:00",
+      "counts": {
+        "restaurants": 516,
+        "bars_et_sorties": 193,
+        "musees": 12,
+        "monuments": 36,
+        "attractions": 19,
+        "parcs_et_jardins": 85,
+        "hebergements": 174,
+        "lieux_culturels": 21
+      }
+    }
+  },
+  {
+    "id": "busan_kr",
+    "name": "Busan",
+    "country": "South Korea",
+    "country_code": "KR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 66,
+    "geonames_id": 1838524,
+    "latitude": 35.10168,
+    "longitude": 129.03004,
+    "population": 3285147,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:52:35.596643+00:00",
+      "counts": {
+        "restaurants": 176,
+        "bars_et_sorties": 5,
+        "musees": 17,
+        "monuments": 15,
+        "attractions": 13,
+        "parcs_et_jardins": 39,
+        "hebergements": 115,
+        "lieux_culturels": 18
+      }
+    }
+  },
+  {
+    "id": "macau_mo",
+    "name": "Macau",
+    "country": "Macau",
+    "country_code": "MO",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 67,
+    "geonames_id": 1821274,
+    "latitude": 22.20056,
+    "longitude": 113.54611,
+    "population": 649335,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:20.218257+00:00",
+      "counts": {
+        "restaurants": 210,
+        "bars_et_sorties": 13,
+        "musees": 27,
+        "monuments": 11,
+        "attractions": 22,
+        "parcs_et_jardins": 135,
+        "hebergements": 80,
+        "lieux_culturels": 26
+      }
+    }
+  },
+  {
+    "id": "edinburgh_gb",
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 68,
+    "geonames_id": 2650225,
+    "latitude": 55.95206,
+    "longitude": -3.19648,
+    "population": 514990,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Edinburgh/Edinburgh.osm.pbf",
+      "collected_at": "2026-11-25T08:38:27.675087+00:00",
+      "counts": {
+        "restaurants": 499,
+        "bars_et_sorties": 344,
+        "musees": 22,
+        "monuments": 207,
+        "attractions": 87,
+        "parcs_et_jardins": 7523,
+        "hebergements": 282,
+        "lieux_culturels": 58
+      }
+    }
+  },
+  {
+    "id": "montreal_ca",
+    "name": "Montreal",
+    "country": "Canada",
+    "country_code": "CA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 69,
+    "geonames_id": 6077243,
+    "latitude": 45.50884,
+    "longitude": -73.58781,
+    "population": 1762949,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Montreal/Montreal.osm.pbf",
+      "collected_at": "2026-11-25T08:39:01.357417+00:00",
+      "counts": {
+        "restaurants": 585,
+        "bars_et_sorties": 135,
+        "musees": 8,
+        "monuments": 57,
+        "attractions": 3,
+        "parcs_et_jardins": 175,
+        "hebergements": 75,
+        "lieux_culturels": 53
+      }
+    }
+  },
+  {
+    "id": "cancun_mx",
+    "name": "Cancún",
+    "country": "Mexico",
+    "country_code": "MX",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 70,
+    "geonames_id": 3531673,
+    "latitude": 21.17429,
+    "longitude": -86.84656,
+    "population": 888797,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/north-america/mexico/mexico-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:55:01.341745+00:00",
+      "counts": {
+        "restaurants": 18,
+        "bars_et_sorties": 2,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 59,
+        "hebergements": 22,
+        "lieux_culturels": 0
+      }
+    }
+  },
+  {
+    "id": "bologna_it",
+    "name": "Bologna",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 71,
+    "geonames_id": 3181928,
+    "latitude": 44.49381,
+    "longitude": 11.33875,
+    "population": 394843,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:28.869352+00:00",
+      "counts": {
+        "restaurants": 418,
+        "bars_et_sorties": 254,
+        "musees": 44,
+        "monuments": 62,
+        "attractions": 31,
+        "parcs_et_jardins": 241,
+        "hebergements": 114,
+        "lieux_culturels": 92
+      }
+    }
+  },
+  {
+    "geonames_note": "City record, not the entire island.",
+    "id": "rhodes_gr",
+    "name": "Rhodes",
+    "country": "Greece",
+    "country_code": "GR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 72,
+    "geonames_id": 400666,
+    "latitude": 36.43556,
+    "longitude": 28.22199,
+    "population": 56128,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:07.665453+00:00",
+      "counts": {
+        "restaurants": 229,
+        "bars_et_sorties": 88,
+        "musees": 8,
+        "monuments": 15,
+        "attractions": 14,
+        "parcs_et_jardins": 69,
+        "hebergements": 134,
+        "lieux_culturels": 8
+      },
+      "perimeter_note": "Le centre de Rhodes représente la ville."
+    }
+  },
+  {
+    "id": "verona_it",
+    "name": "Verona",
+    "country": "Italy",
+    "country_code": "IT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 73,
+    "geonames_id": 3164527,
+    "latitude": 45.43854,
+    "longitude": 10.9938,
+    "population": 258031,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:28.870686+00:00",
+      "counts": {
+        "restaurants": 278,
+        "bars_et_sorties": 90,
+        "musees": 19,
+        "monuments": 44,
+        "attractions": 62,
+        "parcs_et_jardins": 118,
+        "hebergements": 89,
+        "lieux_culturels": 15
+      }
+    }
+  },
+  {
+    "id": "delhi_in",
+    "name": "Delhi",
+    "country": "India",
+    "country_code": "IN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 74,
+    "geonames_id": 1273294,
+    "latitude": 28.65195,
+    "longitude": 77.23149,
+    "population": 11034555,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/NewDelhi/NewDelhi.osm.pbf",
+      "collected_at": "2026-11-25T08:38:28.920305+00:00",
+      "counts": {
+        "restaurants": 39,
+        "bars_et_sorties": 2,
+        "musees": 11,
+        "monuments": 14,
+        "attractions": 23,
+        "parcs_et_jardins": 36,
+        "hebergements": 73,
+        "lieux_culturels": 6
+      },
+      "perimeter_note": "Le point GeoNames correspond à Delhi. La région métropolitaine est plus vaste."
+    }
+  },
+  {
+    "id": "porto_pt",
+    "name": "Porto",
+    "country": "Portugal",
+    "country_code": "PT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 75,
+    "geonames_id": 2735943,
+    "latitude": 41.1485,
+    "longitude": -8.61097,
+    "population": 252687,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Porto/Porto.osm.pbf",
+      "collected_at": "2026-11-25T08:38:38.504355+00:00",
+      "counts": {
+        "restaurants": 811,
+        "bars_et_sorties": 224,
+        "musees": 58,
+        "monuments": 94,
+        "attractions": 122,
+        "parcs_et_jardins": 1479,
+        "hebergements": 511,
+        "lieux_culturels": 35
+      }
+    }
+  },
+  {
+    "id": "ho_chi_minh_city_vn",
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "country_code": "VN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 76,
+    "geonames_id": 1566083,
+    "latitude": 10.82302,
+    "longitude": 106.62965,
+    "population": 14002598,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Saigon/Saigon.osm.pbf",
+      "collected_at": "2026-11-25T08:38:48.004092+00:00",
+      "counts": {
+        "restaurants": 16,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 18,
+        "hebergements": 11,
+        "lieux_culturels": 0
+      }
+    }
+  },
+  {
+    "id": "buenos_aires_ar",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "country_code": "AR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 77,
+    "geonames_id": 3435910,
+    "latitude": -34.61315,
+    "longitude": -58.37723,
+    "population": 2891082,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/BuenosAires/BuenosAires.osm.pbf",
+      "collected_at": "2026-11-25T08:39:03.873949+00:00",
+      "counts": {
+        "restaurants": 539,
+        "bars_et_sorties": 139,
+        "musees": 50,
+        "monuments": 99,
+        "attractions": 44,
+        "parcs_et_jardins": 211,
+        "hebergements": 331,
+        "lieux_culturels": 62
+      }
+    }
+  },
+  {
+    "id": "marne_la_vallee_fr",
+    "name": "Marne-la-Vallée",
+    "country": "France",
+    "country_code": "FR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 78,
+    "geonames_id": 12278193,
+    "latitude": 48.83584,
+    "longitude": 2.64241,
+    "population": 318325,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:54:47.712426+00:00",
+      "counts": {
+        "restaurants": 60,
+        "bars_et_sorties": 1,
+        "musees": 0,
+        "monuments": 7,
+        "attractions": 0,
+        "parcs_et_jardins": 56,
+        "hebergements": 10,
+        "lieux_culturels": 9
+      },
+      "perimeter_note": "Le point GeoNames représente une destination qui s’étend sur plusieurs communes."
+    }
+  },
+  {
+    "id": "rio_de_janeiro_br",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "country_code": "BR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 79,
+    "geonames_id": 3451190,
+    "latitude": -22.90642,
+    "longitude": -43.18223,
+    "population": 6747815,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/RiodeJaneiro/RiodeJaneiro.osm.pbf",
+      "collected_at": "2026-11-25T08:39:01.166098+00:00",
+      "counts": {
+        "restaurants": 284,
+        "bars_et_sorties": 149,
+        "musees": 48,
+        "monuments": 59,
+        "attractions": 32,
+        "parcs_et_jardins": 118,
+        "hebergements": 99,
+        "lieux_culturels": 49
+      }
+    }
+  },
+  {
+    "id": "krakow_pl",
+    "name": "Kraków",
+    "country": "Poland",
+    "country_code": "PL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 80,
+    "geonames_id": 3094802,
+    "latitude": 50.06143,
+    "longitude": 19.93658,
+    "population": 816614,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Cracow/Cracow.osm.pbf",
+      "collected_at": "2026-11-25T08:39:11.155661+00:00",
+      "counts": {
+        "restaurants": 490,
+        "bars_et_sorties": 254,
+        "musees": 68,
+        "monuments": 336,
+        "attractions": 76,
+        "parcs_et_jardins": 440,
+        "hebergements": 348,
+        "lieux_culturels": 58
+      }
+    }
+  },
+  {
+    "id": "heraklion_gr",
+    "name": "Heraklion",
+    "country": "Greece",
+    "country_code": "GR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 81,
+    "geonames_id": 261745,
+    "latitude": 35.32787,
+    "longitude": 25.14341,
+    "population": 137154,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:07.667414+00:00",
+      "counts": {
+        "restaurants": 126,
+        "bars_et_sorties": 21,
+        "musees": 7,
+        "monuments": 12,
+        "attractions": 9,
+        "parcs_et_jardins": 66,
+        "hebergements": 54,
+        "lieux_culturels": 7
+      }
+    }
+  },
+  {
+    "id": "johor_bahru_my",
+    "name": "Johor Bahru",
+    "country": "Malaysia",
+    "country_code": "MY",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 82,
+    "geonames_id": 1732752,
+    "latitude": 1.4655,
+    "longitude": 103.7578,
+    "population": 858118,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:45:16.746017+00:00",
+      "counts": {
+        "restaurants": 127,
+        "bars_et_sorties": 6,
+        "musees": 5,
+        "monuments": 0,
+        "attractions": 5,
+        "parcs_et_jardins": 12,
+        "hebergements": 46,
+        "lieux_culturels": 3
+      }
+    }
+  },
+  {
+    "id": "hanoi_vn",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "country_code": "VN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 83,
+    "geonames_id": 1581130,
+    "latitude": 21.0245,
+    "longitude": 105.84117,
+    "population": 8053663,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/vietnam/vietnam-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:54:38.820283+00:00",
+      "counts": {
+        "restaurants": 884,
+        "bars_et_sorties": 174,
+        "musees": 17,
+        "monuments": 20,
+        "attractions": 41,
+        "parcs_et_jardins": 113,
+        "hebergements": 626,
+        "lieux_culturels": 25
+      }
+    }
+  },
+  {
+    "id": "tel_aviv_il",
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "country_code": "IL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 84,
+    "geonames_id": 293397,
+    "latitude": 32.08088,
+    "longitude": 34.78057,
+    "population": 432892,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:53:29.998197+00:00",
+      "counts": {
+        "restaurants": 226,
+        "bars_et_sorties": 118,
+        "musees": 11,
+        "monuments": 34,
+        "attractions": 2,
+        "parcs_et_jardins": 184,
+        "hebergements": 83,
+        "lieux_culturels": 17
+      }
+    }
+  },
+  {
+    "id": "sharjah_ae",
+    "name": "Sharjah",
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 85,
+    "geonames_id": 292672,
+    "latitude": 25.3342,
+    "longitude": 55.41221,
+    "population": 1800000,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.383120+00:00",
+      "counts": {
+        "restaurants": 106,
+        "bars_et_sorties": 3,
+        "musees": 2,
+        "monuments": 0,
+        "attractions": 1,
+        "parcs_et_jardins": 14,
+        "hebergements": 18,
+        "lieux_culturels": 1
+      }
+    }
+  },
+  {
+    "id": "thessaloniki_gr",
+    "name": "Thessaloniki",
+    "country": "Greece",
+    "country_code": "GR",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 86,
+    "geonames_id": 734077,
+    "latitude": 40.64072,
+    "longitude": 22.93493,
+    "population": 317778,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:47:07.671584+00:00",
+      "counts": {
+        "restaurants": 277,
+        "bars_et_sorties": 164,
+        "musees": 20,
+        "monuments": 72,
+        "attractions": 16,
+        "parcs_et_jardins": 90,
+        "hebergements": 100,
+        "lieux_culturels": 22
+      }
+    }
+  },
+  {
+    "id": "lima_pe",
+    "name": "Lima",
+    "country": "Peru",
+    "country_code": "PE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 87,
+    "geonames_id": 3936456,
+    "latitude": -12.04318,
+    "longitude": -77.02824,
+    "population": 7737002,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Lima/Lima.osm.pbf",
+      "collected_at": "2026-11-25T08:39:13.375847+00:00",
+      "counts": {
+        "restaurants": 201,
+        "bars_et_sorties": 23,
+        "musees": 45,
+        "monuments": 51,
+        "attractions": 27,
+        "parcs_et_jardins": 264,
+        "hebergements": 58,
+        "lieux_culturels": 22
+      }
+    }
+  },
+  {
+    "id": "medina_sa",
+    "name": "Medina",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 88,
+    "geonames_id": 109223,
+    "latitude": 24.46861,
+    "longitude": 39.61417,
+    "population": 1300000,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.384423+00:00",
+      "counts": {
+        "restaurants": 45,
+        "bars_et_sorties": 0,
+        "musees": 5,
+        "monuments": 0,
+        "attractions": 2,
+        "parcs_et_jardins": 7,
+        "hebergements": 333,
+        "lieux_culturels": 12
+      }
+    }
+  },
+  {
+    "id": "tbilisi_ge",
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "country_code": "GE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 89,
+    "geonames_id": 611717,
+    "latitude": 41.69143,
+    "longitude": 44.83412,
+    "population": 1049498,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/georgia/georgia-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:54:07.719352+00:00",
+      "counts": {
+        "restaurants": 80,
+        "bars_et_sorties": 17,
+        "musees": 4,
+        "monuments": 45,
+        "attractions": 15,
+        "parcs_et_jardins": 180,
+        "hebergements": 223,
+        "lieux_culturels": 3
+      }
+    }
+  },
+  {
+    "id": "riyadh_sa",
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 90,
+    "geonames_id": 108410,
+    "latitude": 24.68773,
+    "longitude": 46.72185,
+    "population": 4205961,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.385626+00:00",
+      "counts": {
+        "restaurants": 17,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 28,
+        "hebergements": 16,
+        "lieux_culturels": 0
+      }
+    }
+  },
+  {
+    "id": "tallinn_ee",
+    "name": "Tallinn",
+    "country": "Estonia",
+    "country_code": "EE",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 91,
+    "geonames_id": 588409,
+    "latitude": 59.43696,
+    "longitude": 24.75353,
+    "population": 394024,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Tallinn/Tallinn.osm.pbf",
+      "collected_at": "2026-11-25T08:39:12.634956+00:00",
+      "counts": {
+        "restaurants": 331,
+        "bars_et_sorties": 145,
+        "musees": 51,
+        "monuments": 60,
+        "attractions": 17,
+        "parcs_et_jardins": 453,
+        "hebergements": 116,
+        "lieux_culturels": 44
+      }
+    }
+  },
+  {
+    "id": "marrakech_ma",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "country_code": "MA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 92,
+    "geonames_id": 2542997,
+    "latitude": 31.63416,
+    "longitude": -7.99994,
+    "population": 995871,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/africa/morocco/morocco-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:54:52.638173+00:00",
+      "counts": {
+        "restaurants": 370,
+        "bars_et_sorties": 41,
+        "musees": 12,
+        "monuments": 4,
+        "attractions": 20,
+        "parcs_et_jardins": 79,
+        "hebergements": 772,
+        "lieux_culturels": 4
+      }
+    }
+  },
+  {
+    "id": "mecca_sa",
+    "name": "Mecca",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 93,
+    "geonames_id": 104515,
+    "latitude": 21.42664,
+    "longitude": 39.82563,
+    "population": 1578722,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:43:52.386914+00:00",
+      "counts": {
+        "restaurants": 53,
+        "bars_et_sorties": 0,
+        "musees": 1,
+        "monuments": 1,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 459,
+        "lieux_culturels": 2
+      }
+    }
+  },
+  {
+    "id": "denpasar_id",
+    "name": "Denpasar",
+    "country": "Indonesia",
+    "country_code": "ID",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 94,
+    "geonames_id": 1645528,
+    "latitude": -8.65,
+    "longitude": 115.21667,
+    "population": 670210,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/indonesia/nusa-tenggara/nusa-tenggara-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:54:57.897315+00:00",
+      "counts": {
+        "restaurants": 53,
+        "bars_et_sorties": 0,
+        "musees": 2,
+        "monuments": 5,
+        "attractions": 2,
+        "parcs_et_jardins": 17,
+        "hebergements": 68,
+        "lieux_culturels": 6
+      }
+    }
+  },
+  {
+    "id": "punta_cana_do",
+    "name": "Punta Cana",
+    "country": "Dominican Republic",
+    "country_code": "DO",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 95,
+    "geonames_id": 3494242,
+    "latitude": 18.58182,
+    "longitude": -68.40431,
+    "population": 100023,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/central-america/haiti-and-domrep/haiti-and-domrep-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:55:00.810948+00:00",
+      "counts": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 3,
+        "hebergements": 1,
+        "lieux_culturels": 0
+      },
+      "perimeter_note": "Le point GeoNames représente une partie de la zone touristique littorale."
+    }
+  },
+  {
+    "id": "santiago_cl",
+    "name": "Santiago",
+    "country": "Chile",
+    "country_code": "CL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 96,
+    "geonames_id": 3871336,
+    "latitude": -33.45694,
+    "longitude": -70.64827,
+    "population": 4837295,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Santiago/Santiago.osm.pbf",
+      "collected_at": "2026-11-25T08:39:21.026638+00:00",
+      "counts": {
+        "restaurants": 338,
+        "bars_et_sorties": 25,
+        "musees": 17,
+        "monuments": 60,
+        "attractions": 6,
+        "parcs_et_jardins": 193,
+        "hebergements": 58,
+        "lieux_culturels": 45
+      }
+    }
+  },
+  {
+    "id": "vilnius_lt",
+    "name": "Vilnius",
+    "country": "Lithuania",
+    "country_code": "LT",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 97,
+    "geonames_id": 593116,
+    "latitude": 54.68916,
+    "longitude": 25.2798,
+    "population": 542366,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:55:28.331562+00:00",
+      "counts": {
+        "restaurants": 355,
+        "bars_et_sorties": 162,
+        "musees": 54,
+        "monuments": 126,
+        "attractions": 30,
+        "parcs_et_jardins": 72,
+        "hebergements": 104,
+        "lieux_culturels": 34
+      }
+    }
+  },
+  {
+    "id": "jerusalem_il",
+    "name": "Jerusalem",
+    "country": "Israel",
+    "country_code": "IL",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 98,
+    "geonames_id": 281184,
+    "latitude": 31.76904,
+    "longitude": 35.21633,
+    "population": 971800,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Jerusalem/Jerusalem.osm.pbf",
+      "collected_at": "2026-11-25T08:39:08.970333+00:00",
+      "counts": {
+        "restaurants": 148,
+        "bars_et_sorties": 45,
+        "musees": 28,
+        "monuments": 22,
+        "attractions": 16,
+        "parcs_et_jardins": 337,
+        "hebergements": 98,
+        "lieux_culturels": 27
+      },
+      "perimeter_note": "Le cercle est centré sur le point GeoNames et peut traverser des limites administratives."
+    }
+  },
+  {
+    "id": "zhuhai_cn",
+    "name": "Zhuhai",
+    "country": "China",
+    "country_code": "CN",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 99,
+    "geonames_id": 1790437,
+    "latitude": 22.27694,
+    "longitude": 113.56778,
+    "population": 2207090,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf",
+      "collected_at": "2026-11-25T08:48:20.219662+00:00",
+      "counts": {
+        "restaurants": 9,
+        "bars_et_sorties": 1,
+        "musees": 1,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 33,
+        "hebergements": 9,
+        "lieux_culturels": 5
+      }
+    }
+  },
+  {
+    "id": "cairo_eg",
+    "name": "Cairo",
+    "country": "Egypt",
+    "country_code": "EG",
+    "euromonitor_year": 2024,
+    "euromonitor_rank": 100,
+    "geonames_id": 360630,
+    "latitude": 30.06263,
+    "longitude": 31.24967,
+    "population": 9606916,
+    "osm": {
+      "radius_m": 2000,
+      "source": "pbf",
+      "source_url": "https://download.bbbike.org/osm/bbbike/Cairo/Cairo.osm.pbf",
+      "collected_at": "2026-11-25T08:39:25.706198+00:00",
+      "counts": {
+        "restaurants": 36,
+        "bars_et_sorties": 7,
+        "musees": 8,
+        "monuments": 2,
+        "attractions": 7,
+        "parcs_et_jardins": 33,
+        "hebergements": 60,
+        "lieux_culturels": 6
+      }
+    }
+  }
+]
