@@ -1,5 +1,3 @@
-import os
-import httpx
 from src.traveler_profiles import TRAVELER_PROFILES
 from src.questionnaire import QUESTIONS
 from dotenv import load_dotenv
@@ -7,17 +5,13 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from src.vectorizer import create_user_vector
 from src.similarity import find_traveler_profile
+from src.chat.router import router as chat_router
 
 load_dotenv()
 
-OLLAMA_HOST = os.getenv("OLLAMA_HOST")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL")
-
 app = FastAPI(title="VibnGo AI Service")
+app.include_router(chat_router)
 
-
-class ChatRequest(BaseModel):
-    prompt: str
 
 class ProfileRequest(BaseModel):
     responses: dict[int, str]
@@ -36,17 +30,6 @@ def create_profile_vector(request: ProfileRequest):
         "vector": vector,
         "traveler_profile": traveler_profile
     }
-
-@app.post("/chat")
-async def chat(request: ChatRequest):
-    async with httpx.AsyncClient() as client:
-        response = await client.post(
-            f"{OLLAMA_HOST}/api/generate",
-            json={"model": OLLAMA_MODEL, "prompt": request.prompt, "stream": False},
-            timeout=60.0,
-        )
-        response.raise_for_status()
-        return response.json()
 
 @app.get("/profiles")
 def get_traveler_profiles():
