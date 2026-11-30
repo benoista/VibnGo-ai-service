@@ -1,5 +1,7 @@
 from contextlib import asynccontextmanager
+
 from fastapi import APIRouter, Depends, FastAPI, HTTPException
+
 from src.chat import service
 from src.chat.config import OllamaSettings, get_settings
 from src.chat.ollama_client import (
@@ -8,7 +10,7 @@ from src.chat.ollama_client import (
     OllamaTimeoutError,
     OllamaUnavailableError,
 )
-from src.chat.schemas import ChatRequest
+from src.chat.schemas import ChatRequest, ChatResponse
 
 ERRORS = {
     OllamaUnavailableError: (503, "The chat service is unavailable."),
@@ -27,7 +29,7 @@ async def lifespan(app: FastAPI):
 router = APIRouter(lifespan=lifespan)
 
 
-@router.post("/chat")
+@router.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest, settings: OllamaSettings = Depends(get_settings)):
     try:
         return await service.reply(request, settings)

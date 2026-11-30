@@ -66,12 +66,61 @@ Health check.
 
 ### `POST /chat`
 
-Forwards a prompt to Ollama and returns its response.
+Travel assistant backed by Ollama (`/api/chat`). The service is stateless: the caller keeps the conversation history and sends it with each message. An English system prompt is added and tells the model to reply in `language`, and only the last 10 exchanges (20 messages) of `history` are sent to the model. Without RAG, the assistant does not state prices, schedules, weather or events.
 
 Request body:
 
 ```json
-{ "prompt": "Hello, how are you?" }
+{
+  "message": "Je cherche une ville calme",
+  "history": [
+    { "role": "user", "content": "Je pars de Lyon pour un week-end." },
+    { "role": "assistant", "content": "Plutôt mer, montagne ou ville ?" }
+  ],
+  "summary": null,
+  "traveler_profile_code": "voyageur_zen",
+  "language": "fr"
+}
+```
+
+| Field                   | Rules                                                                                              |
+| ----------------------- | -------------------------------------------------------------------------------------------------- |
+| `message`               | Required, not blank, at most 2000 characters.                                                      |
+| `history`               | Optional, at most 100 messages. `role` is `user` or `assistant`; `content` is not blank, at most 4000 characters. |
+| `summary`               | Optional, at most 4000 characters. Summary of earlier exchanges, added to the system prompt.       |
+| `traveler_profile_code` | Optional, at most 64 characters. Accepted but not used yet.                                        |
+| `language`              | Optional, `fr` or `en` (case-insensitive). Defaults to `fr` when missing, `null` or empty.         |
+
+Response:
+
+```json
+{
+  "reply": "…",
+  "intent": null,
+  "summary": null,
+  "summarized_messages": 0,
+  "extracted_preferences": []
+}
+```
+
+`intent`, `summary`, `summarized_messages` and `extracted_preferences` always have these default values for now.
+
+Errors:
+
+| Status | Cause                                                           |
+| ------ | --------------------------------------------------------------- |
+| 422    | Invalid request body.                                           |
+| 502    | Ollama returned an error (for example, missing model) or an invalid response. |
+| 503    | Ollama is unreachable.                                          |
+| 504    | Ollama did not respond within `OLLAMA_TIMEOUT` seconds.         |
+
+## Tests
+
+Tests mock Ollama and do not need it to run:
+
+```bash
+pip install -r requirements-dev.txt
+pytest
 ```
 
 ## Import the destination catalog

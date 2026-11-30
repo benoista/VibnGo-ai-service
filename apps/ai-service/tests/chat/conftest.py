@@ -13,7 +13,11 @@ class FakeOllama:
     def __init__(self):
         self.requests = []
         self.status_code = 200
-        self.payload = {"model": OLLAMA_MODEL, "response": "Bonjour", "done": True}
+        self.payload = {
+            "model": OLLAMA_MODEL,
+            "message": {"role": "assistant", "content": "Bonjour"},
+            "done": True,
+        }
         self.content = None
         self.error = None
 

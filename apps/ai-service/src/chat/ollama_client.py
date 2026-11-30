@@ -1,4 +1,5 @@
 import httpx
+
 from src.chat.config import OllamaSettings
 
 
@@ -18,12 +19,12 @@ class OllamaResponseError(OllamaError):
     pass
 
 
-async def generate(prompt: str, settings: OllamaSettings):
+async def chat(messages: list[dict], options: dict, settings: OllamaSettings) -> str:
     try:
         async with httpx.AsyncClient() as client:
             response = await client.post(
-                f"{settings.host}/api/generate",
-                json={"model": settings.model, "prompt": prompt, "stream": False},
+                f"{settings.host}/api/chat",
+                json={"model": settings.model, "messages": messages, "options": options, "stream": False},
                 timeout=settings.timeout,
             )
     except httpx.TimeoutException as error:
@@ -41,6 +42,8 @@ async def generate(prompt: str, settings: OllamaSettings):
         data = response.json()
     except ValueError as error:
         raise OllamaResponseError("Ollama returned invalid JSON") from error
-    if not isinstance(data, dict) or not isinstance(data.get("response"), str):
+    message = data.get("message") if isinstance(data, dict) else None
+    content = message.get("content") if isinstance(message, dict) else None
+    if not isinstance(content, str) or not content.strip():
         raise OllamaResponseError("Ollama response has no text")
-    return data
+    return content.strip()
