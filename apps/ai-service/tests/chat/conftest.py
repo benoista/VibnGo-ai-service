@@ -3,6 +3,7 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 from main import app
+from src.chat.config import get_settings
 
 OLLAMA_HOST = "http://ollama.test"
 OLLAMA_MODEL = "mistral"
@@ -13,6 +14,8 @@ class FakeOllama:
         self.requests = []
         self.status_code = 200
         self.payload = {"model": OLLAMA_MODEL, "response": "Bonjour", "done": True}
+        self.content = None
+        self.error = None
 
     def handle(self, request: httpx.Request) -> httpx.Response:
         self.requests.append(
@@ -23,7 +26,21 @@ class FakeOllama:
                 "timeout": request.extensions["timeout"],
             }
         )
+        if self.error is not None:
+            raise self.error("simulated", request=request)
+        if self.content is not None:
+            return httpx.Response(self.status_code, content=self.content)
         return httpx.Response(self.status_code, json=self.payload)
+
+
+@pytest.fixture(autouse=True)
+def ollama_env(monkeypatch):
+    monkeypatch.setenv("OLLAMA_HOST", OLLAMA_HOST)
+    monkeypatch.setenv("OLLAMA_MODEL", OLLAMA_MODEL)
+    monkeypatch.delenv("OLLAMA_TIMEOUT", raising=False)
+    get_settings.cache_clear()
+    yield
+    get_settings.cache_clear()
 
 
 @pytest.fixture
@@ -34,12 +51,11 @@ def fake_ollama(monkeypatch):
     def async_client(*args, **kwargs):
         return real_async_client(*args, transport=httpx.MockTransport(fake.handle), **kwargs)
 
-    monkeypatch.setenv("OLLAMA_HOST", OLLAMA_HOST)
-    monkeypatch.setenv("OLLAMA_MODEL", OLLAMA_MODEL)
     monkeypatch.setattr("src.chat.ollama_client.httpx.AsyncClient", async_client)
     return fake
 
 
 @pytest.fixture
 def client():
-    return TestClient(app, raise_server_exceptions=False)
+    with TestClient(app, raise_server_exceptions=False) as test_client:
+        yield test_client

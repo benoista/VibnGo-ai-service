@@ -28,6 +28,7 @@ FastAPI service that exposes a chat endpoint backed by [Ollama](https://ollama.c
 | -------------- | ---------------------------------------------------------------------------- |
 | `OLLAMA_HOST`  | URL of the Ollama server (e.g. `http://host.docker.internal:11434` in dev). |
 | `OLLAMA_MODEL` | Model name to use for generation (e.g. `mistral`).                          |
+| `OLLAMA_TIMEOUT` | Optional. Seconds to wait for Ollama (default `60`).                       |
 
 ## Running
 
