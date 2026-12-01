@@ -1,4 +1,6 @@
+from src.chat.privacy import Masker
 from src.chat.schemas import ChatRequest, Language
+from src.traveler_profiles import TRAVELER_PROFILES
 
 # 10 exchanges, one user message and one assistant reply each.
 MAX_CONTEXT_MESSAGES = 20
@@ -28,11 +30,27 @@ Rules:
 
 SUMMARY_HEADER = "Summary of the earlier conversation with the user:"
 
+PROFILE_HEADER = (
+    "The user's travel style, from a questionnaire. Use it as a hint only: "
+    "what the user says in the conversation takes precedence. "
+    "It is not the user's name: never call the user by it."
+)
+
 LANGUAGE_NAMES = {"fr": "French", "en": "English"}
 
 
-def build_system_prompt(summary: str | None, language: Language) -> str:
+def build_profile_section(traveler_profile_code: str) -> str:
+    # Only the public name and description: the questionnaire vector never reaches the model.
+    profile = TRAVELER_PROFILES[traveler_profile_code]
+    return f"{PROFILE_HEADER}\n{profile['name']}: {profile['description']}"
+
+
+def build_system_prompt(
+    summary: str | None, language: Language, traveler_profile_code: str | None = None
+) -> str:
     sections = [SYSTEM_PROMPT]
+    if traveler_profile_code:
+        sections.append(build_profile_section(traveler_profile_code))
     if summary:
         sections.append(f"{SUMMARY_HEADER}\n{summary}")
     # The language comes from the caller: a 7B model does not reliably detect it.
@@ -41,11 +59,15 @@ def build_system_prompt(summary: str | None, language: Language) -> str:
     return "\n\n".join(sections)
 
 
-def build_messages(request: ChatRequest) -> list[dict]:
+def build_messages(request: ChatRequest, masker: Masker) -> list[dict]:
     # Ollama's Mistral template keeps a single system prompt, so the summary goes in it.
     history = request.history[-MAX_CONTEXT_MESSAGES:]
+    summary = masker.mask(request.summary) if request.summary else None
     return [
-        {"role": "system", "content": build_system_prompt(request.summary, request.language)},
-        *({"role": message.role, "content": message.content} for message in history),
-        {"role": "user", "content": request.message},
+        {
+            "role": "system",
+            "content": build_system_prompt(summary, request.language, request.traveler_profile_code),
+        },
+        *({"role": message.role, "content": masker.mask(message.content)} for message in history),
+        {"role": "user", "content": masker.mask(request.message)},
     ]

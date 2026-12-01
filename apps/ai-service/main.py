@@ -1,3 +1,4 @@
+import logging
 from src.traveler_profiles import TRAVELER_PROFILES
 from src.questionnaire import QUESTIONS
 from dotenv import load_dotenv
@@ -8,6 +9,7 @@ from src.similarity import find_traveler_profile
 from src.chat.router import router as chat_router
 
 load_dotenv()
+logging.basicConfig(level=logging.INFO, format="%(levelname)s:     %(name)s - %(message)s")
 
 app = FastAPI(title="VibnGo AI Service")
 app.include_router(chat_router)

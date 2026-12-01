@@ -1,3 +1,6 @@
+import json
+import logging
+import re
 import httpx
 import pytest
 from src.chat.config import get_settings
@@ -11,6 +14,7 @@ from src.chat.schemas import (
     MAX_PROFILE_CODE_LENGTH,
     MAX_SUMMARY_LENGTH,
 )
+from src.traveler_profiles import TRAVELER_PROFILES
 from tests.chat.conftest import OLLAMA_HOST, OLLAMA_MODEL
 
 UNAVAILABLE = "The chat service is unavailable."
@@ -239,3 +243,106 @@ def test_chat_error_messages_hide_internal_details(client, fake_ollama):
     assert "ollama.test" not in body
     assert "model" not in body
     assert "404" not in body
+
+
+EMAIL = "jean.dupont@gmail.com"
+PHONE = "06 12 34 56 78"
+
+
+def test_chat_adds_traveler_profile_to_system_prompt(client, fake_ollama):
+    client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": "voyageur_zen"})
+
+    system = fake_ollama.requests[0]["json"]["messages"][0]["content"]
+    assert "Voyageur Zen: Vous aimez voyager à votre rythme" in system
+
+
+@pytest.mark.parametrize("code", [None, ""])
+def test_chat_without_traveler_profile(client, fake_ollama, code):
+    response = client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": code})
+
+    assert response.status_code == 200
+    assert "Traveler profile" not in fake_ollama.requests[0]["json"]["messages"][0]["content"]
+
+
+@pytest.mark.parametrize("code", ["voyageur_inconnu", "Voyageur_Zen", "voyageur_zen "])
+def test_chat_rejects_unknown_traveler_profile(client, fake_ollama, code):
+    response = client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": code})
+
+    assert response.status_code == 422
+    assert fake_ollama.requests == []
+
+
+def test_chat_never_sends_profile_vector_to_ollama(client, fake_ollama):
+    for code in TRAVELER_PROFILES:
+        client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": code})
+
+    for request, code in zip(fake_ollama.requests, TRAVELER_PROFILES):
+        payload = json.dumps(request["json"], ensure_ascii=False)
+        assert "vector" not in payload
+        assert json.dumps(TRAVELER_PROFILES[code]["vector"]) not in payload
+        assert not any(str(value) in payload for value in TRAVELER_PROFILES[code]["vector"] if value != 0)
+
+
+def test_chat_masks_personal_data_everywhere_before_ollama(client, fake_ollama):
+    client.post(
+        "/chat",
+        json={
+            "message": f"Mon mail est {EMAIL}, mon numéro {PHONE}.",
+            "history": [
+                {"role": "user", "content": f"Contacte-moi au +33 6 12 34 56 78 ou {EMAIL}"},
+                {"role": "assistant", "content": f"Je ne peux pas écrire à {EMAIL}."},
+            ],
+            "summary": f"L'utilisateur a donné son e-mail {EMAIL}.",
+        },
+    )
+
+    payload = json.dumps(fake_ollama.requests[0]["json"], ensure_ascii=False)
+    assert EMAIL not in payload
+    assert PHONE not in payload
+    assert "+33 6 12 34 56 78" not in payload
+    tokens = set(re.findall(r"\[email:[0-9a-f-]{36}\]", payload))
+    assert len(tokens) == 1
+    assert payload.count(tokens.pop()) == 4
+
+
+def test_chat_restores_personal_data_in_reply(client, fake_ollama):
+    fake_ollama.echo = True
+
+    response = client.post("/chat", json={"message": f"Note bien : {EMAIL} et {PHONE}"})
+
+    assert response.json()["reply"] == f"Note bien : {EMAIL} et {PHONE}"
+    assert EMAIL not in json.dumps(fake_ollama.requests[0]["json"])
+
+
+def test_chat_logs_metadata_only(client, fake_ollama, caplog):
+    caplog.set_level(logging.DEBUG)
+
+    client.post(
+        "/chat",
+        json={
+            "message": f"Mon mail est {EMAIL}, mon numéro {PHONE}.",
+            "history": [{"role": "user", "content": "Je pars de Lyon."}],
+            "summary": "Préfère la mer.",
+            "traveler_profile_code": "voyageur_zen",
+        },
+    )
+
+    logs = "\n".join(record.getMessage() for record in caplog.records)
+    for secret in [EMAIL, PHONE, "Je pars de Lyon", "Préfère la mer", "Voyageur Zen", "[email:", "[phone:"]:
+        assert secret not in logs
+    assert json.dumps(TRAVELER_PROFILES["voyageur_zen"]["vector"]) not in logs
+    chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
+    assert len(chat_logs) == 1
+    assert re.fullmatch(r"chat status=200 duration_ms=\d+ intent=None error=None", chat_logs[0])
+
+
+def test_chat_logs_metadata_only_on_error(client, fake_ollama, caplog):
+    caplog.set_level(logging.DEBUG)
+    fake_ollama.error = httpx.ConnectError
+
+    client.post("/chat", json={"message": f"Mon mail est {EMAIL}"})
+
+    logs = "\n".join(record.getMessage() for record in caplog.records)
+    assert EMAIL not in logs
+    chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
+    assert re.fullmatch(r"chat status=503 duration_ms=\d+ intent=None error=OllamaUnavailableError", chat_logs[0])

@@ -1,6 +1,7 @@
 from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, StringConstraints, field_validator
+from src.traveler_profiles import TRAVELER_PROFILES
 
 MAX_MESSAGE_LENGTH = 2000
 MAX_HISTORY_CONTENT_LENGTH = 4000
@@ -33,6 +34,15 @@ class ChatRequest(BaseModel):
         if value is None or (isinstance(value, str) and not value.strip()):
             return DEFAULT_LANGUAGE
         return value.strip().lower() if isinstance(value, str) else value
+
+    @field_validator("traveler_profile_code")
+    @classmethod
+    def known_traveler_profile(cls, value):
+        if not value:
+            return None
+        if value not in TRAVELER_PROFILES:
+            raise ValueError("Unknown traveler profile code")
+        return value
 
 
 class ChatResponse(BaseModel):

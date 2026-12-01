@@ -20,6 +20,7 @@ class FakeOllama:
         }
         self.content = None
         self.error = None
+        self.echo = False
 
     def handle(self, request: httpx.Request) -> httpx.Response:
         self.requests.append(
@@ -32,6 +33,9 @@ class FakeOllama:
         )
         if self.error is not None:
             raise self.error("simulated", request=request)
+        if self.echo:
+            message = json.loads(request.content)["messages"][-1]["content"]
+            return httpx.Response(200, json={"message": {"role": "assistant", "content": message}})
         if self.content is not None:
             return httpx.Response(self.status_code, content=self.content)
         return httpx.Response(self.status_code, json=self.payload)

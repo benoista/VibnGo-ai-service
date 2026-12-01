@@ -1,3 +1,5 @@
+import logging
+import time
 from contextlib import asynccontextmanager
 
 from fastapi import APIRouter, Depends, FastAPI, HTTPException
@@ -11,6 +13,9 @@ from src.chat.ollama_client import (
     OllamaUnavailableError,
 )
 from src.chat.schemas import ChatRequest, ChatResponse
+
+# Metadata only: message contents, history and summaries are never logged.
+logger = logging.getLogger(__name__)
 
 ERRORS = {
     OllamaUnavailableError: (503, "The chat service is unavailable."),
@@ -31,8 +36,17 @@ router = APIRouter(lifespan=lifespan)
 
 @router.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest, settings: OllamaSettings = Depends(get_settings)):
+    start = time.perf_counter()
     try:
-        return await service.reply(request, settings)
+        response = await service.reply(request, settings)
     except OllamaError as error:
         status_code, detail = ERRORS[type(error)]
+        log_chat(start, status_code, intent=None, error=type(error).__name__)
         raise HTTPException(status_code=status_code, detail=detail) from error
+    log_chat(start, 200, intent=response.intent)
+    return response
+
+
+def log_chat(start: float, status_code: int, intent: str | None, error: str | None = None) -> None:
+    duration_ms = round((time.perf_counter() - start) * 1000)
+    logger.info("chat status=%s duration_ms=%s intent=%s error=%s", status_code, duration_ms, intent, error)
