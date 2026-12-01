@@ -1,6 +1,6 @@
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field, StringConstraints, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, field_validator
 from src.traveler_profiles import TRAVELER_PROFILES
 
 MAX_MESSAGE_LENGTH = 2000
@@ -22,6 +22,21 @@ class HistoryMessage(BaseModel):
 
 
 class ChatRequest(BaseModel):
+    # Valid example for the /docs page, whose default "string" values would be rejected.
+    model_config = ConfigDict(
+        json_schema_extra={
+            "examples": [
+                {
+                    "message": "Je cherche une ville calme pour un week-end.",
+                    "history": [],
+                    "summary": None,
+                    "traveler_profile_code": "voyageur_zen",
+                    "language": "fr",
+                }
+            ]
+        }
+    )
+
     message: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=MAX_MESSAGE_LENGTH)]
     history: list[HistoryMessage] = Field(default_factory=list, max_length=MAX_HISTORY_MESSAGES)
     summary: Annotated[str, StringConstraints(strip_whitespace=True, max_length=MAX_SUMMARY_LENGTH)] | None = None
