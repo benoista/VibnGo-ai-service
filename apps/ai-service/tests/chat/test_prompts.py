@@ -62,7 +62,7 @@ def test_system_prompt_order_profile_summary_language():
 
     assert prompt == (
         f"{SYSTEM_PROMPT}\n\n"
-        f"{PROFILE_HEADER}\nVoyageur Zen: {TRAVELER_PROFILES['voyageur_zen']['description']}\n\n"
+        f"{PROFILE_HEADER}\n{TRAVELER_PROFILES['voyageur_zen']['description']}\n\n"
         f"{SUMMARY_HEADER}\nPréfère la mer.\n\n"
         "Reply in English."
     )
@@ -72,7 +72,8 @@ def test_system_prompt_order_profile_summary_language():
 def test_profile_section_never_contains_vector(code):
     prompt = build_system_prompt(None, "fr", code)
 
-    assert TRAVELER_PROFILES[code]["name"] in prompt
+    assert TRAVELER_PROFILES[code]["description"] in prompt
+    assert TRAVELER_PROFILES[code]["name"] not in prompt
     assert "vector" not in prompt
     assert str(TRAVELER_PROFILES[code]["vector"]) not in prompt
     assert not any(str(value) in prompt for value in TRAVELER_PROFILES[code]["vector"] if value != 0)

@@ -39,18 +39,17 @@ OFF_TOPIC_INSTRUCTION = (
 )
 
 PROFILE_HEADER = (
-    "The user's travel style, from a questionnaire. Use it as a hint only: "
-    "what the user says in the conversation takes precedence. "
-    "It is not the user's name: never call the user by it."
+    "What the user likes when traveling, from a questionnaire. Use it silently to choose your suggestions "
+    "and never mention the questionnaire. What the user says in the conversation takes precedence."
 )
 
 LANGUAGE_NAMES = {"fr": "French", "en": "English"}
 
 
 def build_profile_section(traveler_profile_code: str) -> str:
-    # Only the public name and description: the questionnaire vector never reaches the model.
-    profile = TRAVELER_PROFILES[traveler_profile_code]
-    return f"{PROFILE_HEADER}\n{profile['name']}: {profile['description']}"
+    # Only the description: the model repeated the profile name to the user ("En tant que Voyageur Zen"),
+    # and the questionnaire vector never reaches the model.
+    return f"{PROFILE_HEADER}\n{TRAVELER_PROFILES[traveler_profile_code]['description']}"
 
 
 def build_system_prompt(

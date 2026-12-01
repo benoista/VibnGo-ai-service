@@ -88,7 +88,7 @@ Request body:
 | `message`               | Required, not blank, at most 2000 characters.                                                      |
 | `history`               | Optional, at most 100 messages. `role` is `user` or `assistant`; `content` is not blank, at most 4000 characters. |
 | `summary`               | Optional, at most 4000 characters. Summary of earlier exchanges, added to the system prompt.       |
-| `traveler_profile_code` | Optional. A code from `GET /profiles`; unknown codes are rejected (422). Its name and description are added to the system prompt. |
+| `traveler_profile_code` | Optional. A code from `GET /profiles`; unknown codes are rejected (422). Its description is added to the system prompt. |
 | `language`              | Optional, `fr` or `en` (case-insensitive). Defaults to `fr` when missing, `null` or empty.         |
 
 Response:
@@ -118,7 +118,7 @@ Errors:
 
 Privacy:
 
-- The traveler profile is sent to the model as its public name and description only. The questionnaire vector is never sent.
+- The traveler profile is sent to the model as its description only, so that the model does not repeat the profile name to the user. The questionnaire vector is never sent.
 - E-mail addresses and phone numbers in `message`, `history` and `summary` are replaced with UUID tokens (for example `[email:…]`) before the model call. Tokens are restored in `reply`, so the caller gets the original values back.
 - Logs contain metadata only: status, duration, intent and error type. Message contents are never logged.
 - **Limit:** detection is rule-based. Names and other personal data written in free text (for example "je m'appelle Jean Dupont") are not detected and reach the model.
@@ -131,6 +131,16 @@ Tests mock Ollama and do not need it to run:
 pip install -r requirements-dev.txt
 pytest
 ```
+
+## Chat from the terminal
+
+With the service running, talk to the assistant like a user. The script keeps the history and shows the intent and response time of each reply:
+
+```bash
+python -m evals.chat --language fr --profile voyageur_zen
+```
+
+Type `/reset` to start a new conversation and `/quit` to exit. Use `--url` if the service is not on `http://localhost:8000`.
 
 ## Evaluate intent classification
 

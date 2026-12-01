@@ -254,7 +254,8 @@ def test_chat_adds_traveler_profile_to_system_prompt(client, fake_ollama):
     client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": "voyageur_zen"})
 
     system = fake_ollama.requests[0]["json"]["messages"][0]["content"]
-    assert "Voyageur Zen: Vous aimez voyager à votre rythme" in system
+    assert TRAVELER_PROFILES["voyageur_zen"]["description"] in system
+    assert "Voyageur Zen" not in system
 
 
 @pytest.mark.parametrize("code", [None, ""])
@@ -262,7 +263,7 @@ def test_chat_without_traveler_profile(client, fake_ollama, code):
     response = client.post("/chat", json={"message": "Une idée ?", "traveler_profile_code": code})
 
     assert response.status_code == 200
-    assert "Traveler profile" not in fake_ollama.requests[0]["json"]["messages"][0]["content"]
+    assert "questionnaire" not in fake_ollama.requests[0]["json"]["messages"][0]["content"]
 
 
 @pytest.mark.parametrize("code", ["voyageur_inconnu", "Voyageur_Zen", "voyageur_zen "])
