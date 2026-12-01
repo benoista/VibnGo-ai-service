@@ -57,7 +57,7 @@ def test_chat_returns_reply_with_default_fields(client, fake_ollama):
     assert response.status_code == 200
     assert response.json() == {
         "reply": "Que diriez-vous de Gand ?",
-        "intent": None,
+        "intent": "recommendation",
         "summary": None,
         "summarized_messages": 0,
         "extracted_preferences": [],
@@ -152,6 +152,7 @@ def test_chat_rejects_invalid_request(client, fake_ollama, body):
 
     assert response.status_code == 422
     assert fake_ollama.requests == []
+    assert fake_ollama.classification_requests == []
 
 
 def test_chat_accepts_maximum_sizes(client, fake_ollama):
@@ -333,7 +334,7 @@ def test_chat_logs_metadata_only(client, fake_ollama, caplog):
     assert json.dumps(TRAVELER_PROFILES["voyageur_zen"]["vector"]) not in logs
     chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
     assert len(chat_logs) == 1
-    assert re.fullmatch(r"chat status=200 duration_ms=\d+ intent=None error=None", chat_logs[0])
+    assert re.fullmatch(r"chat status=200 duration_ms=\d+ intent=recommendation error=None", chat_logs[0])
 
 
 def test_chat_logs_metadata_only_on_error(client, fake_ollama, caplog):

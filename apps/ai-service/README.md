@@ -103,7 +103,9 @@ Response:
 }
 ```
 
-`intent`, `summary`, `summarized_messages` and `extracted_preferences` always have these default values for now.
+`intent` is the category of `message`: `recommendation`, `practical_question`, `feedback` or `off_topic`. It is `null` when the classification fails; the reply is still returned. For `off_topic`, the assistant politely brings the conversation back to travel.
+
+`summary`, `summarized_messages` and `extracted_preferences` always have these default values for now.
 
 Errors:
 
@@ -129,6 +131,16 @@ Tests mock Ollama and do not need it to run:
 pip install -r requirements-dev.txt
 pytest
 ```
+
+## Evaluate intent classification
+
+`evals/intent_cases.json` lists messages with their expected intent. With Ollama running, measure the success rate and latency of the classification on the real model:
+
+```bash
+python -m evals.evaluate_intents --runs 2
+```
+
+Last results (`mistral` 7B, Apple Silicon, 2 runs of 44 cases): 98% success (recommendation 20/20, practical_question 22/22, feedback 24/26, off_topic 20/20), median latency 0.47 s, p95 0.59 s.
 
 ## Import the destination catalog
 

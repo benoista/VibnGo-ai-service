@@ -10,8 +10,14 @@ OLLAMA_MODEL = "mistral"
 
 
 class FakeOllama:
+    """Simulates Ollama. Classification requests (sent with a JSON format) are recorded apart."""
+
     def __init__(self):
         self.requests = []
+        self.classification_requests = []
+        self.classification_content = '{"intent": "recommendation"}'
+        self.classification_error = None
+        self.classification_status = 200
         self.status_code = 200
         self.payload = {
             "model": OLLAMA_MODEL,
@@ -23,14 +29,24 @@ class FakeOllama:
         self.echo = False
 
     def handle(self, request: httpx.Request) -> httpx.Response:
-        self.requests.append(
-            {
-                "method": request.method,
-                "url": str(request.url),
-                "json": json.loads(request.content),
-                "timeout": request.extensions["timeout"],
-            }
-        )
+        recorded = {
+            "method": request.method,
+            "url": str(request.url),
+            "json": json.loads(request.content),
+            "timeout": request.extensions["timeout"],
+        }
+        if self.error is not None:
+            (self.classification_requests if "format" in recorded["json"] else self.requests).append(recorded)
+            raise self.error("simulated", request=request)
+        if "format" in recorded["json"]:
+            self.classification_requests.append(recorded)
+            if self.classification_error is not None:
+                raise self.classification_error("simulated", request=request)
+            return httpx.Response(
+                self.classification_status,
+                json={"message": {"role": "assistant", "content": self.classification_content}},
+            )
+        self.requests.append(recorded)
         if self.error is not None:
             raise self.error("simulated", request=request)
         if self.echo:

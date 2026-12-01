@@ -19,12 +19,17 @@ class OllamaResponseError(OllamaError):
     pass
 
 
-async def chat(messages: list[dict], options: dict, settings: OllamaSettings) -> str:
+async def chat(
+    messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None = None
+) -> str:
     try:
         async with httpx.AsyncClient() as client:
+            payload = {"model": settings.model, "messages": messages, "options": options, "stream": False}
+            if response_format is not None:
+                payload["format"] = response_format
             response = await client.post(
                 f"{settings.host}/api/chat",
-                json={"model": settings.model, "messages": messages, "options": options, "stream": False},
+                json=payload,
                 timeout=settings.timeout,
             )
     except httpx.TimeoutException as error:
