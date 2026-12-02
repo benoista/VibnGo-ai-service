@@ -96,10 +96,10 @@ Response:
 ```json
 {
   "reply": "…",
-  "intent": null,
+  "intent": "recommendation",
   "summary": null,
   "summarized_messages": 0,
-  "extracted_preferences": []
+  "extracted_preferences": ["préfère les villes calmes"]
 }
 ```
 
@@ -121,7 +121,12 @@ history = history[response["summarized_messages"]:] + [
 summary = response["summary"]
 ```
 
-`extracted_preferences` always has its default value for now.
+`extracted_preferences` lists the lasting travel preferences that `message` states explicitly, written in `language` (for example `"préfère la mer à la montagne"`, `"ne veut pas prendre l'avion"`), or `[]` when there are none, which is the most common case. Only `message` is read, with the previous assistant reply for context, so each preference is returned once, on the turn it is stated: the caller stores and merges them. Extraction runs alongside the intent classification.
+
+- Each preference is labeled by the model with a travel category (setting, climate, activities, pace, accommodation, transport, budget) or `personal`. Only travel categories are returned: diet, health, religion, family situation, departure city, contact details and other personal data are dropped. The model labels this data more reliably than it leaves it out.
+- An item containing a masking token is dropped, never unmasked. At most 5 preferences of 200 characters each are returned.
+- If the extraction fails, the reply is still returned with `extracted_preferences: []`.
+- **Limit:** a 7B model; on 17 test messages (`mistral`, Apple Silicon), all were correct and no personal data was returned, in about 0.3 to 2 s, but some phrasing is clumsy (for example a mix of English and French).
 
 Errors:
 
@@ -136,7 +141,7 @@ Privacy:
 
 - The traveler profile is sent to the model as its description only, so that the model does not repeat the profile name to the user. The questionnaire vector is never sent.
 - E-mail addresses and phone numbers in `message`, `history` and `summary` are replaced with UUID tokens (for example `[email:…]`) before the model call. Tokens are restored in `reply` and `summary`, so the caller gets the original values back. The summary prompt also tells the model to leave out names, contact details and sensitive personal information.
-- Logs contain metadata only: status, duration, intent, number of summarized messages and error type. Message contents and summaries are never logged.
+- Logs contain metadata only: status, duration, intent, number of summarized messages and error type. Message contents, summaries and preferences are never logged.
 - **Limit:** detection is rule-based. Names and other personal data written in free text (for example "je m'appelle Jean Dupont") are not detected and reach the model.
 
 ## Tests
@@ -150,13 +155,26 @@ pytest
 
 ## Chat from the terminal
 
-With the service running, talk to the assistant like a user. The script keeps the history and summary like the back, and shows the intent and response time of each reply:
+With the service running, talk to the assistant like a user. The script keeps the history and summary like the back, and shows the intent, response time and extracted preferences of each reply:
 
 ```bash
 python -m evals.chat --language fr --profile voyageur_zen
 ```
 
 Type `/reset` to start a new conversation and `/quit` to exit. Use `--url` if the service is not on `http://localhost:8000`.
+
+### Debug mode
+
+To see what is sent to the model, start the service with `CHAT_DEBUG=true`, then run the chat with `--debug`:
+
+```bash
+CHAT_DEBUG=true uvicorn main:app --reload
+python -m evals.chat --debug
+```
+
+Each turn then shows every model call (summary, intent, preferences, reply) with its duration, options, messages as sent (e-mails and phone numbers masked) and raw output. Fixed prompts are shown by name, such as `<SYSTEM_PROMPT>`; add `--full-prompts` to print them in full. In debug mode, `/chat` responses, including errors, carry a `debug` field with these calls.
+
+**Never enable `CHAT_DEBUG` in production:** responses then contain the whole conversation as sent to the model. The service logs a warning at startup when it is enabled. Logs still contain metadata only.
 
 ## Evaluate intent classification
 

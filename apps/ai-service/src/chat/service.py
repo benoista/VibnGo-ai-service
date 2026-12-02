@@ -1,6 +1,9 @@
+import asyncio
+
 from src.chat import ollama_client
 from src.chat.config import OllamaSettings
 from src.chat.intents import classify
+from src.chat.preferences import extract_preferences
 from src.chat.privacy import Masker
 from src.chat.prompts import GENERATION_OPTIONS, build_messages
 from src.chat.schemas import MAX_SUMMARY_LENGTH, ChatRequest, ChatResponse
@@ -15,10 +18,15 @@ async def reply(request: ChatRequest, settings: OllamaSettings) -> ChatResponse:
         context = request.model_copy(
             update={"history": request.history[summary.summarized_messages :], "summary": summary.text}
         )
-    intent = await classify(request, masker, settings)
+    # Both only read the last message: Ollama can run them in parallel when OLLAMA_NUM_PARALLEL allows it.
+    intent, preferences = await asyncio.gather(
+        classify(request, masker, settings), extract_preferences(request, masker, settings)
+    )
     content = await ollama_client.chat(build_messages(context, masker, intent), GENERATION_OPTIONS, settings)
     # The model may repeat a token, for example to confirm a phone number given by the user.
-    response = ChatResponse(reply=masker.unmask(content), intent=intent, summary=request.summary)
+    response = ChatResponse(
+        reply=masker.unmask(content), intent=intent, summary=request.summary, extracted_preferences=preferences
+    )
     if summary:
         # The caller sends the summary back on the next turn, where it must pass validation.
         response.summary = masker.unmask(summary.text)[:MAX_SUMMARY_LENGTH].rstrip()

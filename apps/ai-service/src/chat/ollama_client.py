@@ -1,6 +1,13 @@
+import time
+from contextvars import ContextVar
+
 import httpx
 
 from src.chat.config import OllamaSettings
+
+# Debug mode only: when a list is set, each call appends what was sent to Ollama and what it answered.
+# asyncio.gather copies the context, so calls made in parallel append to the same list.
+trace: ContextVar[list[dict] | None] = ContextVar("trace", default=None)
 
 
 class OllamaError(Exception):
@@ -21,6 +28,25 @@ class OllamaResponseError(OllamaError):
 
 async def chat(
     messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None = None
+) -> str:
+    calls = trace.get()
+    if calls is None:
+        return await _chat(messages, options, settings, response_format)
+    call = {"messages": messages, "options": options, "format": response_format, "output": None, "error": None}
+    calls.append(call)
+    start = time.perf_counter()
+    try:
+        call["output"] = await _chat(messages, options, settings, response_format)
+    except OllamaError as error:
+        call["error"] = type(error).__name__
+        raise
+    finally:
+        call["duration_ms"] = round((time.perf_counter() - start) * 1000)
+    return call["output"]
+
+
+async def _chat(
+    messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None
 ) -> str:
     try:
         async with httpx.AsyncClient() as client:
