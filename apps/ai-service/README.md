@@ -123,12 +123,12 @@ summary = response["summary"]
 
 If the reply reaches the generation limit (`num_predict`, 512 tokens), it is cut after its last complete sentence instead of in the middle of a word.
 
-`extracted_preferences` lists the lasting travel preferences that `message` states explicitly, written in `language` (for example `"préfère la mer à la montagne"`, `"ne veut pas prendre l'avion"`), or `[]` when there are none, which is the most common case. Only `message` is read, with the previous assistant reply for context, so each preference is returned once, on the turn it is stated: the caller stores and merges them. Extraction runs alongside the intent classification.
+`extracted_preferences` is the memory of the trip being planned: the wishes and constraints that `message` states explicitly for this trip, written in `language` (for example `"part avec sa femme"`, `"cherche un weekend en amoureux"`, `"part en septembre"`, `"ne veut pas prendre l'avion"`), or `[]` when there are none, which is the most common case. Only `message` is read, with the previous assistant reply for context, so each wish is returned once, on the turn it is stated: the caller stores and merges them for this trip only. There is no memory across trips yet. Extraction runs alongside the intent classification.
 
-- Each preference is labeled by the model with a travel category (setting, climate, activities, pace, accommodation, transport, budget) or `personal`. Only travel categories are returned: diet, health, religion, family situation, departure city, contact details and other personal data are dropped. The model labels this data more reliably than it leaves it out.
-- An item containing a masking token is dropped, never unmasked. At most 5 preferences of 200 characters each are returned.
+- Each wish is labeled by the model with a category (occasion, period, duration, companions, setting, climate, activities, pace, accommodation, transport, budget) or `personal`. Only trip categories are returned: diet, health, religion, departure city, contact details and other personal data are dropped. The model labels this data more reliably than it leaves it out.
+- An item containing a masking token is dropped, never unmasked. At most 5 wishes of 200 characters each are returned.
 - If the extraction fails, the reply is still returned with `extracted_preferences: []`.
-- **Limit:** a 7B model; on 17 test messages (`mistral`, Apple Silicon), all were correct and no personal data was returned, in about 0.3 to 2 s, but some phrasing is clumsy (for example a mix of English and French).
+- **Limit:** a 7B model. On 19 test messages (`mistral`, Apple Silicon), no personal data was returned, in about 0.3 to 2 s, but some phrasing is clumsy and a reaction such as "too far" can come back as a wish.
 
 Errors:
 
