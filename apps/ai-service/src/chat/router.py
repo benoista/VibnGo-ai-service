@@ -41,12 +41,21 @@ async def chat(request: ChatRequest, settings: OllamaSettings = Depends(get_sett
         response = await service.reply(request, settings)
     except OllamaError as error:
         status_code, detail = ERRORS[type(error)]
-        log_chat(start, status_code, intent=None, error=type(error).__name__)
+        log_chat(start, status_code, intent=None, summarized_messages=0, error=type(error).__name__)
         raise HTTPException(status_code=status_code, detail=detail) from error
-    log_chat(start, 200, intent=response.intent)
+    log_chat(start, 200, intent=response.intent, summarized_messages=response.summarized_messages)
     return response
 
 
-def log_chat(start: float, status_code: int, intent: str | None, error: str | None = None) -> None:
+def log_chat(
+    start: float, status_code: int, intent: str | None, summarized_messages: int, error: str | None = None
+) -> None:
     duration_ms = round((time.perf_counter() - start) * 1000)
-    logger.info("chat status=%s duration_ms=%s intent=%s error=%s", status_code, duration_ms, intent, error)
+    logger.info(
+        "chat status=%s duration_ms=%s intent=%s summarized_messages=%s error=%s",
+        status_code,
+        duration_ms,
+        intent,
+        summarized_messages,
+        error,
+    )

@@ -64,7 +64,8 @@ def test_chat_returns_reply_with_default_fields(client, fake_ollama):
     }
 
 
-def test_chat_sends_only_last_ten_exchanges(client, fake_ollama):
+def test_chat_sends_only_last_ten_exchanges_when_summary_fails(client, fake_ollama):
+    fake_ollama.summary_status = 500
     history = [
         {"role": "user" if index % 2 == 0 else "assistant", "content": f"message {index}"}
         for index in range(26)
@@ -335,7 +336,7 @@ def test_chat_logs_metadata_only(client, fake_ollama, caplog):
     assert json.dumps(TRAVELER_PROFILES["voyageur_zen"]["vector"]) not in logs
     chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
     assert len(chat_logs) == 1
-    assert re.fullmatch(r"chat status=200 duration_ms=\d+ intent=recommendation error=None", chat_logs[0])
+    assert re.fullmatch(r"chat status=200 duration_ms=\d+ intent=recommendation summarized_messages=0 error=None", chat_logs[0])
 
 
 def test_chat_logs_metadata_only_on_error(client, fake_ollama, caplog):
@@ -347,4 +348,4 @@ def test_chat_logs_metadata_only_on_error(client, fake_ollama, caplog):
     logs = "\n".join(record.getMessage() for record in caplog.records)
     assert EMAIL not in logs
     chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
-    assert re.fullmatch(r"chat status=503 duration_ms=\d+ intent=None error=OllamaUnavailableError", chat_logs[0])
+    assert re.fullmatch(r"chat status=503 duration_ms=\d+ intent=None summarized_messages=0 error=OllamaUnavailableError", chat_logs[0])

@@ -1,4 +1,4 @@
-"""Chats with the running /chat endpoint from the terminal, keeping the history like the back does.
+"""Chats with the running /chat endpoint from the terminal, keeping the history and summary like the back does.
 
 Usage, from apps/ai-service with the service running:
     python -m evals.chat [--url URL] [--language fr|en] [--profile CODE]
@@ -29,7 +29,8 @@ def send(client: httpx.Client, url: str, body: dict) -> dict | None:
         print(f"[error {response.status_code} · {duration:.1f} s] {detail}\n")
         return None
     data = response.json()
-    print(f"[{data['intent']} · {duration:.1f} s]")
+    summarized = f" · {data['summarized_messages']} messages summarized" if data["summarized_messages"] else ""
+    print(f"[{data['intent']} · {duration:.1f} s{summarized}]")
     print(f"Assistant > {data['reply']}\n")
     return data
 
@@ -42,6 +43,7 @@ def main() -> None:
     args = parser.parse_args()
 
     history: list[dict] = []
+    summary: str | None = None
     print("Type your message. /reset clears the conversation, /quit exits.\n")
     with httpx.Client() as client:
         while True:
@@ -56,17 +58,21 @@ def main() -> None:
                 break
             if message == "/reset":
                 history.clear()
+                summary = None
                 print("[conversation cleared]\n")
                 continue
 
-            body = {"message": message, "history": history, "language": args.language}
+            body = {"message": message, "history": history, "summary": summary, "language": args.language}
             if args.profile:
                 body["traveler_profile_code"] = args.profile
             data = send(client, args.url, body)
-            # Like the back, only a successful exchange goes into the history.
+            # Like the back, only a successful exchange goes into the history, without the summarized messages.
             if data is not None:
-                history.append({"role": "user", "content": message})
-                history.append({"role": "assistant", "content": data["reply"]})
+                history = history[data["summarized_messages"] :] + [
+                    {"role": "user", "content": message},
+                    {"role": "assistant", "content": data["reply"]},
+                ]
+                summary = data["summary"]
 
 
 if __name__ == "__main__":

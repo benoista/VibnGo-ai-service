@@ -66,7 +66,7 @@ Health check.
 
 ### `POST /chat`
 
-Travel assistant backed by Ollama (`/api/chat`). The service is stateless: the caller keeps the conversation history and sends it with each message. An English system prompt is added and tells the model to reply in `language`, and only the last 10 exchanges (20 messages) of `history` are sent to the model. Without RAG, the assistant does not state prices, schedules, weather or events.
+Travel assistant backed by Ollama (`/api/chat`). The service is stateless: the caller keeps the conversation history and sends it with each message. An English system prompt is added and tells the model to reply in `language`, and at most the last 10 exchanges (20 messages) of `history` are sent to the model. Without RAG, the assistant does not state prices, schedules, weather or events.
 
 Request body:
 
@@ -87,7 +87,7 @@ Request body:
 | ----------------------- | -------------------------------------------------------------------------------------------------- |
 | `message`               | Required, not blank, at most 2000 characters.                                                      |
 | `history`               | Optional, at most 100 messages. `role` is `user` or `assistant`; `content` is not blank, at most 4000 characters. |
-| `summary`               | Optional, at most 4000 characters. Summary of earlier exchanges, added to the system prompt.       |
+| `summary`               | Optional, at most 4000 characters. The `summary` returned by the previous call, added to the system prompt. |
 | `traveler_profile_code` | Optional. A code from `GET /profiles`; unknown codes are rejected (422). Its description is added to the system prompt. |
 | `language`              | Optional, `fr` or `en` (case-insensitive). Defaults to `fr` when missing, `null` or empty.         |
 
@@ -105,7 +105,23 @@ Response:
 
 `intent` is the category of `message`: `recommendation`, `practical_question`, `feedback` or `off_topic`. It is `null` when the classification fails; the reply is still returned. For `off_topic`, the assistant politely brings the conversation back to travel.
 
-`summary`, `summarized_messages` and `extracted_preferences` always have these default values for now.
+Session summary: when `history` has more than 10 exchanges (20 messages), the oldest messages are summarized with the previous `summary` by the model, and only the last 5 exchanges (10 messages) are sent with the new summary. Summarizing down to 5 exchanges rather than 10 means one extra model call every 5 exchanges instead of one per turn.
+
+- `summary` is the summary to send back on the next call. When nothing was summarized, it is the request's `summary`, unchanged.
+- `summarized_messages` is the number of messages, at the start of `history`, now covered by `summary`. The caller removes them from its history, then appends the new exchange.
+- If the summary fails (error, timeout or empty answer), the reply is still returned with only the last 10 exchanges, `summary` unchanged and `summarized_messages` set to `0`. The summary is retried on the next call.
+- At most the 40 most recent messages to summarize are sent to the model; older ones are dropped.
+- The summary is written as three lines of notes (`Wishes`, `Suggestions`, `Open questions`) in `language`, and takes about 3 s with `mistral` 7B on Apple Silicon. **Limit:** when summaries are chained, the model keeps the user's wishes but sometimes drops a previously rejected destination.
+
+```python
+history = history[response["summarized_messages"]:] + [
+    {"role": "user", "content": message},
+    {"role": "assistant", "content": response["reply"]},
+]
+summary = response["summary"]
+```
+
+`extracted_preferences` always has its default value for now.
 
 Errors:
 
@@ -119,8 +135,8 @@ Errors:
 Privacy:
 
 - The traveler profile is sent to the model as its description only, so that the model does not repeat the profile name to the user. The questionnaire vector is never sent.
-- E-mail addresses and phone numbers in `message`, `history` and `summary` are replaced with UUID tokens (for example `[email:…]`) before the model call. Tokens are restored in `reply`, so the caller gets the original values back.
-- Logs contain metadata only: status, duration, intent and error type. Message contents are never logged.
+- E-mail addresses and phone numbers in `message`, `history` and `summary` are replaced with UUID tokens (for example `[email:…]`) before the model call. Tokens are restored in `reply` and `summary`, so the caller gets the original values back. The summary prompt also tells the model to leave out names, contact details and sensitive personal information.
+- Logs contain metadata only: status, duration, intent, number of summarized messages and error type. Message contents and summaries are never logged.
 - **Limit:** detection is rule-based. Names and other personal data written in free text (for example "je m'appelle Jean Dupont") are not detected and reach the model.
 
 ## Tests
@@ -134,7 +150,7 @@ pytest
 
 ## Chat from the terminal
 
-With the service running, talk to the assistant like a user. The script keeps the history and shows the intent and response time of each reply:
+With the service running, talk to the assistant like a user. The script keeps the history and summary like the back, and shows the intent and response time of each reply:
 
 ```bash
 python -m evals.chat --language fr --profile voyageur_zen

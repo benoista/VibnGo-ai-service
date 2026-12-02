@@ -4,16 +4,22 @@ import pytest
 from fastapi.testclient import TestClient
 from main import app
 from src.chat.config import get_settings
+from src.chat.summary import SUMMARY_PROMPT
 
 OLLAMA_HOST = "http://ollama.test"
 OLLAMA_MODEL = "mistral"
 
 
 class FakeOllama:
-    """Simulates Ollama. Classification requests (sent with a JSON format) are recorded apart."""
+    """Simulates Ollama. Classification requests (sent with a JSON format) and summary requests
+    (sent with the summary prompt) are recorded apart."""
 
     def __init__(self):
         self.requests = []
+        self.summary_requests = []
+        self.summary_contents = ["Résumé de la conversation."]
+        self.summary_error = None
+        self.summary_status = 200
         self.classification_requests = []
         self.classification_content = '{"intent": "recommendation"}'
         self.classification_error = None
@@ -38,6 +44,15 @@ class FakeOllama:
         if self.error is not None:
             (self.classification_requests if "format" in recorded["json"] else self.requests).append(recorded)
             raise self.error("simulated", request=request)
+        if recorded["json"]["messages"][0]["content"].startswith(SUMMARY_PROMPT):
+            self.summary_requests.append(recorded)
+            if self.summary_error is not None:
+                raise self.summary_error("simulated", request=request)
+            # One content per successive summary request, the last one repeated.
+            content = self.summary_contents[min(len(self.summary_requests), len(self.summary_contents)) - 1]
+            if callable(content):
+                content = content(recorded["json"])
+            return httpx.Response(self.summary_status, json={"message": {"role": "assistant", "content": content}})
         if "format" in recorded["json"]:
             self.classification_requests.append(recorded)
             if self.classification_error is not None:
