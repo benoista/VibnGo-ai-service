@@ -91,6 +91,8 @@ def ollama_env(monkeypatch):
     monkeypatch.setenv("OLLAMA_HOST", OLLAMA_HOST)
     monkeypatch.setenv("OLLAMA_MODEL", OLLAMA_MODEL)
     monkeypatch.delenv("OLLAMA_TIMEOUT", raising=False)
+    # main.py loads the developer's .env, where debug mode may be on.
+    monkeypatch.delenv("CHAT_DEBUG", raising=False)
     get_settings.cache_clear()
     yield
     get_settings.cache_clear()

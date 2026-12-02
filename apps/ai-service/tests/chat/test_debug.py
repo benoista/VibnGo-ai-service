@@ -54,6 +54,7 @@ def test_debug_lists_every_model_call(client, fake_ollama, debug_on):
     assert reply_call["format"] is None
     assert reply_call["output"] == "Bonjour"
     assert reply_call["error"] is None
+    assert reply_call["truncated"] is False
     assert isinstance(reply_call["duration_ms"], int)
     assert calls[0]["output"] == "Résumé de la conversation."
     assert calls[1]["output"] == '{"intent": "recommendation"}'

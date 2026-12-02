@@ -45,6 +45,8 @@ def print_debug(debug: dict, full_prompts: bool) -> None:
     print(f"──── debug · {len(calls)} model call(s) ────")
     for number, call in enumerate(calls, start=1):
         status = f"error {call['error']}" if call["error"] else f"{call['duration_ms'] / 1000:.1f} s"
+        if call.get("truncated"):
+            status += " · TRUNCATED at num_predict, cut after the last sentence"
         print(f"  {number}. {call['kind']} · {status} · options {json.dumps(call['options'])}")
         messages = call["messages"]
         for index, message in enumerate(messages):

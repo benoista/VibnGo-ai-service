@@ -121,6 +121,8 @@ history = history[response["summarized_messages"]:] + [
 summary = response["summary"]
 ```
 
+If the reply reaches the generation limit (`num_predict`, 512 tokens), it is cut after its last complete sentence instead of in the middle of a word.
+
 `extracted_preferences` lists the lasting travel preferences that `message` states explicitly, written in `language` (for example `"préfère la mer à la montagne"`, `"ne veut pas prendre l'avion"`), or `[]` when there are none, which is the most common case. Only `message` is read, with the previous assistant reply for context, so each preference is returned once, on the turn it is stated: the caller stores and merges them. Extraction runs alongside the intent classification.
 
 - Each preference is labeled by the model with a travel category (setting, climate, activities, pace, accommodation, transport, budget) or `personal`. Only travel categories are returned: diet, health, religion, family situation, departure city, contact details and other personal data are dropped. The model labels this data more reliably than it leaves it out.
@@ -179,7 +181,7 @@ docker compose up -d --force-recreate ai-service
 docker compose exec ai-service python -m evals.chat --debug
 ```
 
-Each turn then shows every model call (summary, intent, preferences, reply) with its duration, options, messages as sent (e-mails and phone numbers masked) and raw output. Fixed prompts are shown by name, such as `<SYSTEM_PROMPT>`; add `--full-prompts` to print them in full. In debug mode, `/chat` responses, including errors, carry a `debug` field with these calls.
+Each turn then shows every model call (summary, intent, preferences, reply) with its duration, whether it stopped at `num_predict`, options, messages as sent (e-mails and phone numbers masked) and raw output. Fixed prompts are shown by name, such as `<SYSTEM_PROMPT>`; add `--full-prompts` to print them in full. In debug mode, `/chat` responses, including errors, carry a `debug` field with these calls.
 
 **Never enable `CHAT_DEBUG` in production:** responses then contain the whole conversation as sent to the model. The service logs a warning at startup when it is enabled. Logs still contain metadata only.
 

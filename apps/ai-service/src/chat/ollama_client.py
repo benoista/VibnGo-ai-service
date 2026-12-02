@@ -1,5 +1,6 @@
 import time
 from contextvars import ContextVar
+from dataclasses import dataclass
 
 import httpx
 
@@ -26,28 +27,49 @@ class OllamaResponseError(OllamaError):
     pass
 
 
+@dataclass(frozen=True)
+class OllamaReply:
+    content: str
+    # True when the model stopped at num_predict, possibly in the middle of a word.
+    truncated: bool
+
+
 async def chat(
     messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None = None
 ) -> str:
+    return (await generate(messages, options, settings, response_format)).content
+
+
+async def generate(
+    messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None = None
+) -> OllamaReply:
     calls = trace.get()
     if calls is None:
-        return await _chat(messages, options, settings, response_format)
-    call = {"messages": messages, "options": options, "format": response_format, "output": None, "error": None}
+        return await _generate(messages, options, settings, response_format)
+    call = {
+        "messages": messages,
+        "options": options,
+        "format": response_format,
+        "output": None,
+        "truncated": None,
+        "error": None,
+    }
     calls.append(call)
     start = time.perf_counter()
     try:
-        call["output"] = await _chat(messages, options, settings, response_format)
+        reply = await _generate(messages, options, settings, response_format)
     except OllamaError as error:
         call["error"] = type(error).__name__
         raise
     finally:
         call["duration_ms"] = round((time.perf_counter() - start) * 1000)
-    return call["output"]
+    call["output"], call["truncated"] = reply.content, reply.truncated
+    return reply
 
 
-async def _chat(
+async def _generate(
     messages: list[dict], options: dict, settings: OllamaSettings, response_format: dict | None
-) -> str:
+) -> OllamaReply:
     try:
         async with httpx.AsyncClient() as client:
             payload = {"model": settings.model, "messages": messages, "options": options, "stream": False}
@@ -77,4 +99,4 @@ async def _chat(
     content = message.get("content") if isinstance(message, dict) else None
     if not isinstance(content, str) or not content.strip():
         raise OllamaResponseError("Ollama response has no text")
-    return content.strip()
+    return OllamaReply(content=content.strip(), truncated=data.get("done_reason") == "length")

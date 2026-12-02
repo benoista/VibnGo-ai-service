@@ -5,6 +5,7 @@ import httpx
 import pytest
 from src.chat.config import get_settings
 from src.chat.prompts import GENERATION_OPTIONS, SYSTEM_PROMPT
+from src.chat.service import trim_to_last_sentence
 
 FRENCH_SYSTEM_PROMPT = f"{SYSTEM_PROMPT}\n\nReply in French."
 from src.chat.schemas import (
@@ -349,3 +350,36 @@ def test_chat_logs_metadata_only_on_error(client, fake_ollama, caplog):
     assert EMAIL not in logs
     chat_logs = [record.getMessage() for record in caplog.records if record.name == "src.chat.router"]
     assert re.fullmatch(r"chat status=503 duration_ms=\d+ intent=None summarized_messages=0 error=OllamaUnavailableError", chat_logs[0])
+
+
+TRUNCATED_REPLY = "Je vous propose Bruges. 1. Les canaux sont superbes ! Je suis là pour vous aider avec tout ce qui concerne vos voy"
+
+
+def test_truncated_reply_is_cut_after_last_sentence(client, fake_ollama):
+    fake_ollama.payload = {"message": {"role": "assistant", "content": TRUNCATED_REPLY}, "done_reason": "length"}
+
+    response = client.post("/chat", json={"message": "Un week-end ?"})
+
+    assert response.json()["reply"] == "Je vous propose Bruges. 1. Les canaux sont superbes !"
+
+
+def test_complete_reply_is_not_cut(client, fake_ollama):
+    fake_ollama.payload = {"message": {"role": "assistant", "content": TRUNCATED_REPLY}, "done_reason": "stop"}
+
+    response = client.post("/chat", json={"message": "Un week-end ?"})
+
+    assert response.json()["reply"] == TRUNCATED_REPLY
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Une phrase. Une autre phrase. Et une coup", "Une phrase. Une autre phrase."),
+        ("Vraiment ? Oui ! Puis", "Vraiment ? Oui !"),
+        ("Il a dit « Partez. » Puis", "Il a dit « Partez. »"),
+        ("Voici :\n1. Bruges\n2. Gand", "Voici :\n1. Bruges\n2. Gand…"),
+        ("Aucune fin de phrase ici", "Aucune fin de phrase ici…"),
+    ],
+)
+def test_trim_to_last_sentence(text, expected):
+    assert trim_to_last_sentence(text) == expected
