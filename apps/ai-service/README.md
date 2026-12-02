@@ -172,6 +172,13 @@ CHAT_DEBUG=true uvicorn main:app --reload
 python -m evals.chat --debug
 ```
 
+With Docker, set `CHAT_DEBUG=true` in `.env`, recreate the container so that it reads `.env` again, then run the chat inside it:
+
+```bash
+docker compose up -d --force-recreate ai-service
+docker compose exec ai-service python -m evals.chat --debug
+```
+
 Each turn then shows every model call (summary, intent, preferences, reply) with its duration, options, messages as sent (e-mails and phone numbers masked) and raw output. Fixed prompts are shown by name, such as `<SYSTEM_PROMPT>`; add `--full-prompts` to print them in full. In debug mode, `/chat` responses, including errors, carry a `debug` field with these calls.
 
 **Never enable `CHAT_DEBUG` in production:** responses then contain the whole conversation as sent to the model. The service logs a warning at startup when it is enabled. Logs still contain metadata only.
