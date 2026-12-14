@@ -1,0 +1,23 @@
+{
+  "total": 100,
+  "complete": 100,
+  "missing": {},
+  "perimeter_notes": {
+    "pattaya_chonburi_th": "Le centre de Pattaya représente la destination composite.",
+    "phuket_th": "Le centre de Phuket représente la ville.",
+    "rhodes_gr": "Le centre de Rhodes représente la ville.",
+    "marne_la_vallee_fr": "Le point GeoNames représente une destination qui s’étend sur plusieurs communes.",
+    "punta_cana_do": "Le point GeoNames représente une partie de la zone touristique littorale.",
+    "delhi_in": "Le point GeoNames correspond à Delhi. La région métropolitaine est plus vaste.",
+    "jerusalem_il": "Le cercle est centré sur le point GeoNames et peut traverser des limites administratives."
+  },
+  "generated_at": "2026-11-25T08:55:34.385955+00:00",
+  "downloaded_pbf_bytes": 12544644421,
+  "radius_m": 2000,
+  "sources": {
+    "download.bbbike.org": 48,
+    "download.geofabrik.de": 49,
+    "existing": 3
+  },
+  "original_osm_records_preserved": 3
+}

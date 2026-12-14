@@ -1,0 +1,24 @@
+services:
+  # Prod only — in dev, run Ollama natively 
+  ollama:
+    image: ollama/ollama
+    profiles: ["prod"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+  ai-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+
+volumes:
+  ollama_data:

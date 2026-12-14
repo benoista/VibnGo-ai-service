@@ -1,0 +1,41 @@
+{
+  "rhodes_gr": {
+    "version": "pilot-1",
+    "kind": "island",
+    "pbf": "greece-latest.osm.pbf",
+    "scope": "Échantillon insulaire des pôles urbains, littoraux et naturels de Rhodes",
+    "source": "https://www.visitgreece.gr/en/islands/Dodecanese/Rhodes",
+    "zones": [
+      {"id":"ville_medievale","label":"Vieille ville et port de Rhodes","roles":["historique","vie_locale","anime"],"bounds":[28.212,36.434,28.236,36.454]},
+      {"id":"ialyssos","label":"Ialyssos, villages et littoral","roles":["vie_locale","nature"],"bounds":[28.140,36.406,28.172,36.429]},
+      {"id":"lindos","label":"Lindos et ses baies","roles":["historique","nature"],"bounds":[28.070,36.080,28.105,36.105]},
+      {"id":"petaloudes","label":"Vallée des Papillons","roles":["nature"],"bounds":[28.045,36.326,28.073,36.351]}
+    ]
+  },
+  "cancun_mx": {
+    "version": "pilot-1",
+    "kind": "coastal",
+    "pbf": "mexico-latest.osm.pbf",
+    "scope": "Échantillon du centre urbain, de la zone hôtelière et du littoral",
+    "source": "https://transparencia.cancun.gob.mx/uploads/24/24/29%20Sesion%20Ordinaria.pdf",
+    "zones": [
+      {"id":"centro","label":"Centre urbain et Mercado 28","roles":["vie_locale","anime"],"bounds":[-86.843,21.146,-86.812,21.171]},
+      {"id":"punta_cancun","label":"Punta Cancún et secteur hôtelier nord","roles":["anime","nature"],"bounds":[-86.780,21.119,-86.735,21.150]},
+      {"id":"kukulcan","label":"Boulevard Kukulcán, secteur central","roles":["anime","nature"],"bounds":[-86.787,21.090,-86.751,21.125]},
+      {"id":"delfines","label":"Playa Delfines et El Rey","roles":["nature","historique"],"bounds":[-86.795,21.047,-86.768,21.075]}
+    ]
+  },
+  "pattaya_chonburi_th": {
+    "version": "pilot-1",
+    "kind": "multipole",
+    "pbf": "thailand-latest.osm.pbf",
+    "scope": "Échantillon du corridor Pattaya–Jomtien et du pôle de Bang Saen",
+    "source": "https://www.tourismthailand.org/Destinations/Provinces/Chon-Buri/464",
+    "zones": [
+      {"id":"pattaya_centre","label":"Front de mer et centre de Pattaya","roles":["anime","vie_locale"],"bounds":[100.864,12.917,100.895,12.956]},
+      {"id":"naklua","label":"Na Kluea, quartiers locaux et patrimoine","roles":["vie_locale","historique"],"bounds":[100.875,12.949,100.913,12.979]},
+      {"id":"jomtien","label":"Jomtien et son littoral","roles":["nature","vie_locale","anime"],"bounds":[100.860,12.865,100.902,12.900]},
+      {"id":"bang_saen","label":"Bang Saen et son littoral","roles":["nature","vie_locale"],"bounds":[100.899,13.275,100.945,13.308]}
+    ]
+  }
+}

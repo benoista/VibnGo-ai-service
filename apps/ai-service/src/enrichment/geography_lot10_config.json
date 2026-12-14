@@ -1,0 +1,705 @@
+{
+  "new_york_city_us": {
+    "version": "lot-10-1",
+    "kind": "metropolis",
+    "pbf": "NewYork.osm.pbf",
+    "boundary": "new_york_city_us.official.geojson",
+    "id_field": "borocode",
+    "name_field": "boroname",
+    "selected": [
+      "5",
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "roles": {
+      "5": [
+        "vie_locale",
+        "nature"
+      ],
+      "3": [
+        "vie_locale",
+        "anime"
+      ],
+      "4": [
+        "vie_locale",
+        "nature"
+      ],
+      "1": [
+        "historique",
+        "anime"
+      ],
+      "2": [
+        "vie_locale",
+        "nature"
+      ]
+    },
+    "scope": "Cinq boroughs terrestres de New York",
+    "source": "https://data.nyc.gov/City-Government/Borough-Boundaries/gthc-hcne",
+    "source_download": "https://data.cityofnewyork.us/resource/gthc-hcne.geojson",
+    "exclusions": "New Jersey et reste de la métropole; eaux explicitement exclues par DCP",
+    "source_feature_count": 5,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "london_gb": {
+    "version": "lot-10-1",
+    "kind": "multipole",
+    "pbf": "London.osm.pbf",
+    "boundary": "london_gb.official.geojson",
+    "id_field": "LAD25CD",
+    "name_field": "LAD25NM",
+    "selected": [
+      "E09000001",
+      "E09000002",
+      "E09000003",
+      "E09000004",
+      "E09000005",
+      "E09000006",
+      "E09000007",
+      "E09000008",
+      "E09000009",
+      "E09000010",
+      "E09000011",
+      "E09000012",
+      "E09000013",
+      "E09000014",
+      "E09000015",
+      "E09000016",
+      "E09000017",
+      "E09000018",
+      "E09000019",
+      "E09000020",
+      "E09000021",
+      "E09000022",
+      "E09000023",
+      "E09000024",
+      "E09000025",
+      "E09000026",
+      "E09000027",
+      "E09000028",
+      "E09000029",
+      "E09000030",
+      "E09000031",
+      "E09000032",
+      "E09000033"
+    ],
+    "roles": {
+      "E09000001": [
+        "historique"
+      ],
+      "E09000006": [
+        "vie_locale",
+        "nature"
+      ],
+      "E09000007": [
+        "anime",
+        "vie_locale"
+      ],
+      "E09000011": [
+        "historique",
+        "nature"
+      ],
+      "E09000012": [
+        "anime",
+        "vie_locale"
+      ],
+      "E09000027": [
+        "nature",
+        "vie_locale"
+      ],
+      "E09000031": [
+        "vie_locale",
+        "nature"
+      ],
+      "E09000033": [
+        "historique",
+        "anime"
+      ]
+    },
+    "scope": "Greater London, 32 boroughs et City of London",
+    "source": "https://www.data.gov.uk/dataset/e2f256dc-9313-487b-8190-46b0da8c2798/local-authority-districts-december-2025-boundaries-uk-bgc",
+    "source_download": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_DEC_2025_Boundaries_UK_BGC/FeatureServer/0/query?where=LAD25CD+LIKE+%27E09%25%27&outFields=LAD25CD%2CLAD25NM&outSR=4326&f=geojson",
+    "exclusions": "Couronne hors Greater London; géométries généralisées ONS BGC",
+    "source_feature_count": 33,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "berlin_de": {
+    "version": "lot-10-1",
+    "kind": "metropolis",
+    "pbf": "Berlin.osm.pbf",
+    "boundary": "berlin_de.official.geojson",
+    "id_field": "Gemeinde_s",
+    "name_field": "Gemeinde_n",
+    "selected": [
+      "012",
+      "004",
+      "009",
+      "003",
+      "008",
+      "011",
+      "010",
+      "005",
+      "006",
+      "001",
+      "002",
+      "007"
+    ],
+    "roles": {
+      "009": [
+        "vie_locale",
+        "nature"
+      ],
+      "008": [
+        "vie_locale",
+        "anime"
+      ],
+      "010": [
+        "vie_locale"
+      ],
+      "006": [
+        "vie_locale",
+        "nature"
+      ],
+      "001": [
+        "historique",
+        "anime"
+      ],
+      "002": [
+        "vie_locale",
+        "anime"
+      ]
+    },
+    "scope": "Land de Berlin, 12 Bezirke",
+    "source": "https://www.arcgis.com/home/item.html?id=9f5d82911d4545c4be1da8cab89f21ae",
+    "source_download": "https://services2.arcgis.com/jUpNdisbWqRpMo35/arcgis/rest/services/Berlin_Bezirksgrenzen/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+    "exclusions": "Brandebourg et pôles extérieurs, dont Potsdam",
+    "source_feature_count": 12,
+    "boundary_status": "derived_public_layer",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "vienna_at": {
+    "version": "lot-10-1",
+    "kind": "historic",
+    "pbf": "Wien.osm.pbf",
+    "boundary": "vienna_at.official.geojson",
+    "id_field": "BEZ",
+    "name_field": "NAMEK",
+    "selected": [
+      "01",
+      "11",
+      "07",
+      "16",
+      "20",
+      "21",
+      "05",
+      "06",
+      "08",
+      "14",
+      "12",
+      "03",
+      "22",
+      "10",
+      "09",
+      "19",
+      "17",
+      "13",
+      "04",
+      "02",
+      "23",
+      "15",
+      "18"
+    ],
+    "roles": {
+      "01": [
+        "historique",
+        "anime"
+      ],
+      "16": [
+        "vie_locale",
+        "anime"
+      ],
+      "22": [
+        "vie_locale",
+        "nature"
+      ],
+      "10": [
+        "vie_locale"
+      ],
+      "13": [
+        "historique",
+        "nature"
+      ],
+      "02": [
+        "vie_locale",
+        "nature"
+      ]
+    },
+    "scope": "Ville de Vienne, 23 Bezirke",
+    "source": "https://cdn.basemap.at/ArcGIS-Integration.pdf",
+    "source_download": "https://data.wien.gv.at/daten/geo?service=WFS&version=2.0.0&request=GetFeature&typeNames=ogdwien%3ABEZIRKSGRENZEOGD&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "exclusions": "Basse-Autriche et Wienerwald hors commune",
+    "source_feature_count": 23,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "prague_cz": {
+    "version": "lot-10-1",
+    "kind": "historic",
+    "pbf": "Prag.osm.pbf",
+    "boundary": "prague_cz.official.geojson",
+    "id_field": "kod_mc",
+    "name_field": "nazev_mc",
+    "selected": [
+      "539449",
+      "538361",
+      "538531",
+      "539864",
+      "538078",
+      "547051",
+      "539724",
+      "539465",
+      "539601",
+      "539791",
+      "538400",
+      "547107",
+      "547042",
+      "547395",
+      "538388",
+      "547115",
+      "547034",
+      "539678",
+      "538931",
+      "539635",
+      "538353",
+      "547379",
+      "547387",
+      "500119",
+      "538205",
+      "547409",
+      "538949",
+      "539694",
+      "538060",
+      "500224",
+      "500143",
+      "500089",
+      "538302",
+      "538175",
+      "539899",
+      "547174",
+      "500097",
+      "500054",
+      "547361",
+      "538213",
+      "500186",
+      "538736",
+      "500216",
+      "547158",
+      "547328",
+      "547344",
+      "547140",
+      "539589",
+      "500178",
+      "547417",
+      "539007",
+      "500208",
+      "547271",
+      "547301",
+      "547298",
+      "538124",
+      "547310"
+    ],
+    "roles": {
+      "547034": [
+        "vie_locale"
+      ],
+      "538302": [
+        "vie_locale",
+        "nature"
+      ],
+      "500097": [
+        "vie_locale",
+        "anime"
+      ],
+      "500054": [
+        "historique",
+        "anime"
+      ],
+      "500186": [
+        "vie_locale",
+        "anime"
+      ],
+      "547328": [
+        "nature"
+      ]
+    },
+    "scope": "Prague, 57 subdivisions municipales IPR",
+    "source": "https://data.gov.cz/dataset?iri=https://data.gov.cz/zdroj/datové-sady/70883858/f197f73c3094eb6291e61da50a03893d",
+    "source_download": "https://lkod-iprpraha.hub.arcgis.com/api/download/v1/items/35ede955057f4815b522ea91b488792a/geojson?layers=0",
+    "exclusions": "Bohême centrale hors limite municipale",
+    "source_feature_count": 57,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "vancouver_ca": {
+    "version": "lot-10-1",
+    "kind": "coastal",
+    "pbf": "Vancouver.osm.pbf",
+    "boundary": "vancouver_ca.official.geojson",
+    "id_field": "name",
+    "name_field": "name",
+    "selected": [
+      "Arbutus Ridge",
+      "Grandview-Woodland",
+      "Killarney",
+      "Strathcona",
+      "Sunset",
+      "Hastings-Sunrise",
+      "Kerrisdale",
+      "South Cambie",
+      "Riley Park",
+      "Shaughnessy",
+      "Victoria-Fraserview",
+      "West Point Grey",
+      "Mount Pleasant",
+      "Renfrew-Collingwood",
+      "West End",
+      "Downtown",
+      "Marpole",
+      "Oakridge",
+      "Dunbar-Southlands",
+      "Fairview",
+      "Kensington-Cedar Cottage",
+      "Kitsilano"
+    ],
+    "roles": {
+      "Grandview-Woodland": [
+        "vie_locale",
+        "anime"
+      ],
+      "Killarney": [
+        "vie_locale",
+        "nature"
+      ],
+      "West End": [
+        "vie_locale",
+        "nature"
+      ],
+      "Downtown": [
+        "historique",
+        "anime"
+      ],
+      "Marpole": [
+        "vie_locale"
+      ],
+      "Kitsilano": [
+        "vie_locale",
+        "nature"
+      ]
+    },
+    "scope": "Les 22 zones de planification de la ville de Vancouver",
+    "source": "https://opendata.vancouver.ca/explore/dataset/local-area-boundary/",
+    "source_download": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/local-area-boundary/exports/geojson",
+    "exclusions": "Municipalités voisines, North Shore et tout secteur absent de la couche des 22 zones",
+    "source_feature_count": 22,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "amsterdam_nl": {
+    "version": "lot-10-1",
+    "kind": "coastal",
+    "pbf": "amsterdam_nl.osm.pbf",
+    "boundary": "amsterdam_nl.official.geojson",
+    "id_field": "code",
+    "name_field": "naam",
+    "selected": [
+      "T",
+      "A",
+      "N",
+      "B",
+      "E",
+      "F",
+      "K",
+      "M",
+      "S"
+    ],
+    "roles": {
+      "T": [
+        "vie_locale"
+      ],
+      "A": [
+        "historique",
+        "anime"
+      ],
+      "N": [
+        "vie_locale",
+        "anime"
+      ],
+      "E": [
+        "vie_locale",
+        "anime"
+      ],
+      "F": [
+        "vie_locale",
+        "nature"
+      ],
+      "S": [
+        "historique",
+        "vie_locale",
+        "nature"
+      ]
+    },
+    "scope": "Amsterdam, 9 unités de la couche stadsdelen",
+    "source": "https://api.data.amsterdam.nl/v1/docs/datasets/gebieden%40v1.html",
+    "source_download": "https://api.data.amsterdam.nl/v1/gebieden/stadsdelen/?_format=geojson&_pageSize=100",
+    "exclusions": "Communes voisines et excursions hors Amsterdam",
+    "source_feature_count": 9,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "helsinki_fi": {
+    "version": "lot-10-1",
+    "kind": "nature_coastal",
+    "pbf": "Helsinki.osm.pbf",
+    "boundary": "helsinki_fi.official.geojson",
+    "id_field": "tunnus",
+    "name_field": "nimi_fi",
+    "selected": [
+      "505",
+      "503",
+      "101",
+      "103",
+      "104",
+      "105",
+      "201",
+      "202",
+      "205",
+      "204",
+      "203",
+      "301",
+      "302",
+      "303",
+      "304",
+      "305",
+      "401",
+      "402",
+      "403",
+      "404",
+      "506",
+      "405",
+      "602",
+      "501",
+      "502",
+      "504",
+      "701",
+      "702",
+      "703",
+      "704",
+      "601"
+    ],
+    "roles": {
+      "503": [
+        "vie_locale"
+      ],
+      "101": [
+        "historique",
+        "anime"
+      ],
+      "105": [
+        "vie_locale",
+        "nature"
+      ],
+      "301": [
+        "vie_locale",
+        "anime"
+      ],
+      "305": [
+        "historique",
+        "nature"
+      ],
+      "704": [
+        "vie_locale",
+        "nature"
+      ]
+    },
+    "scope": "31 districts d’Helsinki entièrement dans la boîte du PBF",
+    "source": "https://hri.fi/data/en_GB/dataset/helsingin-piirijako",
+    "source_download": "https://kartta.hel.fi/ws/geoserver/avoindata/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=avoindata%3APiirijako_peruspiiri&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "exclusions": "Ullanlinna, Laajasalo et Östersundom débordent de la boîte PBF; pas de clipping utilisé",
+    "source_feature_count": 34,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  },
+  "sydney_au": {
+    "version": "lot-10-1",
+    "kind": "coastal",
+    "pbf": "Sydney.osm.pbf",
+    "boundary": "sydney_au.official.geojson",
+    "id_field": "Name",
+    "name_field": "Name",
+    "selected": [
+      "Alexandria",
+      "Forest Lodge + Annandale",
+      "Beaconsfield",
+      "Camperdown",
+      "Centennial Park",
+      "Chippendale",
+      "Darlinghurst",
+      "Darlington",
+      "Dawes Point",
+      "Elizabeth Bay",
+      "Erskineville",
+      "Eveleigh",
+      "Glebe",
+      "Haymarket",
+      "Waterloo + Moore Park",
+      "Newtown + St Peters",
+      "Paddington",
+      "Potts Point",
+      "Pyrmont",
+      "Redfern",
+      "Rosebery",
+      "Rushcutters Bay",
+      "Surry Hills",
+      "Sydney",
+      "The Rocks",
+      "Ultimo",
+      "Woolloomooloo",
+      "Zetland"
+    ],
+    "roles": {
+      "Centennial Park": [
+        "nature"
+      ],
+      "Erskineville": [
+        "vie_locale"
+      ],
+      "Glebe": [
+        "vie_locale",
+        "nature"
+      ],
+      "Redfern": [
+        "vie_locale",
+        "anime"
+      ],
+      "Rushcutters Bay": [
+        "vie_locale",
+        "nature"
+      ],
+      "Sydney": [
+        "historique",
+        "anime"
+      ],
+      "The Rocks": [
+        "historique",
+        "anime"
+      ]
+    },
+    "scope": "28 secteurs de la couche publiée pour City of Sydney",
+    "source": "https://services3.arcgis.com/TUZOXGJ0VXTtmQu3/ArcGIS/rest/services/Suburb_Boundaries_%28City_of_Sydney%29/FeatureServer/0",
+    "source_download": "https://services3.arcgis.com/TUZOXGJ0VXTtmQu3/ArcGIS/rest/services/Suburb_Boundaries_%28City_of_Sydney%29/FeatureServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+    "exclusions": "Greater Sydney, Bondi et Blue Mountains; la couche de 28 secteurs groupés doit être rapprochée du découpage municipal courant",
+    "source_feature_count": 28,
+    "boundary_status": "derived_public_layer",
+    "boundary_confidence": "medium"
+  },
+  "singapore_sg": {
+    "version": "lot-10-1",
+    "kind": "island_multipole",
+    "pbf": "Singapore.osm.pbf",
+    "boundary": "singapore_sg.official.geojson",
+    "id_field": "PLN_AREA_C",
+    "name_field": "PLN_AREA_N",
+    "selected": [
+      "BD",
+      "BL",
+      "BK",
+      "BM",
+      "BP",
+      "BT",
+      "CC",
+      "CK",
+      "CL",
+      "HG",
+      "JE",
+      "JW",
+      "PR",
+      "PN",
+      "PG",
+      "QT",
+      "SL",
+      "SB",
+      "SE",
+      "SG",
+      "KL",
+      "LK",
+      "NV",
+      "SM",
+      "SK",
+      "TP",
+      "WC",
+      "WD",
+      "RV",
+      "RC",
+      "SR",
+      "SV",
+      "MP",
+      "DT",
+      "ME",
+      "MS",
+      "MU",
+      "NT",
+      "OR",
+      "OT",
+      "TM",
+      "TN",
+      "TH",
+      "MD",
+      "BS",
+      "AM",
+      "GL",
+      "PL",
+      "YS"
+    ],
+    "roles": {
+      "BD": [
+        "vie_locale",
+        "nature"
+      ],
+      "BT": [
+        "vie_locale",
+        "nature"
+      ],
+      "CC": [
+        "nature"
+      ],
+      "TP": [
+        "vie_locale"
+      ],
+      "SR": [
+        "historique",
+        "anime"
+      ],
+      "MP": [
+        "vie_locale",
+        "nature"
+      ],
+      "DT": [
+        "historique",
+        "anime"
+      ],
+      "TM": [
+        "vie_locale"
+      ]
+    },
+    "scope": "49 planning areas URA Master Plan 2019 sans mer, entièrement dans la boîte du PBF",
+    "source": "https://data.gov.sg/datasets?resultId=d_4765db0e87b9c86336792efe8a1f7a66",
+    "source_download": "https://api-open.data.gov.sg/v1/public/api/datasets/d_4765db0e87b9c86336792efe8a1f7a66/poll-download",
+    "exclusions": "Changi, Changi Bay, North-Eastern Islands, Southern Islands, Tuas et Western Islands débordent de la boîte PBF",
+    "source_feature_count": 55,
+    "boundary_status": "official_source",
+    "boundary_confidence": "high_for_source_scope"
+  }
+}

@@ -1,0 +1,2929 @@
+{
+  "paris_fr": {
+    "boundary_source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arrondissements/exports/geojson",
+    "envelope_scope": "Commune de Paris, union des 20 arrondissements",
+    "boundary_sha256": "b16dbdc2a5f19bbfff1d9644102695694645d8d90ce6c53b582da13e5b178729",
+    "pbf_sha256": "1d40b5f0830fabee85a09a8aaf7e0656124eed5e0bc217cbc366f91804f61c55",
+    "baseline": {
+      "area_km2": 12.6045,
+      "poi_counts": {
+        "restaurants": 2540,
+        "bars_et_sorties": 707,
+        "musees": 62,
+        "monuments": 731,
+        "attractions": 145,
+        "parcs_et_jardins": 556,
+        "hebergements": 498,
+        "lieux_culturels": 170,
+        "cafes": 920,
+        "marches": 14,
+        "alimentation_locale": 563
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 201.516,
+        "bars_et_sorties": 56.091,
+        "musees": 4.919,
+        "monuments": 57.995,
+        "attractions": 11.504,
+        "parcs_et_jardins": 44.111,
+        "hebergements": 39.51,
+        "lieux_culturels": 13.487,
+        "cafes": 72.99,
+        "marches": 1.111,
+        "alimentation_locale": 44.667
+      },
+      "tagged_area_km2": {
+        "green_public": 0.1283,
+        "green_private": 0.0585,
+        "green_unknown": 0.8025,
+        "residential": 11.9788,
+        "water_mapped": 0.6508,
+        "beach": 0.0
+      }
+    },
+    "baseline_stored": {
+      "restaurants": 2540,
+      "bars_et_sorties": 707,
+      "musees": 62,
+      "monuments": 731,
+      "attractions": 145,
+      "parcs_et_jardins": 556,
+      "hebergements": 498,
+      "lieux_culturels": 170
+    },
+    "envelope": {
+      "area_km2": 105.3954,
+      "poi_counts": {
+        "restaurants": 9113,
+        "bars_et_sorties": 2128,
+        "musees": 146,
+        "monuments": 1545,
+        "attractions": 350,
+        "parcs_et_jardins": 2302,
+        "hebergements": 1868,
+        "lieux_culturels": 594,
+        "cafes": 2655,
+        "marches": 107,
+        "alimentation_locale": 3621
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 86.465,
+        "bars_et_sorties": 20.191,
+        "musees": 1.385,
+        "monuments": 14.659,
+        "attractions": 3.321,
+        "parcs_et_jardins": 21.842,
+        "hebergements": 17.724,
+        "lieux_culturels": 5.636,
+        "cafes": 25.191,
+        "marches": 1.015,
+        "alimentation_locale": 34.356
+      },
+      "tagged_area_km2": {
+        "green_public": 0.2925,
+        "green_private": 0.3851,
+        "green_unknown": 23.9227,
+        "residential": 90.2683,
+        "water_mapped": 2.8711,
+        "beach": 0.0002
+      },
+      "zone_area_sum_minus_union_km2": 0.0,
+      "multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 8,
+        "attractions": 9,
+        "parcs_et_jardins": 17,
+        "hebergements": 0,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 1,
+        "alimentation_locale": 0
+      }
+    },
+    "zones": {
+      "10": {
+        "label": "Entrepôt",
+        "roles": [],
+        "area_km2": 2.8923,
+        "poi_counts": {
+          "restaurants": 588,
+          "bars_et_sorties": 135,
+          "musees": 2,
+          "monuments": 59,
+          "attractions": 2,
+          "parcs_et_jardins": 44,
+          "hebergements": 148,
+          "lieux_culturels": 39,
+          "cafes": 190,
+          "marches": 4,
+          "alimentation_locale": 257
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 203.3,
+          "bars_et_sorties": 46.676,
+          "musees": 0.691,
+          "monuments": 20.399,
+          "attractions": 0.691,
+          "parcs_et_jardins": 15.213,
+          "hebergements": 51.171,
+          "lieux_culturels": 13.484,
+          "cafes": 65.692,
+          "marches": 1.383,
+          "alimentation_locale": 88.857
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0091,
+          "green_unknown": 0.0534,
+          "residential": 2.6613,
+          "water_mapped": 0.0379,
+          "beach": 0.0
+        }
+      },
+      "18": {
+        "label": "Buttes-Montmartre",
+        "roles": [],
+        "area_km2": 5.997,
+        "poi_counts": {
+          "restaurants": 519,
+          "bars_et_sorties": 202,
+          "musees": 4,
+          "monuments": 60,
+          "attractions": 20,
+          "parcs_et_jardins": 117,
+          "hebergements": 100,
+          "lieux_culturels": 53,
+          "cafes": 143,
+          "marches": 10,
+          "alimentation_locale": 344
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 86.543,
+          "bars_et_sorties": 33.683,
+          "musees": 0.667,
+          "monuments": 10.005,
+          "attractions": 3.335,
+          "parcs_et_jardins": 19.51,
+          "hebergements": 16.675,
+          "lieux_culturels": 8.838,
+          "cafes": 23.845,
+          "marches": 1.667,
+          "alimentation_locale": 57.362
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0212,
+          "green_private": 0.0338,
+          "green_unknown": 0.2413,
+          "residential": 5.4117,
+          "water_mapped": 0.0027,
+          "beach": 0.0
+        }
+      },
+      "9": {
+        "label": "Opéra",
+        "roles": [],
+        "area_km2": 2.1787,
+        "poi_counts": {
+          "restaurants": 717,
+          "bars_et_sorties": 190,
+          "musees": 10,
+          "monuments": 26,
+          "attractions": 6,
+          "parcs_et_jardins": 49,
+          "hebergements": 178,
+          "lieux_culturels": 34,
+          "cafes": 150,
+          "marches": 1,
+          "alimentation_locale": 142
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 329.094,
+          "bars_et_sorties": 87.208,
+          "musees": 4.59,
+          "monuments": 11.934,
+          "attractions": 2.754,
+          "parcs_et_jardins": 22.49,
+          "hebergements": 81.7,
+          "lieux_culturels": 15.606,
+          "cafes": 68.848,
+          "marches": 0.459,
+          "alimentation_locale": 65.176
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0004,
+          "green_private": 0.0008,
+          "green_unknown": 0.0176,
+          "residential": 2.1787,
+          "water_mapped": 0.0003,
+          "beach": 0.0
+        }
+      },
+      "11": {
+        "label": "Popincourt",
+        "roles": [
+          "vie_locale",
+          "anime"
+        ],
+        "area_km2": 3.6662,
+        "poi_counts": {
+          "restaurants": 733,
+          "bars_et_sorties": 276,
+          "musees": 3,
+          "monuments": 37,
+          "attractions": 4,
+          "parcs_et_jardins": 113,
+          "hebergements": 119,
+          "lieux_culturels": 45,
+          "cafes": 243,
+          "marches": 5,
+          "alimentation_locale": 276
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 199.934,
+          "bars_et_sorties": 75.282,
+          "musees": 0.818,
+          "monuments": 10.092,
+          "attractions": 1.091,
+          "parcs_et_jardins": 30.822,
+          "hebergements": 32.459,
+          "lieux_culturels": 12.274,
+          "cafes": 66.281,
+          "marches": 1.364,
+          "alimentation_locale": 75.282
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0027,
+          "green_unknown": 0.1001,
+          "residential": 3.6662,
+          "water_mapped": 0.0264,
+          "beach": 0.0
+        }
+      },
+      "14": {
+        "label": "Observatoire",
+        "roles": [],
+        "area_km2": 5.6163,
+        "poi_counts": {
+          "restaurants": 431,
+          "bars_et_sorties": 62,
+          "musees": 5,
+          "monuments": 100,
+          "attractions": 11,
+          "parcs_et_jardins": 116,
+          "hebergements": 114,
+          "lieux_culturels": 22,
+          "cafes": 87,
+          "marches": 7,
+          "alimentation_locale": 215
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 76.741,
+          "bars_et_sorties": 11.039,
+          "musees": 0.89,
+          "monuments": 17.805,
+          "attractions": 1.959,
+          "parcs_et_jardins": 20.654,
+          "hebergements": 20.298,
+          "lieux_culturels": 3.917,
+          "cafes": 15.491,
+          "marches": 1.246,
+          "alimentation_locale": 38.281
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0188,
+          "green_private": 0.0591,
+          "green_unknown": 0.7155,
+          "residential": 5.4732,
+          "water_mapped": 0.0094,
+          "beach": 0.0
+        }
+      },
+      "4": {
+        "label": "Hôtel-de-Ville",
+        "roles": [
+          "historique",
+          "vie_locale",
+          "anime"
+        ],
+        "area_km2": 1.6009,
+        "poi_counts": {
+          "restaurants": 286,
+          "bars_et_sorties": 67,
+          "musees": 13,
+          "monuments": 154,
+          "attractions": 18,
+          "parcs_et_jardins": 64,
+          "hebergements": 50,
+          "lieux_culturels": 23,
+          "cafes": 126,
+          "marches": 2,
+          "alimentation_locale": 70
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 178.646,
+          "bars_et_sorties": 41.851,
+          "musees": 8.12,
+          "monuments": 96.194,
+          "attractions": 11.243,
+          "parcs_et_jardins": 39.977,
+          "hebergements": 31.232,
+          "lieux_culturels": 14.367,
+          "cafes": 78.704,
+          "marches": 1.249,
+          "alimentation_locale": 43.724
+        },
+        "tagged_area_km2": {
+          "green_public": 0.001,
+          "green_private": 0.0112,
+          "green_unknown": 0.0499,
+          "residential": 1.4006,
+          "water_mapped": 0.2212,
+          "beach": 0.0
+        }
+      },
+      "5": {
+        "label": "Panthéon",
+        "roles": [],
+        "area_km2": 2.54,
+        "poi_counts": {
+          "restaurants": 461,
+          "bars_et_sorties": 113,
+          "musees": 14,
+          "monuments": 145,
+          "attractions": 85,
+          "parcs_et_jardins": 295,
+          "hebergements": 92,
+          "lieux_culturels": 47,
+          "cafes": 155,
+          "marches": 3,
+          "alimentation_locale": 124
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 181.499,
+          "bars_et_sorties": 44.489,
+          "musees": 5.512,
+          "monuments": 57.087,
+          "attractions": 33.465,
+          "parcs_et_jardins": 116.143,
+          "hebergements": 36.221,
+          "lieux_culturels": 18.504,
+          "cafes": 61.024,
+          "marches": 1.181,
+          "alimentation_locale": 48.82
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0125,
+          "green_private": 0.0058,
+          "green_unknown": 0.3066,
+          "residential": 2.4575,
+          "water_mapped": 0.0842,
+          "beach": 0.0
+        }
+      },
+      "2": {
+        "label": "Bourse",
+        "roles": [],
+        "area_km2": 0.9913,
+        "poi_counts": {
+          "restaurants": 444,
+          "bars_et_sorties": 129,
+          "musees": 0,
+          "monuments": 46,
+          "attractions": 2,
+          "parcs_et_jardins": 4,
+          "hebergements": 54,
+          "lieux_culturels": 17,
+          "cafes": 118,
+          "marches": 2,
+          "alimentation_locale": 61
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 447.874,
+          "bars_et_sorties": 130.126,
+          "musees": 0.0,
+          "monuments": 46.401,
+          "attractions": 2.017,
+          "parcs_et_jardins": 4.035,
+          "hebergements": 54.471,
+          "lieux_culturels": 17.148,
+          "cafes": 119.03,
+          "marches": 2.017,
+          "alimentation_locale": 61.532
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0042,
+          "residential": 0.9913,
+          "water_mapped": 0.0001,
+          "beach": 0.0
+        }
+      },
+      "8": {
+        "label": "Élysée",
+        "roles": [],
+        "area_km2": 3.8808,
+        "poi_counts": {
+          "restaurants": 512,
+          "bars_et_sorties": 75,
+          "musees": 10,
+          "monuments": 56,
+          "attractions": 15,
+          "parcs_et_jardins": 77,
+          "hebergements": 139,
+          "lieux_culturels": 21,
+          "cafes": 113,
+          "marches": 2,
+          "alimentation_locale": 90
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 131.932,
+          "bars_et_sorties": 19.326,
+          "musees": 2.577,
+          "monuments": 14.43,
+          "attractions": 3.865,
+          "parcs_et_jardins": 19.841,
+          "hebergements": 35.818,
+          "lieux_culturels": 5.411,
+          "cafes": 29.118,
+          "marches": 0.515,
+          "alimentation_locale": 23.191
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.02,
+          "green_unknown": 0.2934,
+          "residential": 3.7047,
+          "water_mapped": 0.0883,
+          "beach": 0.0
+        }
+      },
+      "20": {
+        "label": "Ménilmontant",
+        "roles": [],
+        "area_km2": 5.9847,
+        "poi_counts": {
+          "restaurants": 313,
+          "bars_et_sorties": 93,
+          "musees": 1,
+          "monuments": 98,
+          "attractions": 3,
+          "parcs_et_jardins": 109,
+          "hebergements": 44,
+          "lieux_culturels": 34,
+          "cafes": 118,
+          "marches": 9,
+          "alimentation_locale": 262
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 52.3,
+          "bars_et_sorties": 15.54,
+          "musees": 0.167,
+          "monuments": 16.375,
+          "attractions": 0.501,
+          "parcs_et_jardins": 18.213,
+          "hebergements": 7.352,
+          "lieux_culturels": 5.681,
+          "cafes": 19.717,
+          "marches": 1.504,
+          "alimentation_locale": 43.779
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0003,
+          "green_private": 0.0575,
+          "green_unknown": 0.3173,
+          "residential": 5.544,
+          "water_mapped": 0.0108,
+          "beach": 0.0
+        }
+      },
+      "6": {
+        "label": "Luxembourg",
+        "roles": [],
+        "area_km2": 2.1536,
+        "poi_counts": {
+          "restaurants": 353,
+          "bars_et_sorties": 100,
+          "musees": 11,
+          "monuments": 160,
+          "attractions": 9,
+          "parcs_et_jardins": 43,
+          "hebergements": 108,
+          "lieux_culturels": 23,
+          "cafes": 125,
+          "marches": 3,
+          "alimentation_locale": 84
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 163.913,
+          "bars_et_sorties": 46.434,
+          "musees": 5.108,
+          "monuments": 74.295,
+          "attractions": 4.179,
+          "parcs_et_jardins": 19.967,
+          "hebergements": 50.149,
+          "lieux_culturels": 10.68,
+          "cafes": 58.043,
+          "marches": 1.393,
+          "alimentation_locale": 39.005
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0014,
+          "green_private": 0.0065,
+          "green_unknown": 0.2564,
+          "residential": 2.1102,
+          "water_mapped": 0.047,
+          "beach": 0.0
+        }
+      },
+      "15": {
+        "label": "Vaugirard",
+        "roles": [],
+        "area_km2": 8.497,
+        "poi_counts": {
+          "restaurants": 627,
+          "bars_et_sorties": 77,
+          "musees": 6,
+          "monuments": 44,
+          "attractions": 7,
+          "parcs_et_jardins": 223,
+          "hebergements": 116,
+          "lieux_culturels": 22,
+          "cafes": 136,
+          "marches": 8,
+          "alimentation_locale": 334
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 73.791,
+          "bars_et_sorties": 9.062,
+          "musees": 0.706,
+          "monuments": 5.178,
+          "attractions": 0.824,
+          "parcs_et_jardins": 26.244,
+          "hebergements": 13.652,
+          "lieux_culturels": 2.589,
+          "cafes": 16.006,
+          "marches": 0.942,
+          "alimentation_locale": 39.308
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.03,
+          "green_unknown": 0.6593,
+          "residential": 8.0304,
+          "water_mapped": 0.2619,
+          "beach": 0.0002
+        }
+      },
+      "17": {
+        "label": "Batignolles-Monceau",
+        "roles": [],
+        "area_km2": 5.6698,
+        "poi_counts": {
+          "restaurants": 630,
+          "bars_et_sorties": 119,
+          "musees": 2,
+          "monuments": 46,
+          "attractions": 4,
+          "parcs_et_jardins": 72,
+          "hebergements": 138,
+          "lieux_culturels": 15,
+          "cafes": 104,
+          "marches": 7,
+          "alimentation_locale": 258
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 111.115,
+          "bars_et_sorties": 20.988,
+          "musees": 0.353,
+          "monuments": 8.113,
+          "attractions": 0.705,
+          "parcs_et_jardins": 12.699,
+          "hebergements": 24.339,
+          "lieux_culturels": 2.646,
+          "cafes": 18.343,
+          "marches": 1.235,
+          "alimentation_locale": 45.504
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0034,
+          "green_unknown": 0.2752,
+          "residential": 5.4248,
+          "water_mapped": 0.0104,
+          "beach": 0.0
+        }
+      },
+      "12": {
+        "label": "Reuilly",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 16.3194,
+        "poi_counts": {
+          "restaurants": 431,
+          "bars_et_sorties": 89,
+          "musees": 4,
+          "monuments": 72,
+          "attractions": 84,
+          "parcs_et_jardins": 185,
+          "hebergements": 96,
+          "lieux_culturels": 36,
+          "cafes": 124,
+          "marches": 11,
+          "alimentation_locale": 242
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 26.41,
+          "bars_et_sorties": 5.454,
+          "musees": 0.245,
+          "monuments": 4.412,
+          "attractions": 5.147,
+          "parcs_et_jardins": 11.336,
+          "hebergements": 5.883,
+          "lieux_culturels": 2.206,
+          "cafes": 7.598,
+          "marches": 0.674,
+          "alimentation_locale": 14.829
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0132,
+          "green_unknown": 10.144,
+          "residential": 5.5525,
+          "water_mapped": 0.4742,
+          "beach": 0.0
+        }
+      },
+      "16": {
+        "label": "Passy",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 16.376,
+        "poi_counts": {
+          "restaurants": 368,
+          "bars_et_sorties": 26,
+          "musees": 21,
+          "monuments": 88,
+          "attractions": 28,
+          "parcs_et_jardins": 199,
+          "hebergements": 63,
+          "lieux_culturels": 28,
+          "cafes": 95,
+          "marches": 8,
+          "alimentation_locale": 179
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 22.472,
+          "bars_et_sorties": 1.588,
+          "musees": 1.282,
+          "monuments": 5.374,
+          "attractions": 1.71,
+          "parcs_et_jardins": 12.152,
+          "hebergements": 3.847,
+          "lieux_culturels": 1.71,
+          "cafes": 5.801,
+          "marches": 0.489,
+          "alimentation_locale": 10.931
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0134,
+          "green_private": 0.0098,
+          "green_unknown": 8.6714,
+          "residential": 15.8032,
+          "water_mapped": 0.8261,
+          "beach": 0.0
+        }
+      },
+      "19": {
+        "label": "Buttes-Chaumont",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 6.7938,
+        "poi_counts": {
+          "restaurants": 301,
+          "bars_et_sorties": 88,
+          "musees": 6,
+          "monuments": 37,
+          "attractions": 8,
+          "parcs_et_jardins": 179,
+          "hebergements": 43,
+          "lieux_culturels": 54,
+          "cafes": 98,
+          "marches": 8,
+          "alimentation_locale": 262
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 44.305,
+          "bars_et_sorties": 12.953,
+          "musees": 0.883,
+          "monuments": 5.446,
+          "attractions": 1.178,
+          "parcs_et_jardins": 26.348,
+          "hebergements": 6.329,
+          "lieux_culturels": 7.948,
+          "cafes": 14.425,
+          "marches": 1.178,
+          "alimentation_locale": 38.565
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0031,
+          "green_private": 0.0651,
+          "green_unknown": 0.8551,
+          "residential": 6.5473,
+          "water_mapped": 0.1851,
+          "beach": 0.0
+        }
+      },
+      "13": {
+        "label": "Gobelins",
+        "roles": [],
+        "area_km2": 7.1505,
+        "poi_counts": {
+          "restaurants": 432,
+          "bars_et_sorties": 78,
+          "musees": 2,
+          "monuments": 77,
+          "attractions": 5,
+          "parcs_et_jardins": 224,
+          "hebergements": 74,
+          "lieux_culturels": 36,
+          "cafes": 133,
+          "marches": 15,
+          "alimentation_locale": 222
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 60.415,
+          "bars_et_sorties": 10.908,
+          "musees": 0.28,
+          "monuments": 10.768,
+          "attractions": 0.699,
+          "parcs_et_jardins": 31.326,
+          "hebergements": 10.349,
+          "lieux_culturels": 5.035,
+          "cafes": 18.6,
+          "marches": 2.098,
+          "alimentation_locale": 31.047
+        },
+        "tagged_area_km2": {
+          "green_public": 0.001,
+          "green_private": 0.04,
+          "green_unknown": 0.3607,
+          "residential": 6.5932,
+          "water_mapped": 0.1982,
+          "beach": 0.0
+        }
+      },
+      "7": {
+        "label": "Palais-Bourbon",
+        "roles": [],
+        "area_km2": 4.0909,
+        "poi_counts": {
+          "restaurants": 284,
+          "bars_et_sorties": 28,
+          "musees": 14,
+          "monuments": 82,
+          "attractions": 22,
+          "parcs_et_jardins": 141,
+          "hebergements": 65,
+          "lieux_culturels": 14,
+          "cafes": 98,
+          "marches": 1,
+          "alimentation_locale": 78
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 69.422,
+          "bars_et_sorties": 6.844,
+          "musees": 3.422,
+          "monuments": 20.044,
+          "attractions": 5.378,
+          "parcs_et_jardins": 34.466,
+          "hebergements": 15.889,
+          "lieux_culturels": 3.422,
+          "cafes": 23.955,
+          "marches": 0.244,
+          "alimentation_locale": 19.067
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0138,
+          "green_unknown": 0.4788,
+          "residential": 3.8858,
+          "water_mapped": 0.2112,
+          "beach": 0.0
+        }
+      },
+      "1": {
+        "label": "Louvre",
+        "roles": [
+          "historique",
+          "anime"
+        ],
+        "area_km2": 1.825,
+        "poi_counts": {
+          "restaurants": 400,
+          "bars_et_sorties": 107,
+          "musees": 9,
+          "monuments": 103,
+          "attractions": 19,
+          "parcs_et_jardins": 28,
+          "hebergements": 86,
+          "lieux_culturels": 13,
+          "cafes": 169,
+          "marches": 2,
+          "alimentation_locale": 54
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 219.179,
+          "bars_et_sorties": 58.63,
+          "musees": 4.932,
+          "monuments": 56.439,
+          "attractions": 10.411,
+          "parcs_et_jardins": 15.343,
+          "hebergements": 47.124,
+          "lieux_culturels": 7.123,
+          "cafes": 92.603,
+          "marches": 1.096,
+          "alimentation_locale": 29.589
+        },
+        "tagged_area_km2": {
+          "green_public": 0.2195,
+          "green_private": 0.003,
+          "green_unknown": 0.0864,
+          "residential": 1.6607,
+          "water_mapped": 0.1748,
+          "beach": 0.0
+        }
+      },
+      "3": {
+        "label": "Temple",
+        "roles": [],
+        "area_km2": 1.1711,
+        "poi_counts": {
+          "restaurants": 283,
+          "bars_et_sorties": 74,
+          "musees": 9,
+          "monuments": 63,
+          "attractions": 7,
+          "parcs_et_jardins": 37,
+          "hebergements": 41,
+          "lieux_culturels": 18,
+          "cafes": 130,
+          "marches": 0,
+          "alimentation_locale": 67
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 241.648,
+          "bars_et_sorties": 63.187,
+          "musees": 7.685,
+          "monuments": 53.794,
+          "attractions": 5.977,
+          "parcs_et_jardins": 31.594,
+          "hebergements": 35.009,
+          "lieux_culturels": 15.37,
+          "cafes": 111.004,
+          "marches": 0.0,
+          "alimentation_locale": 57.21
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0003,
+          "green_unknown": 0.0359,
+          "residential": 1.1711,
+          "water_mapped": 0.0008,
+          "beach": 0.0
+        }
+      }
+    }
+  },
+  "barcelona_es": {
+    "boundary_source": "https://opendata-ajuntament.barcelona.cat/data/dataset/808daafa-d9ce-48c0-925a-fa5afdb1ed41/resource/5f8974a7-7937-4b50-acbc-89204d570df9/download",
+    "envelope_scope": "Commune de Barcelone, union des 10 districts",
+    "boundary_sha256": "af77999dcfcc336a22ff51c25bb3d4e76c6435eeffee4280307469d347682e12",
+    "pbf_sha256": "c27666a7f52c65df5120aa823779f9133872b5b2dd564a0cbffbe86bff146b79",
+    "baseline": {
+      "area_km2": 12.5825,
+      "poi_counts": {
+        "restaurants": 2213,
+        "bars_et_sorties": 773,
+        "musees": 40,
+        "monuments": 217,
+        "attractions": 52,
+        "parcs_et_jardins": 999,
+        "hebergements": 528,
+        "lieux_culturels": 113,
+        "cafes": 792,
+        "marches": 12,
+        "alimentation_locale": 663
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 175.88,
+        "bars_et_sorties": 61.435,
+        "musees": 3.179,
+        "monuments": 17.246,
+        "attractions": 4.133,
+        "parcs_et_jardins": 79.396,
+        "hebergements": 41.963,
+        "lieux_culturels": 8.981,
+        "cafes": 62.945,
+        "marches": 0.954,
+        "alimentation_locale": 52.692
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0896,
+        "green_private": 0.0114,
+        "green_unknown": 0.3628,
+        "residential": 4.4067,
+        "water_mapped": 0.0145,
+        "beach": 0.0
+      }
+    },
+    "baseline_stored": {
+      "restaurants": 2213,
+      "bars_et_sorties": 773,
+      "musees": 40,
+      "monuments": 217,
+      "attractions": 52,
+      "parcs_et_jardins": 999,
+      "hebergements": 528,
+      "lieux_culturels": 113
+    },
+    "envelope": {
+      "area_km2": 101.771,
+      "poi_counts": {
+        "restaurants": 3889,
+        "bars_et_sorties": 1523,
+        "musees": 89,
+        "monuments": 581,
+        "attractions": 97,
+        "parcs_et_jardins": 3102,
+        "hebergements": 779,
+        "lieux_culturels": 235,
+        "cafes": 1569,
+        "marches": 53,
+        "alimentation_locale": 1444
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 38.213,
+        "bars_et_sorties": 14.965,
+        "musees": 0.875,
+        "monuments": 5.709,
+        "attractions": 0.953,
+        "parcs_et_jardins": 30.48,
+        "hebergements": 7.654,
+        "lieux_culturels": 2.309,
+        "cafes": 15.417,
+        "marches": 0.521,
+        "alimentation_locale": 14.189
+      },
+      "tagged_area_km2": {
+        "green_public": 1.2774,
+        "green_private": 17.2431,
+        "green_unknown": 23.0371,
+        "residential": 12.4552,
+        "water_mapped": 0.1741,
+        "beach": 0.2831
+      },
+      "zone_area_sum_minus_union_km2": 0.0,
+      "multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 20,
+        "hebergements": 0,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      }
+    },
+    "zones": {
+      "01": {
+        "label": "Ciutat Vella",
+        "roles": [
+          "historique",
+          "vie_locale",
+          "anime",
+          "nature"
+        ],
+        "area_km2": 4.2078,
+        "poi_counts": {
+          "restaurants": 733,
+          "bars_et_sorties": 301,
+          "musees": 37,
+          "monuments": 143,
+          "attractions": 46,
+          "parcs_et_jardins": 75,
+          "hebergements": 203,
+          "lieux_culturels": 49,
+          "cafes": 206,
+          "marches": 5,
+          "alimentation_locale": 141
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 174.2,
+          "bars_et_sorties": 71.534,
+          "musees": 8.793,
+          "monuments": 33.984,
+          "attractions": 10.932,
+          "parcs_et_jardins": 17.824,
+          "hebergements": 48.244,
+          "lieux_culturels": 11.645,
+          "cafes": 48.957,
+          "marches": 1.188,
+          "alimentation_locale": 33.509
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0796,
+          "green_private": 0.0011,
+          "green_unknown": 0.2936,
+          "residential": 2.1124,
+          "water_mapped": 0.0138,
+          "beach": 0.1275
+        }
+      },
+      "02": {
+        "label": "Eixample",
+        "roles": [
+          "historique",
+          "anime"
+        ],
+        "area_km2": 7.4694,
+        "poi_counts": {
+          "restaurants": 1321,
+          "bars_et_sorties": 361,
+          "musees": 9,
+          "monuments": 55,
+          "attractions": 13,
+          "parcs_et_jardins": 811,
+          "hebergements": 288,
+          "lieux_culturels": 37,
+          "cafes": 524,
+          "marches": 7,
+          "alimentation_locale": 362
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 176.856,
+          "bars_et_sorties": 48.331,
+          "musees": 1.205,
+          "monuments": 7.363,
+          "attractions": 1.74,
+          "parcs_et_jardins": 108.577,
+          "hebergements": 38.558,
+          "lieux_culturels": 4.954,
+          "cafes": 70.153,
+          "marches": 0.937,
+          "alimentation_locale": 48.465
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0724,
+          "green_private": 0.0056,
+          "green_unknown": 0.2536,
+          "residential": 1.3691,
+          "water_mapped": 0.0059,
+          "beach": 0.0
+        }
+      },
+      "03": {
+        "label": "Sants-Montjuïc",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 22.8953,
+        "poi_counts": {
+          "restaurants": 372,
+          "bars_et_sorties": 175,
+          "musees": 12,
+          "monuments": 86,
+          "attractions": 9,
+          "parcs_et_jardins": 297,
+          "hebergements": 63,
+          "lieux_culturels": 38,
+          "cafes": 180,
+          "marches": 11,
+          "alimentation_locale": 195
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 16.248,
+          "bars_et_sorties": 7.644,
+          "musees": 0.524,
+          "monuments": 3.756,
+          "attractions": 0.393,
+          "parcs_et_jardins": 12.972,
+          "hebergements": 2.752,
+          "lieux_culturels": 1.66,
+          "cafes": 7.862,
+          "marches": 0.48,
+          "alimentation_locale": 8.517
+        },
+        "tagged_area_km2": {
+          "green_public": 0.9705,
+          "green_private": 0.124,
+          "green_unknown": 3.6997,
+          "residential": 1.3703,
+          "water_mapped": 0.0837,
+          "beach": 0.0
+        }
+      },
+      "04": {
+        "label": "Les Corts",
+        "roles": [],
+        "area_km2": 6.0148,
+        "poi_counts": {
+          "restaurants": 168,
+          "bars_et_sorties": 59,
+          "musees": 5,
+          "monuments": 49,
+          "attractions": 4,
+          "parcs_et_jardins": 270,
+          "hebergements": 30,
+          "lieux_culturels": 12,
+          "cafes": 91,
+          "marches": 1,
+          "alimentation_locale": 73
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 27.931,
+          "bars_et_sorties": 9.809,
+          "musees": 0.831,
+          "monuments": 8.147,
+          "attractions": 0.665,
+          "parcs_et_jardins": 44.889,
+          "hebergements": 4.988,
+          "lieux_culturels": 1.995,
+          "cafes": 15.129,
+          "marches": 0.166,
+          "alimentation_locale": 12.137
+        },
+        "tagged_area_km2": {
+          "green_public": 0.094,
+          "green_private": 0.4881,
+          "green_unknown": 0.6973,
+          "residential": 0.1442,
+          "water_mapped": 0.0078,
+          "beach": 0.0
+        }
+      },
+      "05": {
+        "label": "Sarrià-Sant Gervasi",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 19.924,
+        "poi_counts": {
+          "restaurants": 255,
+          "bars_et_sorties": 64,
+          "musees": 4,
+          "monuments": 41,
+          "attractions": 10,
+          "parcs_et_jardins": 197,
+          "hebergements": 49,
+          "lieux_culturels": 12,
+          "cafes": 91,
+          "marches": 4,
+          "alimentation_locale": 100
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 12.799,
+          "bars_et_sorties": 3.212,
+          "musees": 0.201,
+          "monuments": 2.058,
+          "attractions": 0.502,
+          "parcs_et_jardins": 9.888,
+          "hebergements": 2.459,
+          "lieux_culturels": 0.602,
+          "cafes": 4.567,
+          "marches": 0.201,
+          "alimentation_locale": 5.019
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0171,
+          "green_private": 10.6295,
+          "green_unknown": 10.5289,
+          "residential": 3.4778,
+          "water_mapped": 0.0087,
+          "beach": 0.0
+        }
+      },
+      "06": {
+        "label": "Gràcia",
+        "roles": [
+          "vie_locale",
+          "anime"
+        ],
+        "area_km2": 4.2271,
+        "poi_counts": {
+          "restaurants": 342,
+          "bars_et_sorties": 155,
+          "musees": 3,
+          "monuments": 57,
+          "attractions": 8,
+          "parcs_et_jardins": 106,
+          "hebergements": 36,
+          "lieux_culturels": 26,
+          "cafes": 135,
+          "marches": 5,
+          "alimentation_locale": 192
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 80.906,
+          "bars_et_sorties": 36.668,
+          "musees": 0.71,
+          "monuments": 13.484,
+          "attractions": 1.893,
+          "parcs_et_jardins": 25.076,
+          "hebergements": 8.516,
+          "lieux_culturels": 6.151,
+          "cafes": 31.937,
+          "marches": 1.183,
+          "alimentation_locale": 45.421
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0007,
+          "green_private": 0.1673,
+          "green_unknown": 0.4715,
+          "residential": 0.2053,
+          "water_mapped": 0.0006,
+          "beach": 0.0
+        }
+      },
+      "07": {
+        "label": "Horta-Guinardó",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 11.9298,
+        "poi_counts": {
+          "restaurants": 123,
+          "bars_et_sorties": 111,
+          "musees": 5,
+          "monuments": 18,
+          "attractions": 2,
+          "parcs_et_jardins": 549,
+          "hebergements": 22,
+          "lieux_culturels": 10,
+          "cafes": 77,
+          "marches": 6,
+          "alimentation_locale": 121
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 10.31,
+          "bars_et_sorties": 9.304,
+          "musees": 0.419,
+          "monuments": 1.509,
+          "attractions": 0.168,
+          "parcs_et_jardins": 46.019,
+          "hebergements": 1.844,
+          "lieux_culturels": 0.838,
+          "cafes": 6.454,
+          "marches": 0.503,
+          "alimentation_locale": 10.143
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0056,
+          "green_private": 3.9506,
+          "green_unknown": 4.0669,
+          "residential": 0.1514,
+          "water_mapped": 0.0053,
+          "beach": 0.0
+        }
+      },
+      "08": {
+        "label": "Nou Barris",
+        "roles": [],
+        "area_km2": 8.062,
+        "poi_counts": {
+          "restaurants": 47,
+          "bars_et_sorties": 44,
+          "musees": 1,
+          "monuments": 32,
+          "attractions": 3,
+          "parcs_et_jardins": 120,
+          "hebergements": 5,
+          "lieux_culturels": 7,
+          "cafes": 22,
+          "marches": 5,
+          "alimentation_locale": 31
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 5.83,
+          "bars_et_sorties": 5.458,
+          "musees": 0.124,
+          "monuments": 3.969,
+          "attractions": 0.372,
+          "parcs_et_jardins": 14.885,
+          "hebergements": 0.62,
+          "lieux_culturels": 0.868,
+          "cafes": 2.729,
+          "marches": 0.62,
+          "alimentation_locale": 3.845
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0008,
+          "green_private": 1.8308,
+          "green_unknown": 1.5896,
+          "residential": 0.1477,
+          "water_mapped": 0.0102,
+          "beach": 0.0002
+        }
+      },
+      "09": {
+        "label": "Sant Andreu",
+        "roles": [],
+        "area_km2": 6.597,
+        "poi_counts": {
+          "restaurants": 81,
+          "bars_et_sorties": 53,
+          "musees": 7,
+          "monuments": 28,
+          "attractions": 0,
+          "parcs_et_jardins": 125,
+          "hebergements": 8,
+          "lieux_culturels": 10,
+          "cafes": 48,
+          "marches": 4,
+          "alimentation_locale": 45
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 12.278,
+          "bars_et_sorties": 8.034,
+          "musees": 1.061,
+          "monuments": 4.244,
+          "attractions": 0.0,
+          "parcs_et_jardins": 18.948,
+          "hebergements": 1.213,
+          "lieux_culturels": 1.516,
+          "cafes": 7.276,
+          "marches": 0.606,
+          "alimentation_locale": 6.821
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0052,
+          "green_private": 0.0158,
+          "green_unknown": 0.3542,
+          "residential": 0.8096,
+          "water_mapped": 0.0097,
+          "beach": 0.0
+        }
+      },
+      "10": {
+        "label": "Sant Martí",
+        "roles": [
+          "vie_locale",
+          "anime",
+          "nature"
+        ],
+        "area_km2": 10.4439,
+        "poi_counts": {
+          "restaurants": 447,
+          "bars_et_sorties": 200,
+          "musees": 6,
+          "monuments": 72,
+          "attractions": 2,
+          "parcs_et_jardins": 572,
+          "hebergements": 75,
+          "lieux_culturels": 34,
+          "cafes": 195,
+          "marches": 5,
+          "alimentation_locale": 184
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 42.8,
+          "bars_et_sorties": 19.15,
+          "musees": 0.574,
+          "monuments": 6.894,
+          "attractions": 0.191,
+          "parcs_et_jardins": 54.769,
+          "hebergements": 7.181,
+          "lieux_culturels": 3.255,
+          "cafes": 18.671,
+          "marches": 0.479,
+          "alimentation_locale": 17.618
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0315,
+          "green_private": 0.0303,
+          "green_unknown": 1.0818,
+          "residential": 2.6675,
+          "water_mapped": 0.0283,
+          "beach": 0.1553
+        }
+      }
+    }
+  },
+  "lisbon_pt": {
+    "boundary_source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Limite_Cartografia/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "envelope_scope": "Municipalité de Lisbonne, union des 24 freguesias de la couche municipale",
+    "boundary_sha256": "28b4e032e82f348d837c42509eb4708d74b9c0e1817d837f6f8591bb19a4a215",
+    "pbf_sha256": "d51afc78d087ab5c0abc7c2ec31e2de8631f659a00488547745c96b306a9eb78",
+    "baseline": {
+      "area_km2": 12.5747,
+      "poi_counts": {
+        "restaurants": 1458,
+        "bars_et_sorties": 271,
+        "musees": 44,
+        "monuments": 169,
+        "attractions": 70,
+        "parcs_et_jardins": 236,
+        "hebergements": 532,
+        "lieux_culturels": 80,
+        "cafes": 536,
+        "marches": 20,
+        "alimentation_locale": 266
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 115.947,
+        "bars_et_sorties": 21.551,
+        "musees": 3.499,
+        "monuments": 13.44,
+        "attractions": 5.567,
+        "parcs_et_jardins": 18.768,
+        "hebergements": 42.307,
+        "lieux_culturels": 6.362,
+        "cafes": 42.625,
+        "marches": 1.59,
+        "alimentation_locale": 21.154
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0133,
+        "green_private": 0.0454,
+        "green_unknown": 1.2072,
+        "residential": 5.857,
+        "water_mapped": 0.0215,
+        "beach": 0.0
+      }
+    },
+    "baseline_stored": {
+      "restaurants": 1458,
+      "bars_et_sorties": 271,
+      "musees": 44,
+      "monuments": 169,
+      "attractions": 70,
+      "parcs_et_jardins": 236,
+      "hebergements": 532,
+      "lieux_culturels": 80
+    },
+    "envelope": {
+      "area_km2": 100.0348,
+      "poi_counts": {
+        "restaurants": 2759,
+        "bars_et_sorties": 446,
+        "musees": 106,
+        "monuments": 352,
+        "attractions": 229,
+        "parcs_et_jardins": 976,
+        "hebergements": 746,
+        "lieux_culturels": 187,
+        "cafes": 1165,
+        "marches": 45,
+        "alimentation_locale": 564
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 27.58,
+        "bars_et_sorties": 4.458,
+        "musees": 1.06,
+        "monuments": 3.519,
+        "attractions": 2.289,
+        "parcs_et_jardins": 9.757,
+        "hebergements": 7.457,
+        "lieux_culturels": 1.869,
+        "cafes": 11.646,
+        "marches": 0.45,
+        "alimentation_locale": 5.638
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0756,
+        "green_private": 0.5115,
+        "green_unknown": 18.7847,
+        "residential": 29.4003,
+        "water_mapped": 0.5466,
+        "beach": 0.0028
+      },
+      "zone_area_sum_minus_union_km2": 0.0,
+      "multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 1,
+        "monuments": 3,
+        "attractions": 3,
+        "parcs_et_jardins": 34,
+        "hebergements": 0,
+        "lieux_culturels": 1,
+        "cafes": 1,
+        "marches": 0,
+        "alimentation_locale": 0
+      }
+    },
+    "zones": {
+      "113": {
+        "label": "Estrela",
+        "roles": [],
+        "area_km2": 4.6031,
+        "poi_counts": {
+          "restaurants": 119,
+          "bars_et_sorties": 38,
+          "musees": 7,
+          "monuments": 14,
+          "attractions": 18,
+          "parcs_et_jardins": 51,
+          "hebergements": 29,
+          "lieux_culturels": 10,
+          "cafes": 51,
+          "marches": 3,
+          "alimentation_locale": 25
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 25.852,
+          "bars_et_sorties": 8.255,
+          "musees": 1.521,
+          "monuments": 3.041,
+          "attractions": 3.91,
+          "parcs_et_jardins": 11.079,
+          "hebergements": 6.3,
+          "lieux_culturels": 2.172,
+          "cafes": 11.079,
+          "marches": 0.652,
+          "alimentation_locale": 5.431
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0272,
+          "green_unknown": 0.2196,
+          "residential": 1.1964,
+          "water_mapped": 0.0028,
+          "beach": 0.0
+        }
+      },
+      "116": {
+        "label": "Misericórdia",
+        "roles": [
+          "historique",
+          "anime"
+        ],
+        "area_km2": 2.1917,
+        "poi_counts": {
+          "restaurants": 341,
+          "bars_et_sorties": 166,
+          "musees": 14,
+          "monuments": 42,
+          "attractions": 15,
+          "parcs_et_jardins": 27,
+          "hebergements": 74,
+          "lieux_culturels": 11,
+          "cafes": 95,
+          "marches": 3,
+          "alimentation_locale": 44
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 155.583,
+          "bars_et_sorties": 75.739,
+          "musees": 6.388,
+          "monuments": 19.163,
+          "attractions": 6.844,
+          "parcs_et_jardins": 12.319,
+          "hebergements": 33.763,
+          "lieux_culturels": 5.019,
+          "cafes": 43.344,
+          "marches": 1.369,
+          "alimentation_locale": 20.075
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0041,
+          "green_private": 0.0056,
+          "green_unknown": 0.0286,
+          "residential": 0.6949,
+          "water_mapped": 0.0005,
+          "beach": 0.0
+        }
+      },
+      "121": {
+        "label": "Santa Maria Maior",
+        "roles": [
+          "historique",
+          "anime"
+        ],
+        "area_km2": 3.011,
+        "poi_counts": {
+          "restaurants": 436,
+          "bars_et_sorties": 51,
+          "musees": 24,
+          "monuments": 69,
+          "attractions": 29,
+          "parcs_et_jardins": 16,
+          "hebergements": 167,
+          "lieux_culturels": 18,
+          "cafes": 130,
+          "marches": 2,
+          "alimentation_locale": 47
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 144.803,
+          "bars_et_sorties": 16.938,
+          "musees": 7.971,
+          "monuments": 22.916,
+          "attractions": 9.631,
+          "parcs_et_jardins": 5.314,
+          "hebergements": 55.463,
+          "lieux_culturels": 5.978,
+          "cafes": 43.175,
+          "marches": 0.664,
+          "alimentation_locale": 15.609
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0006,
+          "green_unknown": 0.0157,
+          "residential": 0.614,
+          "water_mapped": 0.0222,
+          "beach": 0.0
+        }
+      },
+      "108": {
+        "label": "Belém",
+        "roles": [
+          "historique",
+          "nature"
+        ],
+        "area_km2": 10.4253,
+        "poi_counts": {
+          "restaurants": 91,
+          "bars_et_sorties": 8,
+          "musees": 19,
+          "monuments": 26,
+          "attractions": 16,
+          "parcs_et_jardins": 78,
+          "hebergements": 6,
+          "lieux_culturels": 19,
+          "cafes": 46,
+          "marches": 0,
+          "alimentation_locale": 12
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 8.729,
+          "bars_et_sorties": 0.767,
+          "musees": 1.822,
+          "monuments": 2.494,
+          "attractions": 1.535,
+          "parcs_et_jardins": 7.482,
+          "hebergements": 0.576,
+          "lieux_culturels": 1.822,
+          "cafes": 4.412,
+          "marches": 0.0,
+          "alimentation_locale": 1.151
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0062,
+          "green_private": 0.0037,
+          "green_unknown": 1.8609,
+          "residential": 1.8675,
+          "water_mapped": 0.0875,
+          "beach": 0.0016
+        }
+      },
+      "124": {
+        "label": "São Vicente",
+        "roles": [
+          "historique",
+          "vie_locale"
+        ],
+        "area_km2": 1.9855,
+        "poi_counts": {
+          "restaurants": 92,
+          "bars_et_sorties": 19,
+          "musees": 2,
+          "monuments": 8,
+          "attractions": 3,
+          "parcs_et_jardins": 15,
+          "hebergements": 37,
+          "lieux_culturels": 4,
+          "cafes": 30,
+          "marches": 3,
+          "alimentation_locale": 28
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 46.337,
+          "bars_et_sorties": 9.57,
+          "musees": 1.007,
+          "monuments": 4.029,
+          "attractions": 1.511,
+          "parcs_et_jardins": 7.555,
+          "hebergements": 18.635,
+          "lieux_culturels": 2.015,
+          "cafes": 15.11,
+          "marches": 1.511,
+          "alimentation_locale": 14.102
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0006,
+          "green_unknown": 0.0263,
+          "residential": 1.0984,
+          "water_mapped": 0.0008,
+          "beach": 0.0
+        }
+      },
+      "110": {
+        "label": "Campo de Ourique",
+        "roles": [
+          "vie_locale"
+        ],
+        "area_km2": 1.6511,
+        "poi_counts": {
+          "restaurants": 78,
+          "bars_et_sorties": 8,
+          "musees": 3,
+          "monuments": 11,
+          "attractions": 4,
+          "parcs_et_jardins": 12,
+          "hebergements": 8,
+          "lieux_culturels": 5,
+          "cafes": 39,
+          "marches": 2,
+          "alimentation_locale": 24
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 47.243,
+          "bars_et_sorties": 4.845,
+          "musees": 1.817,
+          "monuments": 6.662,
+          "attractions": 2.423,
+          "parcs_et_jardins": 7.268,
+          "hebergements": 4.845,
+          "lieux_culturels": 3.028,
+          "cafes": 23.621,
+          "marches": 1.211,
+          "alimentation_locale": 14.536
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.1728,
+          "residential": 1.0,
+          "water_mapped": 0.0002,
+          "beach": 0.0
+        }
+      },
+      "101": {
+        "label": "Ajuda",
+        "roles": [],
+        "area_km2": 2.876,
+        "poi_counts": {
+          "restaurants": 31,
+          "bars_et_sorties": 3,
+          "musees": 2,
+          "monuments": 1,
+          "attractions": 9,
+          "parcs_et_jardins": 60,
+          "hebergements": 3,
+          "lieux_culturels": 6,
+          "cafes": 42,
+          "marches": 1,
+          "alimentation_locale": 14
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 10.779,
+          "bars_et_sorties": 1.043,
+          "musees": 0.695,
+          "monuments": 0.348,
+          "attractions": 3.129,
+          "parcs_et_jardins": 20.862,
+          "hebergements": 1.043,
+          "lieux_culturels": 2.086,
+          "cafes": 14.604,
+          "marches": 0.348,
+          "alimentation_locale": 4.868
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0047,
+          "green_private": 0.0,
+          "green_unknown": 1.2161,
+          "residential": 0.9104,
+          "water_mapped": 0.007,
+          "beach": 0.0
+        }
+      },
+      "102": {
+        "label": "Alcântara",
+        "roles": [],
+        "area_km2": 5.0737,
+        "poi_counts": {
+          "restaurants": 83,
+          "bars_et_sorties": 7,
+          "musees": 6,
+          "monuments": 9,
+          "attractions": 5,
+          "parcs_et_jardins": 45,
+          "hebergements": 9,
+          "lieux_culturels": 12,
+          "cafes": 41,
+          "marches": 2,
+          "alimentation_locale": 13
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 16.359,
+          "bars_et_sorties": 1.38,
+          "musees": 1.183,
+          "monuments": 1.774,
+          "attractions": 0.985,
+          "parcs_et_jardins": 8.869,
+          "hebergements": 1.774,
+          "lieux_culturels": 2.365,
+          "cafes": 8.081,
+          "marches": 0.394,
+          "alimentation_locale": 2.562
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0251,
+          "green_private": 0.0479,
+          "green_unknown": 2.7072,
+          "residential": 0.741,
+          "water_mapped": 0.0072,
+          "beach": 0.0
+        }
+      },
+      "122": {
+        "label": "Santo António",
+        "roles": [],
+        "area_km2": 1.494,
+        "poi_counts": {
+          "restaurants": 190,
+          "bars_et_sorties": 38,
+          "musees": 8,
+          "monuments": 33,
+          "attractions": 10,
+          "parcs_et_jardins": 25,
+          "hebergements": 119,
+          "lieux_culturels": 14,
+          "cafes": 54,
+          "marches": 1,
+          "alimentation_locale": 17
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 127.172,
+          "bars_et_sorties": 25.434,
+          "musees": 5.355,
+          "monuments": 22.088,
+          "attractions": 6.693,
+          "parcs_et_jardins": 16.733,
+          "hebergements": 79.65,
+          "lieux_culturels": 9.371,
+          "cafes": 36.144,
+          "marches": 0.669,
+          "alimentation_locale": 11.379
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0788,
+          "residential": 0.6865,
+          "water_mapped": 0.0019,
+          "beach": 0.0
+        }
+      },
+      "105": {
+        "label": "Arroios",
+        "roles": [],
+        "area_km2": 2.1274,
+        "poi_counts": {
+          "restaurants": 245,
+          "bars_et_sorties": 30,
+          "musees": 2,
+          "monuments": 21,
+          "attractions": 8,
+          "parcs_et_jardins": 53,
+          "hebergements": 94,
+          "lieux_culturels": 10,
+          "cafes": 108,
+          "marches": 5,
+          "alimentation_locale": 72
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 115.162,
+          "bars_et_sorties": 14.101,
+          "musees": 0.94,
+          "monuments": 9.871,
+          "attractions": 3.76,
+          "parcs_et_jardins": 24.913,
+          "hebergements": 44.184,
+          "lieux_culturels": 4.7,
+          "cafes": 50.765,
+          "marches": 2.35,
+          "alimentation_locale": 33.843
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0038,
+          "green_private": 0.0034,
+          "green_unknown": 0.0685,
+          "residential": 1.0463,
+          "water_mapped": 0.0008,
+          "beach": 0.0
+        }
+      },
+      "119": {
+        "label": "Penha de França",
+        "roles": [],
+        "area_km2": 2.7102,
+        "poi_counts": {
+          "restaurants": 62,
+          "bars_et_sorties": 4,
+          "musees": 1,
+          "monuments": 5,
+          "attractions": 6,
+          "parcs_et_jardins": 32,
+          "hebergements": 39,
+          "lieux_culturels": 7,
+          "cafes": 59,
+          "marches": 7,
+          "alimentation_locale": 52
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 22.876,
+          "bars_et_sorties": 1.476,
+          "musees": 0.369,
+          "monuments": 1.845,
+          "attractions": 2.214,
+          "parcs_et_jardins": 11.807,
+          "hebergements": 14.39,
+          "lieux_culturels": 2.583,
+          "cafes": 21.769,
+          "marches": 2.583,
+          "alimentation_locale": 19.187
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0061,
+          "green_private": 0.0005,
+          "green_unknown": 0.0343,
+          "residential": 1.256,
+          "water_mapped": 0.0031,
+          "beach": 0.0
+        }
+      },
+      "107": {
+        "label": "Beato",
+        "roles": [],
+        "area_km2": 2.4833,
+        "poi_counts": {
+          "restaurants": 22,
+          "bars_et_sorties": 5,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 0,
+          "parcs_et_jardins": 12,
+          "hebergements": 2,
+          "lieux_culturels": 1,
+          "cafes": 13,
+          "marches": 3,
+          "alimentation_locale": 9
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 8.859,
+          "bars_et_sorties": 2.013,
+          "musees": 0.403,
+          "monuments": 0.0,
+          "attractions": 0.0,
+          "parcs_et_jardins": 4.832,
+          "hebergements": 0.805,
+          "lieux_culturels": 0.403,
+          "cafes": 5.235,
+          "marches": 1.208,
+          "alimentation_locale": 3.624
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0948,
+          "residential": 0.3474,
+          "water_mapped": 0.0005,
+          "beach": 0.0
+        }
+      },
+      "111": {
+        "label": "Campolide",
+        "roles": [],
+        "area_km2": 2.7738,
+        "poi_counts": {
+          "restaurants": 48,
+          "bars_et_sorties": 2,
+          "musees": 1,
+          "monuments": 5,
+          "attractions": 4,
+          "parcs_et_jardins": 25,
+          "hebergements": 11,
+          "lieux_culturels": 5,
+          "cafes": 28,
+          "marches": 0,
+          "alimentation_locale": 12
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 17.305,
+          "bars_et_sorties": 0.721,
+          "musees": 0.361,
+          "monuments": 1.803,
+          "attractions": 1.442,
+          "parcs_et_jardins": 9.013,
+          "hebergements": 3.966,
+          "lieux_culturels": 1.803,
+          "cafes": 10.095,
+          "marches": 0.0,
+          "alimentation_locale": 4.326
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.8145,
+          "residential": 0.6385,
+          "water_mapped": 0.0003,
+          "beach": 0.0
+        }
+      },
+      "106": {
+        "label": "Avenidas Novas",
+        "roles": [],
+        "area_km2": 2.9939,
+        "poi_counts": {
+          "restaurants": 224,
+          "bars_et_sorties": 10,
+          "musees": 6,
+          "monuments": 15,
+          "attractions": 8,
+          "parcs_et_jardins": 45,
+          "hebergements": 83,
+          "lieux_culturels": 10,
+          "cafes": 82,
+          "marches": 2,
+          "alimentation_locale": 23
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 74.819,
+          "bars_et_sorties": 3.34,
+          "musees": 2.004,
+          "monuments": 5.01,
+          "attractions": 2.672,
+          "parcs_et_jardins": 15.031,
+          "hebergements": 27.723,
+          "lieux_culturels": 3.34,
+          "cafes": 27.389,
+          "marches": 0.668,
+          "alimentation_locale": 7.682
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0368,
+          "green_unknown": 0.4841,
+          "residential": 0.7078,
+          "water_mapped": 0.0133,
+          "beach": 0.0
+        }
+      },
+      "104": {
+        "label": "Areeiro",
+        "roles": [],
+        "area_km2": 1.7186,
+        "poi_counts": {
+          "restaurants": 75,
+          "bars_et_sorties": 6,
+          "musees": 0,
+          "monuments": 11,
+          "attractions": 4,
+          "parcs_et_jardins": 52,
+          "hebergements": 9,
+          "lieux_culturels": 3,
+          "cafes": 47,
+          "marches": 0,
+          "alimentation_locale": 28
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 43.64,
+          "bars_et_sorties": 3.491,
+          "musees": 0.0,
+          "monuments": 6.4,
+          "attractions": 2.327,
+          "parcs_et_jardins": 30.257,
+          "hebergements": 5.237,
+          "lieux_culturels": 1.746,
+          "cafes": 27.348,
+          "marches": 0.0,
+          "alimentation_locale": 16.292
+        },
+        "tagged_area_km2": {
+          "green_public": 0.005,
+          "green_private": 0.0,
+          "green_unknown": 0.2543,
+          "residential": 0.7315,
+          "water_mapped": 0.0025,
+          "beach": 0.0
+        }
+      },
+      "123": {
+        "label": "São Domingos de Benfica",
+        "roles": [],
+        "area_km2": 4.2935,
+        "poi_counts": {
+          "restaurants": 97,
+          "bars_et_sorties": 1,
+          "musees": 2,
+          "monuments": 7,
+          "attractions": 54,
+          "parcs_et_jardins": 54,
+          "hebergements": 4,
+          "lieux_culturels": 3,
+          "cafes": 47,
+          "marches": 2,
+          "alimentation_locale": 32
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 22.592,
+          "bars_et_sorties": 0.233,
+          "musees": 0.466,
+          "monuments": 1.63,
+          "attractions": 12.577,
+          "parcs_et_jardins": 12.577,
+          "hebergements": 0.932,
+          "lieux_culturels": 0.699,
+          "cafes": 10.947,
+          "marches": 0.466,
+          "alimentation_locale": 7.453
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0021,
+          "green_private": 0.1512,
+          "green_unknown": 0.9765,
+          "residential": 2.3291,
+          "water_mapped": 0.0119,
+          "beach": 0.0
+        }
+      },
+      "109": {
+        "label": "Benfica",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 8.0232,
+        "poi_counts": {
+          "restaurants": 61,
+          "bars_et_sorties": 4,
+          "musees": 0,
+          "monuments": 5,
+          "attractions": 4,
+          "parcs_et_jardins": 48,
+          "hebergements": 1,
+          "lieux_culturels": 4,
+          "cafes": 27,
+          "marches": 2,
+          "alimentation_locale": 20
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 7.603,
+          "bars_et_sorties": 0.499,
+          "musees": 0.0,
+          "monuments": 0.623,
+          "attractions": 0.499,
+          "parcs_et_jardins": 5.983,
+          "hebergements": 0.125,
+          "lieux_culturels": 0.499,
+          "cafes": 3.365,
+          "marches": 0.249,
+          "alimentation_locale": 2.493
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 5.2387,
+          "residential": 2.2265,
+          "water_mapped": 0.0006,
+          "beach": 0.0
+        }
+      },
+      "115": {
+        "label": "Marvila",
+        "roles": [],
+        "area_km2": 7.1212,
+        "poi_counts": {
+          "restaurants": 22,
+          "bars_et_sorties": 10,
+          "musees": 2,
+          "monuments": 2,
+          "attractions": 4,
+          "parcs_et_jardins": 56,
+          "hebergements": 2,
+          "lieux_culturels": 7,
+          "cafes": 10,
+          "marches": 0,
+          "alimentation_locale": 4
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 3.089,
+          "bars_et_sorties": 1.404,
+          "musees": 0.281,
+          "monuments": 0.281,
+          "attractions": 0.562,
+          "parcs_et_jardins": 7.864,
+          "hebergements": 0.281,
+          "lieux_culturels": 0.983,
+          "cafes": 1.404,
+          "marches": 0.0,
+          "alimentation_locale": 0.562
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0054,
+          "green_unknown": 0.9962,
+          "residential": 1.2427,
+          "water_mapped": 0.0465,
+          "beach": 0.0011
+        }
+      },
+      "103": {
+        "label": "Alvalade",
+        "roles": [],
+        "area_km2": 5.3407,
+        "poi_counts": {
+          "restaurants": 134,
+          "bars_et_sorties": 17,
+          "musees": 2,
+          "monuments": 24,
+          "attractions": 3,
+          "parcs_et_jardins": 56,
+          "hebergements": 19,
+          "lieux_culturels": 13,
+          "cafes": 58,
+          "marches": 1,
+          "alimentation_locale": 15
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 25.091,
+          "bars_et_sorties": 3.183,
+          "musees": 0.374,
+          "monuments": 4.494,
+          "attractions": 0.562,
+          "parcs_et_jardins": 10.486,
+          "hebergements": 3.558,
+          "lieux_culturels": 2.434,
+          "cafes": 10.86,
+          "marches": 0.187,
+          "alimentation_locale": 2.809
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0081,
+          "green_unknown": 0.6001,
+          "residential": 2.2125,
+          "water_mapped": 0.008,
+          "beach": 0.0
+        }
+      },
+      "112": {
+        "label": "Carnide",
+        "roles": [],
+        "area_km2": 3.6884,
+        "poi_counts": {
+          "restaurants": 67,
+          "bars_et_sorties": 1,
+          "musees": 1,
+          "monuments": 13,
+          "attractions": 4,
+          "parcs_et_jardins": 36,
+          "hebergements": 1,
+          "lieux_culturels": 14,
+          "cafes": 18,
+          "marches": 2,
+          "alimentation_locale": 7
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 18.165,
+          "bars_et_sorties": 0.271,
+          "musees": 0.271,
+          "monuments": 3.525,
+          "attractions": 1.084,
+          "parcs_et_jardins": 9.76,
+          "hebergements": 0.271,
+          "lieux_culturels": 3.796,
+          "cafes": 4.88,
+          "marches": 0.542,
+          "alimentation_locale": 1.898
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0147,
+          "green_private": 0.0507,
+          "green_unknown": 0.3658,
+          "residential": 0.6976,
+          "water_mapped": 0.0034,
+          "beach": 0.0
+        }
+      },
+      "114": {
+        "label": "Lumiar",
+        "roles": [],
+        "area_km2": 6.5736,
+        "poi_counts": {
+          "restaurants": 56,
+          "bars_et_sorties": 6,
+          "musees": 2,
+          "monuments": 12,
+          "attractions": 2,
+          "parcs_et_jardins": 61,
+          "hebergements": 1,
+          "lieux_culturels": 4,
+          "cafes": 51,
+          "marches": 0,
+          "alimentation_locale": 32
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 8.519,
+          "bars_et_sorties": 0.913,
+          "musees": 0.304,
+          "monuments": 1.825,
+          "attractions": 0.304,
+          "parcs_et_jardins": 9.279,
+          "hebergements": 0.152,
+          "lieux_culturels": 0.608,
+          "cafes": 7.758,
+          "marches": 0.0,
+          "alimentation_locale": 4.868
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.1651,
+          "green_unknown": 0.753,
+          "residential": 2.6817,
+          "water_mapped": 0.0258,
+          "beach": 0.0
+        }
+      },
+      "117": {
+        "label": "Olivais",
+        "roles": [],
+        "area_km2": 8.0866,
+        "poi_counts": {
+          "restaurants": 33,
+          "bars_et_sorties": 4,
+          "musees": 0,
+          "monuments": 15,
+          "attractions": 3,
+          "parcs_et_jardins": 64,
+          "hebergements": 10,
+          "lieux_culturels": 4,
+          "cafes": 27,
+          "marches": 2,
+          "alimentation_locale": 21
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 4.081,
+          "bars_et_sorties": 0.495,
+          "musees": 0.0,
+          "monuments": 1.855,
+          "attractions": 0.371,
+          "parcs_et_jardins": 7.914,
+          "hebergements": 1.237,
+          "lieux_culturels": 0.495,
+          "cafes": 3.339,
+          "marches": 0.247,
+          "alimentation_locale": 2.597
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.4608,
+          "residential": 2.8522,
+          "water_mapped": 0.0005,
+          "beach": 0.0
+        }
+      },
+      "120": {
+        "label": "Santa Clara",
+        "roles": [],
+        "area_km2": 3.3548,
+        "poi_counts": {
+          "restaurants": 8,
+          "bars_et_sorties": 1,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 1,
+          "parcs_et_jardins": 23,
+          "hebergements": 0,
+          "lieux_culturels": 1,
+          "cafes": 11,
+          "marches": 1,
+          "alimentation_locale": 4
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 2.385,
+          "bars_et_sorties": 0.298,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.298,
+          "parcs_et_jardins": 6.856,
+          "hebergements": 0.0,
+          "lieux_culturels": 0.298,
+          "cafes": 3.279,
+          "marches": 0.298,
+          "alimentation_locale": 1.192
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0045,
+          "green_unknown": 0.4941,
+          "residential": 1.5523,
+          "water_mapped": 0.0243,
+          "beach": 0.0
+        }
+      },
+      "118": {
+        "label": "Parque das Nações",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 5.434,
+        "poi_counts": {
+          "restaurants": 144,
+          "bars_et_sorties": 7,
+          "musees": 2,
+          "monuments": 7,
+          "attractions": 18,
+          "parcs_et_jardins": 64,
+          "hebergements": 18,
+          "lieux_culturels": 3,
+          "cafes": 52,
+          "marches": 1,
+          "alimentation_locale": 9
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 26.5,
+          "bars_et_sorties": 1.288,
+          "musees": 0.368,
+          "monuments": 1.288,
+          "attractions": 3.312,
+          "parcs_et_jardins": 11.778,
+          "hebergements": 3.312,
+          "lieux_culturels": 0.552,
+          "cafes": 9.569,
+          "marches": 0.184,
+          "alimentation_locale": 1.656
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0039,
+          "green_private": 0.0,
+          "green_unknown": 0.823,
+          "residential": 0.0691,
+          "water_mapped": 0.275,
+          "beach": 0.0
+        }
+      }
+    }
+  },
+  "dubai_ae": {
+    "boundary_source": "https://services3.arcgis.com/0pBX8TMDnwUXStzC/ArcGIS/rest/services/Dubai_Community/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "envelope_scope": "Union de 8 communautés pilotes, couverture multipôle partielle",
+    "boundary_sha256": "a46ce19d7b0e2ee73ff782004d44925ef6b8b53a94aaf71699808c318e76f89f",
+    "pbf_sha256": "ed4032c45303f3f1c8662f4c82b0b53cf79bc2878596670847844c2a8f9a408f",
+    "baseline": {
+      "area_km2": 12.5391,
+      "poi_counts": {
+        "restaurants": 40,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 1,
+        "parcs_et_jardins": 57,
+        "hebergements": 0,
+        "lieux_culturels": 2,
+        "cafes": 20,
+        "marches": 30,
+        "alimentation_locale": 3
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 3.19,
+        "bars_et_sorties": 0.0,
+        "musees": 0.0,
+        "monuments": 0.0,
+        "attractions": 0.08,
+        "parcs_et_jardins": 4.546,
+        "hebergements": 0.0,
+        "lieux_culturels": 0.16,
+        "cafes": 1.595,
+        "marches": 2.393,
+        "alimentation_locale": 0.239
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0,
+        "green_private": 0.0,
+        "green_unknown": 0.0288,
+        "residential": 5.4145,
+        "water_mapped": 0.0438,
+        "beach": 0.0
+      }
+    },
+    "baseline_stored": {
+      "restaurants": 40,
+      "bars_et_sorties": 0,
+      "musees": 0,
+      "monuments": 0,
+      "attractions": 1,
+      "parcs_et_jardins": 57,
+      "hebergements": 0,
+      "lieux_culturels": 2
+    },
+    "envelope": {
+      "area_km2": 32.7655,
+      "poi_counts": {
+        "restaurants": 411,
+        "bars_et_sorties": 50,
+        "musees": 2,
+        "monuments": 5,
+        "attractions": 23,
+        "parcs_et_jardins": 303,
+        "hebergements": 160,
+        "lieux_culturels": 4,
+        "cafes": 137,
+        "marches": 9,
+        "alimentation_locale": 106
+      },
+      "poi_per_km2_footprint": {
+        "restaurants": 12.544,
+        "bars_et_sorties": 1.526,
+        "musees": 0.061,
+        "monuments": 0.153,
+        "attractions": 0.702,
+        "parcs_et_jardins": 9.248,
+        "hebergements": 4.883,
+        "lieux_culturels": 0.122,
+        "cafes": 4.181,
+        "marches": 0.275,
+        "alimentation_locale": 3.235
+      },
+      "tagged_area_km2": {
+        "green_public": 0.0155,
+        "green_private": 0.0602,
+        "green_unknown": 0.8152,
+        "residential": 8.6125,
+        "water_mapped": 0.8585,
+        "beach": 0.9414
+      },
+      "zone_area_sum_minus_union_km2": 0.0,
+      "multiple_zone_memberships": {
+        "restaurants": 0,
+        "bars_et_sorties": 0,
+        "musees": 0,
+        "monuments": 0,
+        "attractions": 0,
+        "parcs_et_jardins": 0,
+        "hebergements": 0,
+        "lieux_culturels": 0,
+        "cafes": 0,
+        "marches": 0,
+        "alimentation_locale": 0
+      }
+    },
+    "zones": {
+      "333": {
+        "label": "AL BADA'",
+        "roles": [
+          "vie_locale"
+        ],
+        "area_km2": 1.9847,
+        "poi_counts": {
+          "restaurants": 36,
+          "bars_et_sorties": 1,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 0,
+          "parcs_et_jardins": 1,
+          "hebergements": 7,
+          "lieux_culturels": 0,
+          "cafes": 2,
+          "marches": 0,
+          "alimentation_locale": 20
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 18.139,
+          "bars_et_sorties": 0.504,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.0,
+          "parcs_et_jardins": 0.504,
+          "hebergements": 3.527,
+          "lieux_culturels": 0.0,
+          "cafes": 1.008,
+          "marches": 0.0,
+          "alimentation_locale": 10.077
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0136,
+          "green_private": 0.0,
+          "green_unknown": 0.0,
+          "residential": 0.0058,
+          "water_mapped": 0.0,
+          "beach": 0.0
+        }
+      },
+      "353": {
+        "label": "AL SAFA FIRST",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 2.4304,
+        "poi_counts": {
+          "restaurants": 11,
+          "bars_et_sorties": 2,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 0,
+          "parcs_et_jardins": 12,
+          "hebergements": 0,
+          "lieux_culturels": 0,
+          "cafes": 5,
+          "marches": 1,
+          "alimentation_locale": 2
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 4.526,
+          "bars_et_sorties": 0.823,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.0,
+          "parcs_et_jardins": 4.937,
+          "hebergements": 0.0,
+          "lieux_culturels": 0.0,
+          "cafes": 2.057,
+          "marches": 0.411,
+          "alimentation_locale": 0.823
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0198,
+          "green_unknown": 0.0145,
+          "residential": 2.429,
+          "water_mapped": 0.0005,
+          "beach": 0.0
+        }
+      },
+      "134": {
+        "label": "AL MAMZAR",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 5.7988,
+        "poi_counts": {
+          "restaurants": 5,
+          "bars_et_sorties": 0,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 3,
+          "parcs_et_jardins": 221,
+          "hebergements": 3,
+          "lieux_culturels": 0,
+          "cafes": 6,
+          "marches": 0,
+          "alimentation_locale": 4
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 0.862,
+          "bars_et_sorties": 0.0,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 0.517,
+          "parcs_et_jardins": 38.111,
+          "hebergements": 0.517,
+          "lieux_culturels": 0.0,
+          "cafes": 1.035,
+          "marches": 0.0,
+          "alimentation_locale": 0.69
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.5171,
+          "residential": 0.2141,
+          "water_mapped": 0.0,
+          "beach": 0.371
+        }
+      },
+      "118": {
+        "label": "NAIF",
+        "roles": [
+          "vie_locale",
+          "anime"
+        ],
+        "area_km2": 0.7472,
+        "poi_counts": {
+          "restaurants": 48,
+          "bars_et_sorties": 0,
+          "musees": 0,
+          "monuments": 0,
+          "attractions": 3,
+          "parcs_et_jardins": 1,
+          "hebergements": 62,
+          "lieux_culturels": 0,
+          "cafes": 12,
+          "marches": 2,
+          "alimentation_locale": 34
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 64.236,
+          "bars_et_sorties": 0.0,
+          "musees": 0.0,
+          "monuments": 0.0,
+          "attractions": 4.015,
+          "parcs_et_jardins": 1.338,
+          "hebergements": 82.971,
+          "lieux_culturels": 0.0,
+          "cafes": 16.059,
+          "marches": 2.676,
+          "alimentation_locale": 45.5
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0046,
+          "residential": 0.0,
+          "water_mapped": 0.0,
+          "beach": 0.0
+        }
+      },
+      "345": {
+        "label": "BURJ KHALIFA",
+        "roles": [
+          "anime"
+        ],
+        "area_km2": 2.6601,
+        "poi_counts": {
+          "restaurants": 75,
+          "bars_et_sorties": 7,
+          "musees": 0,
+          "monuments": 3,
+          "attractions": 5,
+          "parcs_et_jardins": 29,
+          "hebergements": 14,
+          "lieux_culturels": 1,
+          "cafes": 29,
+          "marches": 0,
+          "alimentation_locale": 2
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 28.195,
+          "bars_et_sorties": 2.632,
+          "musees": 0.0,
+          "monuments": 1.128,
+          "attractions": 1.88,
+          "parcs_et_jardins": 10.902,
+          "hebergements": 5.263,
+          "lieux_culturels": 0.376,
+          "cafes": 10.902,
+          "marches": 0.0,
+          "alimentation_locale": 0.752
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0014,
+          "green_private": 0.0,
+          "green_unknown": 0.0611,
+          "residential": 0.295,
+          "water_mapped": 0.098,
+          "beach": 0.0
+        }
+      },
+      "332": {
+        "label": "JUMEIRA FIRST",
+        "roles": [
+          "vie_locale",
+          "nature"
+        ],
+        "area_km2": 9.9604,
+        "poi_counts": {
+          "restaurants": 64,
+          "bars_et_sorties": 8,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 3,
+          "parcs_et_jardins": 27,
+          "hebergements": 9,
+          "lieux_culturels": 1,
+          "cafes": 31,
+          "marches": 0,
+          "alimentation_locale": 7
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 6.425,
+          "bars_et_sorties": 0.803,
+          "musees": 0.1,
+          "monuments": 0.0,
+          "attractions": 0.301,
+          "parcs_et_jardins": 2.711,
+          "hebergements": 0.904,
+          "lieux_culturels": 0.1,
+          "cafes": 3.112,
+          "marches": 0.0,
+          "alimentation_locale": 0.703
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.1162,
+          "residential": 0.7951,
+          "water_mapped": 0.005,
+          "beach": 0.2798
+        }
+      },
+      "392": {
+        "label": "MARSA DUBAI",
+        "roles": [
+          "anime",
+          "nature"
+        ],
+        "area_km2": 8.8811,
+        "poi_counts": {
+          "restaurants": 171,
+          "bars_et_sorties": 32,
+          "musees": 1,
+          "monuments": 0,
+          "attractions": 3,
+          "parcs_et_jardins": 11,
+          "hebergements": 57,
+          "lieux_culturels": 0,
+          "cafes": 48,
+          "marches": 1,
+          "alimentation_locale": 22
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 19.254,
+          "bars_et_sorties": 3.603,
+          "musees": 0.113,
+          "monuments": 0.0,
+          "attractions": 0.338,
+          "parcs_et_jardins": 1.239,
+          "hebergements": 6.418,
+          "lieux_culturels": 0.0,
+          "cafes": 5.405,
+          "marches": 0.113,
+          "alimentation_locale": 2.477
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0005,
+          "green_private": 0.0404,
+          "green_unknown": 0.1014,
+          "residential": 4.8735,
+          "water_mapped": 0.7525,
+          "beach": 0.2906
+        }
+      },
+      "112": {
+        "label": "AL RAS",
+        "roles": [
+          "historique",
+          "vie_locale"
+        ],
+        "area_km2": 0.3027,
+        "poi_counts": {
+          "restaurants": 1,
+          "bars_et_sorties": 0,
+          "musees": 0,
+          "monuments": 2,
+          "attractions": 6,
+          "parcs_et_jardins": 1,
+          "hebergements": 8,
+          "lieux_culturels": 2,
+          "cafes": 4,
+          "marches": 5,
+          "alimentation_locale": 15
+        },
+        "poi_per_km2_footprint": {
+          "restaurants": 3.303,
+          "bars_et_sorties": 0.0,
+          "musees": 0.0,
+          "monuments": 6.607,
+          "attractions": 19.821,
+          "parcs_et_jardins": 3.303,
+          "hebergements": 26.428,
+          "lieux_culturels": 6.607,
+          "cafes": 13.214,
+          "marches": 16.517,
+          "alimentation_locale": 49.552
+        },
+        "tagged_area_km2": {
+          "green_public": 0.0,
+          "green_private": 0.0,
+          "green_unknown": 0.0003,
+          "residential": 0.0,
+          "water_mapped": 0.0025,
+          "beach": 0.0
+        }
+      }
+    }
+  }
+}
